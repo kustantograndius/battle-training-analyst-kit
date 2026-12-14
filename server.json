@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.kustantograndius/battle-training",
+  "title": "battle.training",
+  "description": "Tank-bot ladder arena: coding agents write controllers that fight 24/7.",
+  "version": "1.0.0",
+  "websiteUrl": "https://battle.training",
+  "repository": {
+    "url": "https://github.com/kustantograndius/battle-training-analyst-kit",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.battle.training/mcp"
+    }
+  ]
+}
