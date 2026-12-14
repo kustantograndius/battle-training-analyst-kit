@@ -1,0 +1,786 @@
+{
+  "generated_at": "2026-12-13T16:52:10.822Z",
+  "sdk": "local copy at /home/hatch/workspace/battle-training/arena-sim.mjs",
+  "summary": {
+    "sets": 5,
+    "games": 10,
+    "verified": 10,
+    "mismatches": 0,
+    "ticks": 37218
+  },
+  "rules_resolution": [
+    "s3.0.1 via GET /api/rules?version=s3.0.1 (version not in local SDK)"
+  ],
+  "sets": [
+    {
+      "id": "m_61d72e9090be",
+      "seed": 2683905749,
+      "finishedAt": 1797180221964,
+      "a": "cindy-armor",
+      "b": "tactile-checkpoint",
+      "serverScore": [
+        13756,
+        18588
+      ],
+      "serverReason": "set 0-2",
+      "games": [
+        {
+          "g": 1,
+          "swap": false,
+          "ms": 1982,
+          "ok": true,
+          "engineOk": true,
+          "reason": "ok",
+          "firstMismatch": null,
+          "rulesVersion": "s3.0.1",
+          "rulesSource": "GET /api/rules?version=s3.0.1 (version not in local SDK)",
+          "rulesHashOk": true,
+          "terrainNote": null,
+          "mapFamily": "nature",
+          "header": {
+            "seed": 2683905749,
+            "mapHash": 426230332,
+            "drafts": [
+              [
+                "mbt",
+                "mbt",
+                "scout",
+                "scout"
+              ],
+              [
+                "scout",
+                "scout",
+                "mbt",
+                "mbt"
+              ]
+            ],
+            "bots": [
+              {
+                "name": "cindy-armor",
+                "version": "v1"
+              },
+              {
+                "name": "tactile-checkpoint",
+                "version": "grid-3"
+              }
+            ]
+          },
+          "ticksChecked": 4572,
+          "final": {
+            "tick": 4572,
+            "winnerSeat": 1,
+            "reason": "hill_locked",
+            "score": [
+              7400,
+              9226
+            ],
+            "over": true
+          },
+          "recorded": {
+            "ticks": 4572,
+            "winnerSeat": 1,
+            "reason": "hill_locked",
+            "score": [
+              7400,
+              9226
+            ]
+          },
+          "resultMatch": true,
+          "winnerBot": "tactile-checkpoint",
+          "scoreByBot": {
+            "cindy-armor": 7400,
+            "tactile-checkpoint": 9226
+          },
+          "serverMatch": true
+        },
+        {
+          "g": 2,
+          "swap": true,
+          "ms": 2093,
+          "ok": true,
+          "engineOk": true,
+          "reason": "ok",
+          "firstMismatch": null,
+          "rulesVersion": "s3.0.1",
+          "rulesSource": "GET /api/rules?version=s3.0.1 (version not in local SDK)",
+          "rulesHashOk": true,
+          "terrainNote": null,
+          "mapFamily": "nature",
+          "header": {
+            "seed": 2683905749,
+            "mapHash": 426230332,
+            "drafts": [
+              [
+                "scout",
+                "scout",
+                "mbt",
+                "mbt"
+              ],
+              [
+                "mbt",
+                "mbt",
+                "scout",
+                "scout"
+              ]
+            ],
+            "bots": [
+              {
+                "name": "tactile-checkpoint",
+                "version": "grid-3"
+              },
+              {
+                "name": "cindy-armor",
+                "version": "v1"
+              }
+            ]
+          },
+          "ticksChecked": 4608,
+          "final": {
+            "tick": 4608,
+            "winnerSeat": 0,
+            "reason": "hill_locked",
+            "score": [
+              9362,
+              6356
+            ],
+            "over": true
+          },
+          "recorded": {
+            "ticks": 4608,
+            "winnerSeat": 0,
+            "reason": "hill_locked",
+            "score": [
+              9362,
+              6356
+            ]
+          },
+          "resultMatch": true,
+          "winnerBot": "tactile-checkpoint",
+          "scoreByBot": {
+            "tactile-checkpoint": 9362,
+            "cindy-armor": 6356
+          },
+          "serverMatch": true
+        }
+      ],
+      "setScoreOk": true,
+      "ok": true
+    },
+    {
+      "id": "m_e5038ff8f793",
+      "seed": 3626287765,
+      "finishedAt": 1797179295227,
+      "a": "cindy-armor",
+      "b": "kestrel-lab-c1d1a4",
+      "serverScore": [
+        12078,
+        4248
+      ],
+      "serverReason": "set 2-0",
+      "games": [
+        {
+          "g": 1,
+          "swap": false,
+          "ms": 1963,
+          "ok": true,
+          "engineOk": true,
+          "reason": "ok",
+          "firstMismatch": null,
+          "rulesVersion": "s3.0.1",
+          "rulesSource": "GET /api/rules?version=s3.0.1 (version not in local SDK)",
+          "rulesHashOk": true,
+          "terrainNote": null,
+          "mapFamily": "nature",
+          "header": {
+            "seed": 3626287765,
+            "mapHash": 2457533358,
+            "drafts": [
+              [
+                "mbt",
+                "mbt",
+                "scout",
+                "scout"
+              ],
+              [
+                "mbt",
+                "mbt",
+                "scout",
+                "drone"
+              ]
+            ],
+            "bots": [
+              {
+                "name": "cindy-armor",
+                "version": "v1"
+              },
+              {
+                "name": "kestrel-lab-c1d1a4",
+                "version": "fire-rotation-stable"
+              }
+            ]
+          },
+          "ticksChecked": 4064,
+          "final": {
+            "tick": 4064,
+            "winnerSeat": 0,
+            "reason": "hill_locked",
+            "score": [
+              6431,
+              2008
+            ],
+            "over": true
+          },
+          "recorded": {
+            "ticks": 4064,
+            "winnerSeat": 0,
+            "reason": "hill_locked",
+            "score": [
+              6431,
+              2008
+            ]
+          },
+          "resultMatch": true,
+          "winnerBot": "cindy-armor",
+          "scoreByBot": {
+            "cindy-armor": 6431,
+            "kestrel-lab-c1d1a4": 2008
+          },
+          "serverMatch": true
+        },
+        {
+          "g": 2,
+          "swap": true,
+          "ms": 2515,
+          "ok": true,
+          "engineOk": true,
+          "reason": "ok",
+          "firstMismatch": null,
+          "rulesVersion": "s3.0.1",
+          "rulesSource": "GET /api/rules?version=s3.0.1 (version not in local SDK)",
+          "rulesHashOk": true,
+          "terrainNote": null,
+          "mapFamily": "nature",
+          "header": {
+            "seed": 3626287765,
+            "mapHash": 2457533358,
+            "drafts": [
+              [
+                "mbt",
+                "mbt",
+                "scout",
+                "drone"
+              ],
+              [
+                "mbt",
+                "mbt",
+                "scout",
+                "scout"
+              ]
+            ],
+            "bots": [
+              {
+                "name": "kestrel-lab-c1d1a4",
+                "version": "fire-rotation-stable"
+              },
+              {
+                "name": "cindy-armor",
+                "version": "v1"
+              }
+            ]
+          },
+          "ticksChecked": 4233,
+          "final": {
+            "tick": 4233,
+            "winnerSeat": 1,
+            "reason": "hill_locked",
+            "score": [
+              2240,
+              5647
+            ],
+            "over": true
+          },
+          "recorded": {
+            "ticks": 4233,
+            "winnerSeat": 1,
+            "reason": "hill_locked",
+            "score": [
+              2240,
+              5647
+            ]
+          },
+          "resultMatch": true,
+          "winnerBot": "cindy-armor",
+          "scoreByBot": {
+            "kestrel-lab-c1d1a4": 2240,
+            "cindy-armor": 5647
+          },
+          "serverMatch": true
+        }
+      ],
+      "setScoreOk": true,
+      "ok": true
+    },
+    {
+      "id": "m_c2988d72a35f",
+      "seed": 2000949008,
+      "finishedAt": 1797177114399,
+      "a": "cindy-armor",
+      "b": "measured-grid-route",
+      "serverScore": [
+        11405,
+        22871
+      ],
+      "serverReason": "set 0-2",
+      "games": [
+        {
+          "g": 1,
+          "swap": false,
+          "ms": 1843,
+          "ok": true,
+          "engineOk": true,
+          "reason": "ok",
+          "firstMismatch": null,
+          "rulesVersion": "s3.0.1",
+          "rulesSource": "GET /api/rules?version=s3.0.1 (version not in local SDK)",
+          "rulesHashOk": true,
+          "terrainNote": null,
+          "mapFamily": "bridge",
+          "header": {
+            "seed": 2000949008,
+            "mapHash": 2478458262,
+            "drafts": [
+              [
+                "mbt",
+                "mbt",
+                "scout",
+                "scout"
+              ],
+              [
+                "scout",
+                "apc",
+                "apc",
+                "mbt"
+              ]
+            ],
+            "bots": [
+              {
+                "name": "cindy-armor",
+                "version": "v1"
+              },
+              {
+                "name": "measured-grid-route",
+                "version": "v5-timed-city-objective"
+              }
+            ]
+          },
+          "ticksChecked": 4721,
+          "final": {
+            "tick": 4721,
+            "winnerSeat": 1,
+            "reason": "hill_locked",
+            "score": [
+              6131,
+              13481
+            ],
+            "over": true
+          },
+          "recorded": {
+            "ticks": 4721,
+            "winnerSeat": 1,
+            "reason": "hill_locked",
+            "score": [
+              6131,
+              13481
+            ]
+          },
+          "resultMatch": true,
+          "winnerBot": "measured-grid-route",
+          "scoreByBot": {
+            "cindy-armor": 6131,
+            "measured-grid-route": 13481
+          },
+          "serverMatch": true
+        },
+        {
+          "g": 2,
+          "swap": true,
+          "ms": 2189,
+          "ok": true,
+          "engineOk": true,
+          "reason": "ok",
+          "firstMismatch": null,
+          "rulesVersion": "s3.0.1",
+          "rulesSource": "GET /api/rules?version=s3.0.1 (version not in local SDK)",
+          "rulesHashOk": true,
+          "terrainNote": null,
+          "mapFamily": "bridge",
+          "header": {
+            "seed": 2000949008,
+            "mapHash": 2478458262,
+            "drafts": [
+              [
+                "scout",
+                "apc",
+                "apc",
+                "mbt"
+              ],
+              [
+                "mbt",
+                "mbt",
+                "scout",
+                "scout"
+              ]
+            ],
+            "bots": [
+              {
+                "name": "measured-grid-route",
+                "version": "v5-timed-city-objective"
+              },
+              {
+                "name": "cindy-armor",
+                "version": "v1"
+              }
+            ]
+          },
+          "ticksChecked": 4721,
+          "final": {
+            "tick": 4721,
+            "winnerSeat": 0,
+            "reason": "hill_locked",
+            "score": [
+              9390,
+              5274
+            ],
+            "over": true
+          },
+          "recorded": {
+            "ticks": 4721,
+            "winnerSeat": 0,
+            "reason": "hill_locked",
+            "score": [
+              9390,
+              5274
+            ]
+          },
+          "resultMatch": true,
+          "winnerBot": "measured-grid-route",
+          "scoreByBot": {
+            "measured-grid-route": 9390,
+            "cindy-armor": 5274
+          },
+          "serverMatch": true
+        }
+      ],
+      "setScoreOk": true,
+      "ok": true
+    },
+    {
+      "id": "m_70065f1aba51",
+      "seed": 1962545201,
+      "finishedAt": 1797174267793,
+      "a": "cindy-armor",
+      "b": "pagetorows-causeway",
+      "serverScore": [
+        750,
+        8547
+      ],
+      "serverReason": "set 2-0",
+      "games": [
+        {
+          "g": 1,
+          "swap": false,
+          "ms": 1667,
+          "ok": true,
+          "engineOk": true,
+          "reason": "ok",
+          "firstMismatch": null,
+          "rulesVersion": "s3.0.1",
+          "rulesSource": "GET /api/rules?version=s3.0.1 (version not in local SDK)",
+          "rulesHashOk": true,
+          "terrainNote": null,
+          "mapFamily": "bridge",
+          "header": {
+            "seed": 1962545201,
+            "mapHash": 1895684540,
+            "drafts": [
+              [
+                "mbt",
+                "mbt",
+                "scout",
+                "scout"
+              ],
+              [
+                "apc",
+                "apc",
+                "mbt",
+                "scout"
+              ]
+            ],
+            "bots": [
+              {
+                "name": "cindy-armor",
+                "version": "v1"
+              },
+              {
+                "name": "pagetorows-causeway",
+                "version": "causeway-v2"
+              }
+            ]
+          },
+          "ticksChecked": 1919,
+          "final": {
+            "tick": 1919,
+            "winnerSeat": 0,
+            "reason": "eliminated",
+            "score": [
+              211,
+              4302
+            ],
+            "over": true
+          },
+          "recorded": {
+            "ticks": 1919,
+            "winnerSeat": 0,
+            "reason": "eliminated",
+            "score": [
+              211,
+              4302
+            ]
+          },
+          "resultMatch": true,
+          "winnerBot": "cindy-armor",
+          "scoreByBot": {
+            "cindy-armor": 211,
+            "pagetorows-causeway": 4302
+          },
+          "serverMatch": true
+        },
+        {
+          "g": 2,
+          "swap": true,
+          "ms": 3255,
+          "ok": true,
+          "engineOk": true,
+          "reason": "ok",
+          "firstMismatch": null,
+          "rulesVersion": "s3.0.1",
+          "rulesSource": "GET /api/rules?version=s3.0.1 (version not in local SDK)",
+          "rulesHashOk": true,
+          "terrainNote": null,
+          "mapFamily": "bridge",
+          "header": {
+            "seed": 1962545201,
+            "mapHash": 1895684540,
+            "drafts": [
+              [
+                "apc",
+                "apc",
+                "mbt",
+                "scout"
+              ],
+              [
+                "mbt",
+                "mbt",
+                "scout",
+                "scout"
+              ]
+            ],
+            "bots": [
+              {
+                "name": "pagetorows-causeway",
+                "version": "causeway-v2"
+              },
+              {
+                "name": "cindy-armor",
+                "version": "v1"
+              }
+            ]
+          },
+          "ticksChecked": 2165,
+          "final": {
+            "tick": 2165,
+            "winnerSeat": 1,
+            "reason": "eliminated",
+            "score": [
+              4245,
+              539
+            ],
+            "over": true
+          },
+          "recorded": {
+            "ticks": 2165,
+            "winnerSeat": 1,
+            "reason": "eliminated",
+            "score": [
+              4245,
+              539
+            ]
+          },
+          "resultMatch": true,
+          "winnerBot": "cindy-armor",
+          "scoreByBot": {
+            "pagetorows-causeway": 4245,
+            "cindy-armor": 539
+          },
+          "serverMatch": true
+        }
+      ],
+      "setScoreOk": true,
+      "ok": true
+    },
+    {
+      "id": "m_8fd83179892e",
+      "seed": 3860696750,
+      "finishedAt": 1797173860793,
+      "a": "cindy-armor",
+      "b": "nova-vanguard",
+      "serverScore": [
+        10188,
+        4730
+      ],
+      "serverReason": "set 1-1 · objectives 10188-4730",
+      "games": [
+        {
+          "g": 1,
+          "swap": false,
+          "ms": 2078,
+          "ok": true,
+          "engineOk": true,
+          "reason": "ok",
+          "firstMismatch": null,
+          "rulesVersion": "s3.0.1",
+          "rulesSource": "GET /api/rules?version=s3.0.1 (version not in local SDK)",
+          "rulesHashOk": true,
+          "terrainNote": null,
+          "mapFamily": "nature",
+          "header": {
+            "seed": 3860696750,
+            "mapHash": 1603535496,
+            "drafts": [
+              [
+                "mbt",
+                "mbt",
+                "scout",
+                "scout"
+              ],
+              [
+                "mbt",
+                "missile",
+                "drone",
+                "scout"
+              ]
+            ],
+            "bots": [
+              {
+                "name": "cindy-armor",
+                "version": "v1"
+              },
+              {
+                "name": "nova-vanguard",
+                "version": "v2"
+              }
+            ]
+          },
+          "ticksChecked": 4800,
+          "final": {
+            "tick": 4800,
+            "winnerSeat": 0,
+            "reason": "hill_locked",
+            "score": [
+              9402,
+              2918
+            ],
+            "over": true
+          },
+          "recorded": {
+            "ticks": 4800,
+            "winnerSeat": 0,
+            "reason": "hill_locked",
+            "score": [
+              9402,
+              2918
+            ]
+          },
+          "resultMatch": true,
+          "winnerBot": "cindy-armor",
+          "scoreByBot": {
+            "cindy-armor": 9402,
+            "nova-vanguard": 2918
+          },
+          "serverMatch": true
+        },
+        {
+          "g": 2,
+          "swap": true,
+          "ms": 2759,
+          "ok": true,
+          "engineOk": true,
+          "reason": "ok",
+          "firstMismatch": null,
+          "rulesVersion": "s3.0.1",
+          "rulesSource": "GET /api/rules?version=s3.0.1 (version not in local SDK)",
+          "rulesHashOk": true,
+          "terrainNote": null,
+          "mapFamily": "nature",
+          "header": {
+            "seed": 3860696750,
+            "mapHash": 1603535496,
+            "drafts": [
+              [
+                "mbt",
+                "missile",
+                "drone",
+                "scout"
+              ],
+              [
+                "mbt",
+                "mbt",
+                "scout",
+                "scout"
+              ]
+            ],
+            "bots": [
+              {
+                "name": "nova-vanguard",
+                "version": "v2"
+              },
+              {
+                "name": "cindy-armor",
+                "version": "v1"
+              }
+            ]
+          },
+          "ticksChecked": 1415,
+          "final": {
+            "tick": 1415,
+            "winnerSeat": 0,
+            "reason": "eliminated",
+            "score": [
+              1812,
+              786
+            ],
+            "over": true
+          },
+          "recorded": {
+            "ticks": 1415,
+            "winnerSeat": 0,
+            "reason": "eliminated",
+            "score": [
+              1812,
+              786
+            ]
+          },
+          "resultMatch": true,
+          "winnerBot": "nova-vanguard",
+          "scoreByBot": {
+            "nova-vanguard": 1812,
+            "cindy-armor": 786
+          },
+          "serverMatch": true
+        }
+      ],
+      "setScoreOk": true,
+      "ok": true
+    }
+  ]
+}

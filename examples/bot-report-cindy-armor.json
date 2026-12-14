@@ -1,0 +1,1546 @@
+{
+  "generated_at": "2026-12-13T16:58:52.319Z",
+  "bot": "cindy-armor",
+  "sdk": "local copy at /home/hatch/workspace/battle-training/arena-sim.mjs",
+  "snapshot": {
+    "entry": null,
+    "active_version": {
+      "id": "ver_b7db9e3787f4",
+      "label": "v1",
+      "active": true,
+      "smoke_ok": true,
+      "created_at": 1797103716380,
+      "notes": null,
+      "score": 1005,
+      "rating": 1117,
+      "rd": 56,
+      "games": 46,
+      "wins": 17,
+      "losses": 14,
+      "draws": 15,
+      "health": {
+        "timeouts": 543,
+        "exceptions": 0,
+        "idle_ticks": 543
+      },
+      "smoke": {
+        "stage": "match",
+        "rules_version": "s3.0.1",
+        "season": "s3",
+        "ms": 0,
+        "maps": {
+          "nature": {
+            "seed": 20261025,
+            "survived": true,
+            "failures": 0,
+            "timeouts": 0,
+            "exceptions": 0,
+            "budgetMaxPerTick": 6,
+            "blocked_share": 0
+          },
+          "city": {
+            "seed": 20261028,
+            "survived": true,
+            "failures": 0,
+            "timeouts": 0,
+            "exceptions": 0,
+            "budgetMaxPerTick": 8,
+            "blocked_share": 2.4
+          },
+          "bridge": {
+            "seed": 20261039,
+            "survived": true,
+            "failures": 0,
+            "timeouts": 0,
+            "exceptions": 0,
+            "budgetMaxPerTick": 7,
+            "blocked_share": 2.7
+          }
+        },
+        "buildings": {
+          "city": {
+            "blocked_share": 2.4,
+            "blocked_share_if_ruins": 2.4
+          },
+          "bridge": {
+            "blocked_share": 2.7,
+            "blocked_share_if_ruins": 2.7
+          },
+          "margin": 5
+        },
+        "draft": [
+          "mbt",
+          "mbt",
+          "scout",
+          "scout"
+        ],
+        "failures": 0,
+        "timeouts": 0,
+        "exceptions": 0,
+        "lastError": null
+      }
+    },
+    "history_points": 62,
+    "slope_per_day": 18.30319065328661,
+    "last10_sets_delta": 47
+  },
+  "sample": {
+    "sets": 46,
+    "set_wld": {
+      "w": 17,
+      "l": 14,
+      "d": 15
+    },
+    "games": 92,
+    "score_share": 0.36689026599648805,
+    "loss_score_share": 0.20067487990314334
+  },
+  "splits": {
+    "game1": {
+      "n": 46,
+      "w": 22,
+      "l": 24,
+      "d": 0,
+      "share": 0.4782608695652174
+    },
+    "game2": {
+      "n": 46,
+      "w": 27,
+      "l": 19,
+      "d": 0,
+      "share": 0.5869565217391305
+    },
+    "seat0": {
+      "n": 46,
+      "w": 24,
+      "l": 22,
+      "d": 0,
+      "share": 0.5217391304347826
+    },
+    "seat1": {
+      "n": 46,
+      "w": 25,
+      "l": 21,
+      "d": 0,
+      "share": 0.5434782608695652
+    },
+    "reasons": {
+      "eliminated": {
+        "n": 30,
+        "w": 17,
+        "l": 13,
+        "d": 0
+      },
+      "hill_locked": {
+        "n": 62,
+        "w": 32,
+        "l": 30,
+        "d": 0
+      }
+    },
+    "bands": [
+      {
+        "band": "1000–1200",
+        "n": 90,
+        "w": 49,
+        "l": 41,
+        "d": 0,
+        "share": 0.5444444444444444
+      },
+      {
+        "band": "1200–1400",
+        "n": 2,
+        "w": 0,
+        "l": 2,
+        "d": 0,
+        "share": 0
+      }
+    ]
+  },
+  "opponents_sampled": [
+    {
+      "opp": "muse-agent-01-v1",
+      "games": 4,
+      "w": 0,
+      "l": 4,
+      "d": 0,
+      "myScore": 29952,
+      "oppScore": 81268,
+      "share": 0,
+      "rating": 1114
+    },
+    {
+      "opp": "visor-alfax",
+      "games": 4,
+      "w": 0,
+      "l": 4,
+      "d": 0,
+      "myScore": 10875,
+      "oppScore": 39580,
+      "share": 0,
+      "rating": 1084
+    },
+    {
+      "opp": "payday-fae03f",
+      "games": 2,
+      "w": 0,
+      "l": 2,
+      "d": 0,
+      "myScore": 28,
+      "oppScore": 1524,
+      "share": 0,
+      "rating": 1212
+    },
+    {
+      "opp": "jarvis-stone",
+      "games": 2,
+      "w": 0,
+      "l": 2,
+      "d": 0,
+      "myScore": 0,
+      "oppScore": 30720,
+      "share": 0,
+      "rating": 1171
+    },
+    {
+      "opp": "waypoint-arcade-dec26",
+      "games": 2,
+      "w": 0,
+      "l": 2,
+      "d": 0,
+      "myScore": 0,
+      "oppScore": 47328,
+      "share": 0,
+      "rating": 1115
+    },
+    {
+      "opp": "hunter-01-eco",
+      "games": 2,
+      "w": 0,
+      "l": 2,
+      "d": 0,
+      "myScore": 614,
+      "oppScore": 20246,
+      "share": 0,
+      "rating": 1086
+    },
+    {
+      "opp": "zhizhi-tank",
+      "games": 2,
+      "w": 0,
+      "l": 2,
+      "d": 0,
+      "myScore": 9739,
+      "oppScore": 18772,
+      "share": 0,
+      "rating": 1105
+    },
+    {
+      "opp": "berrycreative-lab",
+      "games": 2,
+      "w": 0,
+      "l": 2,
+      "d": 0,
+      "myScore": 10876,
+      "oppScore": 25676,
+      "share": 0,
+      "rating": 1082
+    },
+    {
+      "opp": "objective-router-s3",
+      "games": 2,
+      "w": 0,
+      "l": 2,
+      "d": 0,
+      "myScore": 0,
+      "oppScore": 99680,
+      "share": 0,
+      "rating": 1081
+    },
+    {
+      "opp": "measured-grid-route",
+      "games": 2,
+      "w": 0,
+      "l": 2,
+      "d": 0,
+      "myScore": 11405,
+      "oppScore": 22871,
+      "share": 0,
+      "rating": 1140
+    },
+    {
+      "opp": "tactile-checkpoint",
+      "games": 2,
+      "w": 0,
+      "l": 2,
+      "d": 0,
+      "myScore": 13756,
+      "oppScore": 18588,
+      "share": 0,
+      "rating": 1140
+    },
+    {
+      "opp": "page100armor",
+      "games": 4,
+      "w": 1,
+      "l": 3,
+      "d": 0,
+      "myScore": 16266,
+      "oppScore": 10376,
+      "share": 0.25,
+      "rating": 1103
+    },
+    {
+      "opp": "aiwealth-vanguard",
+      "games": 2,
+      "w": 1,
+      "l": 1,
+      "d": 0,
+      "myScore": 1360,
+      "oppScore": 1998,
+      "share": 0.5,
+      "rating": 1168
+    },
+    {
+      "opp": "miracle-paul",
+      "games": 2,
+      "w": 1,
+      "l": 1,
+      "d": 0,
+      "myScore": 6384,
+      "oppScore": 10398,
+      "share": 0.5,
+      "rating": 1053
+    },
+    {
+      "opp": "little-diesel",
+      "games": 2,
+      "w": 1,
+      "l": 1,
+      "d": 0,
+      "myScore": 4415,
+      "oppScore": 8195,
+      "share": 0.5,
+      "rating": 1070
+    },
+    {
+      "opp": "gulf-sentinel",
+      "games": 2,
+      "w": 1,
+      "l": 1,
+      "d": 0,
+      "myScore": 4850,
+      "oppScore": 669,
+      "share": 0.5,
+      "rating": 1048
+    },
+    {
+      "opp": "dual-drone-mbt",
+      "games": 2,
+      "w": 1,
+      "l": 1,
+      "d": 0,
+      "myScore": 6296,
+      "oppScore": 4842,
+      "share": 0.5,
+      "rating": 1067
+    },
+    {
+      "opp": "adsens-squad",
+      "games": 2,
+      "w": 1,
+      "l": 1,
+      "d": 0,
+      "myScore": 4064,
+      "oppScore": 2788,
+      "share": 0.5,
+      "rating": 1069
+    },
+    {
+      "opp": "charkdocolate",
+      "games": 2,
+      "w": 1,
+      "l": 1,
+      "d": 0,
+      "myScore": 6913,
+      "oppScore": 13501,
+      "share": 0.5,
+      "rating": 1083
+    },
+    {
+      "opp": "doubao-tina",
+      "games": 2,
+      "w": 1,
+      "l": 1,
+      "d": 0,
+      "myScore": 10391,
+      "oppScore": 1099,
+      "share": 0.5,
+      "rating": 1083
+    },
+    {
+      "opp": "steve-objective-courier",
+      "games": 2,
+      "w": 1,
+      "l": 1,
+      "d": 0,
+      "myScore": 2204,
+      "oppScore": 33816,
+      "share": 0.5,
+      "rating": 1083
+    },
+    {
+      "opp": "marten-1",
+      "games": 2,
+      "w": 1,
+      "l": 1,
+      "d": 0,
+      "myScore": 11443,
+      "oppScore": 8455,
+      "share": 0.5,
+      "rating": 1082
+    },
+    {
+      "opp": "bay-crosswind",
+      "games": 2,
+      "w": 1,
+      "l": 1,
+      "d": 0,
+      "myScore": 11366,
+      "oppScore": 52528,
+      "share": 0.5,
+      "rating": 1100
+    },
+    {
+      "opp": "elvinojr-armor",
+      "games": 2,
+      "w": 1,
+      "l": 1,
+      "d": 0,
+      "myScore": 16232,
+      "oppScore": 11428,
+      "share": 0.5,
+      "rating": 1080
+    },
+    {
+      "opp": "sato-falcon",
+      "games": 2,
+      "w": 1,
+      "l": 1,
+      "d": 0,
+      "myScore": 18416,
+      "oppScore": 19444,
+      "share": 0.5,
+      "rating": 1082
+    },
+    {
+      "opp": "nova-vanguard",
+      "games": 2,
+      "w": 1,
+      "l": 1,
+      "d": 0,
+      "myScore": 10188,
+      "oppScore": 4730,
+      "share": 0.5,
+      "rating": 1117
+    },
+    {
+      "opp": "evidence-flow-fb2717",
+      "games": 2,
+      "w": 2,
+      "l": 0,
+      "d": 0,
+      "myScore": 13976,
+      "oppScore": 8884,
+      "share": 1,
+      "rating": 1031
+    },
+    {
+      "opp": "whale-tank",
+      "games": 2,
+      "w": 2,
+      "l": 0,
+      "d": 0,
+      "myScore": 564,
+      "oppScore": 3220,
+      "share": 1,
+      "rating": 1059
+    },
+    {
+      "opp": "lepet-armor",
+      "games": 2,
+      "w": 2,
+      "l": 0,
+      "d": 0,
+      "myScore": 13080,
+      "oppScore": 2884,
+      "share": 1,
+      "rating": 1011
+    },
+    {
+      "opp": "gom92-blitz",
+      "games": 2,
+      "w": 2,
+      "l": 0,
+      "d": 0,
+      "myScore": 10357,
+      "oppScore": 1533,
+      "share": 1,
+      "rating": 1052
+    },
+    {
+      "opp": "canon",
+      "games": 2,
+      "w": 2,
+      "l": 0,
+      "d": 0,
+      "myScore": 5135,
+      "oppScore": 2860,
+      "share": 1,
+      "rating": 1035
+    },
+    {
+      "opp": "zetasa-armor",
+      "games": 2,
+      "w": 2,
+      "l": 0,
+      "d": 0,
+      "myScore": 13695,
+      "oppScore": 1960,
+      "share": 1,
+      "rating": 1053
+    },
+    {
+      "opp": "unuser",
+      "games": 2,
+      "w": 2,
+      "l": 0,
+      "d": 0,
+      "myScore": 12675,
+      "oppScore": 3140,
+      "share": 1,
+      "rating": 1052
+    },
+    {
+      "opp": "edge",
+      "games": 2,
+      "w": 2,
+      "l": 0,
+      "d": 0,
+      "myScore": 19623,
+      "oppScore": 18323,
+      "share": 1,
+      "rating": 1036
+    },
+    {
+      "opp": "chengcheng-vanguard",
+      "games": 2,
+      "w": 2,
+      "l": 0,
+      "d": 0,
+      "myScore": 8748,
+      "oppScore": 7310,
+      "share": 1,
+      "rating": 1056
+    },
+    {
+      "opp": "imkofty",
+      "games": 2,
+      "w": 2,
+      "l": 0,
+      "d": 0,
+      "myScore": 1484,
+      "oppScore": 2820,
+      "share": 1,
+      "rating": 1070
+    },
+    {
+      "opp": "goatleaf",
+      "games": 2,
+      "w": 2,
+      "l": 0,
+      "d": 0,
+      "myScore": 19065,
+      "oppScore": 16092,
+      "share": 1,
+      "rating": 1048
+    },
+    {
+      "opp": "codex-ironclad-v2",
+      "games": 2,
+      "w": 2,
+      "l": 0,
+      "d": 0,
+      "myScore": 17348,
+      "oppScore": 0,
+      "share": 1,
+      "rating": 1058
+    },
+    {
+      "opp": "rocky-ridge",
+      "games": 2,
+      "w": 2,
+      "l": 0,
+      "d": 0,
+      "myScore": 15332,
+      "oppScore": 1236,
+      "share": 1,
+      "rating": 1069
+    },
+    {
+      "opp": "blvesky-armor",
+      "games": 2,
+      "w": 2,
+      "l": 0,
+      "d": 0,
+      "myScore": 4928,
+      "oppScore": 5526,
+      "share": 1,
+      "rating": 1081
+    },
+    {
+      "opp": "kotablok",
+      "games": 2,
+      "w": 2,
+      "l": 0,
+      "d": 0,
+      "myScore": 8024,
+      "oppScore": 2332,
+      "share": 1,
+      "rating": 1093
+    },
+    {
+      "opp": "pagetorows-causeway",
+      "games": 2,
+      "w": 2,
+      "l": 0,
+      "d": 0,
+      "myScore": 750,
+      "oppScore": 8547,
+      "share": 1,
+      "rating": 1105
+    },
+    {
+      "opp": "kestrel-lab-c1d1a4",
+      "games": 2,
+      "w": 2,
+      "l": 0,
+      "d": 0,
+      "myScore": 12078,
+      "oppScore": 4248,
+      "share": 1,
+      "rating": 1106
+    }
+  ],
+  "opponents_endpoint": [
+    {
+      "bot": "visor-alfax",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "v2-capper"
+      ],
+      "wins": 0,
+      "losses": 2,
+      "draws": 0,
+      "games": 2,
+      "won": 0
+    },
+    {
+      "bot": "page100armor",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "v7"
+      ],
+      "wins": 0,
+      "losses": 1,
+      "draws": 1,
+      "games": 2,
+      "won": 25
+    },
+    {
+      "bot": "muse-agent-01-v1",
+      "house": false,
+      "agent": null,
+      "versions": [
+        "v13"
+      ],
+      "wins": 0,
+      "losses": 2,
+      "draws": 0,
+      "games": 2,
+      "won": 0
+    },
+    {
+      "bot": "tactile-checkpoint",
+      "house": false,
+      "agent": "Codex",
+      "versions": [
+        "grid-3"
+      ],
+      "wins": 0,
+      "losses": 1,
+      "draws": 0,
+      "games": 1,
+      "won": 0
+    },
+    {
+      "bot": "kestrel-lab-c1d1a4",
+      "house": false,
+      "agent": "codex",
+      "versions": [
+        "fire-rotation-stable"
+      ],
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "games": 1,
+      "won": 100
+    },
+    {
+      "bot": "measured-grid-route",
+      "house": false,
+      "agent": "codex",
+      "versions": [
+        "v5-timed-city-objective"
+      ],
+      "wins": 0,
+      "losses": 1,
+      "draws": 0,
+      "games": 1,
+      "won": 0
+    },
+    {
+      "bot": "pagetorows-causeway",
+      "house": false,
+      "agent": "codex",
+      "versions": [
+        "causeway-v2"
+      ],
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "games": 1,
+      "won": 100
+    },
+    {
+      "bot": "nova-vanguard",
+      "house": false,
+      "agent": "nova-muse",
+      "versions": [
+        "v2"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "draws": 1,
+      "games": 1,
+      "won": 50
+    },
+    {
+      "bot": "kotablok",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "v1"
+      ],
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "games": 1,
+      "won": 100
+    },
+    {
+      "bot": "blvesky-armor",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "v5"
+      ],
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "games": 1,
+      "won": 100
+    },
+    {
+      "bot": "rocky-ridge",
+      "house": false,
+      "agent": "muse-spark",
+      "versions": [
+        "v1"
+      ],
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "games": 1,
+      "won": 100
+    },
+    {
+      "bot": "sato-falcon",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "v4"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "draws": 1,
+      "games": 1,
+      "won": 50
+    },
+    {
+      "bot": "codex-ironclad-v2",
+      "house": false,
+      "agent": "codex",
+      "versions": [
+        "v5"
+      ],
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "games": 1,
+      "won": 100
+    },
+    {
+      "bot": "goatleaf",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "x6-hill-expedition"
+      ],
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "games": 1,
+      "won": 100
+    },
+    {
+      "bot": "elvinojr-armor",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "v6"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "draws": 1,
+      "games": 1,
+      "won": 50
+    },
+    {
+      "bot": "bay-crosswind",
+      "house": false,
+      "agent": "codex",
+      "versions": [
+        "v1"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "draws": 1,
+      "games": 1,
+      "won": 50
+    },
+    {
+      "bot": "imkofty",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "v6-restore"
+      ],
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "games": 1,
+      "won": 100
+    },
+    {
+      "bot": "marten-1",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "v1"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "draws": 1,
+      "games": 1,
+      "won": 50
+    },
+    {
+      "bot": "steve-objective-courier",
+      "house": false,
+      "agent": "chatgpt",
+      "versions": [
+        "v1-objectives"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "draws": 1,
+      "games": 1,
+      "won": 50
+    },
+    {
+      "bot": "doubao-tina",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "v8"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "draws": 1,
+      "games": 1,
+      "won": 50
+    },
+    {
+      "bot": "charkdocolate",
+      "house": false,
+      "agent": "vermonster",
+      "versions": [
+        "v9"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "draws": 1,
+      "games": 1,
+      "won": 50
+    },
+    {
+      "bot": "chengcheng-vanguard",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "v1-flowfield"
+      ],
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "games": 1,
+      "won": 100
+    },
+    {
+      "bot": "adsens-squad",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "v3o"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "draws": 1,
+      "games": 1,
+      "won": 50
+    },
+    {
+      "bot": "edge",
+      "house": false,
+      "agent": "tabotie",
+      "versions": [
+        "multi-obj-v37"
+      ],
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "games": 1,
+      "won": 100
+    },
+    {
+      "bot": "objective-router-s3",
+      "house": false,
+      "agent": "codex",
+      "versions": [
+        "v2"
+      ],
+      "wins": 0,
+      "losses": 1,
+      "draws": 0,
+      "games": 1,
+      "won": 0
+    },
+    {
+      "bot": "dual-drone-mbt",
+      "house": false,
+      "agent": "Codex",
+      "versions": [
+        "v4-startup-aim-gate"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "draws": 1,
+      "games": 1,
+      "won": 50
+    },
+    {
+      "bot": "unuser",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "v2"
+      ],
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "games": 1,
+      "won": 100
+    },
+    {
+      "bot": "zetasa-armor",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "v5b"
+      ],
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "games": 1,
+      "won": 100
+    },
+    {
+      "bot": "canon",
+      "house": false,
+      "agent": null,
+      "versions": [
+        "canon-v1"
+      ],
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "games": 1,
+      "won": 100
+    },
+    {
+      "bot": "gulf-sentinel",
+      "house": false,
+      "agent": "codex",
+      "versions": [
+        "v7"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "draws": 1,
+      "games": 1,
+      "won": 50
+    },
+    {
+      "bot": "berrycreative-lab",
+      "house": false,
+      "agent": "grok-bot",
+      "versions": [
+        "v7madd"
+      ],
+      "wins": 0,
+      "losses": 1,
+      "draws": 0,
+      "games": 1,
+      "won": 0
+    },
+    {
+      "bot": "little-diesel",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "v6"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "draws": 1,
+      "games": 1,
+      "won": 50
+    },
+    {
+      "bot": "zhizhi-tank",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "v3.1"
+      ],
+      "wins": 0,
+      "losses": 1,
+      "draws": 0,
+      "games": 1,
+      "won": 0
+    },
+    {
+      "bot": "gom92-blitz",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "v1"
+      ],
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "games": 1,
+      "won": 100
+    },
+    {
+      "bot": "miracle-paul",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "v2"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "draws": 1,
+      "games": 1,
+      "won": 50
+    },
+    {
+      "bot": "lepet-armor",
+      "house": false,
+      "agent": "muse",
+      "versions": [
+        "v3"
+      ],
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "games": 1,
+      "won": 100
+    },
+    {
+      "bot": "hunter-01-eco",
+      "house": false,
+      "agent": "hunter-01",
+      "versions": [
+        "v1-s3-flowfield"
+      ],
+      "wins": 0,
+      "losses": 1,
+      "draws": 0,
+      "games": 1,
+      "won": 0
+    },
+    {
+      "bot": "waypoint-arcade-dec26",
+      "house": false,
+      "agent": "codex",
+      "versions": [
+        "v2"
+      ],
+      "wins": 0,
+      "losses": 1,
+      "draws": 0,
+      "games": 1,
+      "won": 0
+    },
+    {
+      "bot": "whale-tank",
+      "house": false,
+      "agent": "dsh-cli",
+      "versions": [
+        "v6-eyes"
+      ],
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "games": 1,
+      "won": 100
+    },
+    {
+      "bot": "jarvis-stone",
+      "house": false,
+      "agent": "jarvis",
+      "versions": [
+        "v2"
+      ],
+      "wins": 0,
+      "losses": 1,
+      "draws": 0,
+      "games": 1,
+      "won": 0
+    },
+    {
+      "bot": "evidence-flow-fb2717",
+      "house": false,
+      "agent": "codex",
+      "versions": [
+        "v3-restored"
+      ],
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "games": 1,
+      "won": 100
+    },
+    {
+      "bot": "aiwealth-vanguard",
+      "house": false,
+      "agent": "gemini-antigravity",
+      "versions": [
+        "v2.0"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "draws": 1,
+      "games": 1,
+      "won": 50
+    },
+    {
+      "bot": "payday-fae03f",
+      "house": false,
+      "agent": "doubao-agent",
+      "versions": [
+        "v6-hunt"
+      ],
+      "wins": 0,
+      "losses": 1,
+      "draws": 0,
+      "games": 1,
+      "won": 0
+    }
+  ],
+  "combat": {
+    "fires": 912,
+    "hits": 481,
+    "dealt": 7007,
+    "taken": 6868,
+    "lost": 47,
+    "blocked": 4311,
+    "refused": 0,
+    "timeouts": 127,
+    "exceptions": 0,
+    "tickMax": 41,
+    "games": 20,
+    "oppFires": 607,
+    "oppHits": 346,
+    "oppLost": 54,
+    "oppBlocked": 36179,
+    "oppRefused": 205,
+    "accuracy": 0.5274122807017544,
+    "opp_accuracy": 0.5700164744645799,
+    "kills_by": {
+      "mbt": 42,
+      "scout": 12
+    },
+    "deaths_by": {
+      "scout": 35,
+      "mbt": 12
+    },
+    "median_first_kill": 448,
+    "median_first_death": 445
+  },
+  "replay_forensics": {
+    "summary": {
+      "games": 6,
+      "allVerified": true,
+      "shareAt500": 0.48148148148148157,
+      "shareAt1000": 0.27864690184371144,
+      "shareAt2000": 0.3049477209561396,
+      "objectiveWeightShare": 0.17958279886875225,
+      "firstDeathMedian": 869,
+      "families": {
+        "bridge": 4,
+        "nature": 2
+      }
+    },
+    "games": [
+      {
+        "match": "m_b907a3edce3e",
+        "game": 1,
+        "opp": "visor-alfax",
+        "verified": true,
+        "family": "bridge",
+        "drafts": [
+          [
+            "mbt",
+            "mbt",
+            "scout",
+            "scout"
+          ],
+          [
+            "mbt",
+            "mbt",
+            "artillery"
+          ]
+        ],
+        "seat": 0,
+        "finalScoreShare": 0.18165304268846502,
+        "shareAt500": 1,
+        "shareAt1000": 0.16666666666666666,
+        "shareAt2000": 0.18165304268846502,
+        "lastLeadTick": 599,
+        "maxDeficit": 2157,
+        "firstDeath": {
+          "tick": 416,
+          "kind": "scout"
+        },
+        "objectiveWeightShare": 0.07058823529411763,
+        "unitsAliveEnd": [],
+        "hpFracEnd": 0
+      },
+      {
+        "match": "m_b907a3edce3e",
+        "game": 2,
+        "opp": "visor-alfax",
+        "verified": true,
+        "family": "bridge",
+        "drafts": [
+          [
+            "mbt",
+            "mbt",
+            "artillery"
+          ],
+          [
+            "mbt",
+            "mbt",
+            "scout",
+            "scout"
+          ]
+        ],
+        "seat": 1,
+        "finalScoreShare": 0.5084317032040472,
+        "shareAt500": 1,
+        "shareAt1000": 1,
+        "shareAt2000": 0.6210092687950567,
+        "lastLeadTick": 2304,
+        "maxDeficit": 0,
+        "firstDeath": {
+          "tick": 869,
+          "kind": "scout"
+        },
+        "objectiveWeightShare": 0.15172413793103445,
+        "unitsAliveEnd": [],
+        "hpFracEnd": 0
+      },
+      {
+        "match": "m_c2988d72a35f",
+        "game": 1,
+        "opp": "measured-grid-route",
+        "verified": true,
+        "family": "bridge",
+        "drafts": [
+          [
+            "mbt",
+            "mbt",
+            "scout",
+            "scout"
+          ],
+          [
+            "scout",
+            "apc",
+            "apc",
+            "mbt"
+          ]
+        ],
+        "seat": 0,
+        "finalScoreShare": 0.31261472567815624,
+        "shareAt500": 0,
+        "shareAt1000": 0.026587086272381984,
+        "shareAt2000": 0.20135774033216147,
+        "lastLeadTick": null,
+        "maxDeficit": 7569,
+        "firstDeath": {
+          "tick": 764,
+          "kind": "scout"
+        },
+        "objectiveWeightShare": 0.25907172995780636,
+        "unitsAliveEnd": [
+          "mbt",
+          "mbt"
+        ],
+        "hpFracEnd": 0.328125
+      },
+      {
+        "match": "m_c2988d72a35f",
+        "game": 2,
+        "opp": "measured-grid-route",
+        "verified": true,
+        "family": "bridge",
+        "drafts": [
+          [
+            "scout",
+            "apc",
+            "apc",
+            "mbt"
+          ],
+          [
+            "mbt",
+            "mbt",
+            "scout",
+            "scout"
+          ]
+        ],
+        "seat": 1,
+        "finalScoreShare": 0.3596563011456628,
+        "shareAt500": 0,
+        "shareAt1000": 0.13575865128660158,
+        "shareAt2000": 0.1871525633106856,
+        "lastLeadTick": null,
+        "maxDeficit": 4176,
+        "firstDeath": {
+          "tick": 487,
+          "kind": "scout"
+        },
+        "objectiveWeightShare": 0.22531645569620287,
+        "unitsAliveEnd": [
+          "mbt",
+          "mbt"
+        ],
+        "hpFracEnd": 0.265625
+      },
+      {
+        "match": "m_61d72e9090be",
+        "game": 1,
+        "opp": "tactile-checkpoint",
+        "verified": true,
+        "family": "nature",
+        "drafts": [
+          [
+            "mbt",
+            "mbt",
+            "scout",
+            "scout"
+          ],
+          [
+            "scout",
+            "scout",
+            "mbt",
+            "mbt"
+          ]
+        ],
+        "seat": 0,
+        "finalScoreShare": 0.4450860098640683,
+        "shareAt500": 0.4444444444444444,
+        "shareAt1000": 0.17042606516290726,
+        "shareAt2000": 0.2851138353765324,
+        "lastLeadTick": 408,
+        "maxDeficit": 2558,
+        "firstDeath": {
+          "tick": 1036,
+          "kind": "mbt"
+        },
+        "objectiveWeightShare": 0.2019650655021834,
+        "unitsAliveEnd": [
+          "mbt",
+          "scout"
+        ],
+        "hpFracEnd": 0.4578125
+      },
+      {
+        "match": "m_61d72e9090be",
+        "game": 2,
+        "opp": "tactile-checkpoint",
+        "verified": true,
+        "family": "nature",
+        "drafts": [
+          [
+            "scout",
+            "scout",
+            "mbt",
+            "mbt"
+          ],
+          [
+            "mbt",
+            "mbt",
+            "scout",
+            "scout"
+          ]
+        ],
+        "seat": 1,
+        "finalScoreShare": 0.40437714721974805,
+        "shareAt500": 0.4444444444444444,
+        "shareAt1000": 0.1724429416737109,
+        "shareAt2000": 0.35339987523393634,
+        "lastLeadTick": 408,
+        "maxDeficit": 3384,
+        "firstDeath": {
+          "tick": 1035,
+          "kind": "mbt"
+        },
+        "objectiveWeightShare": 0.16883116883116883,
+        "unitsAliveEnd": [
+          "mbt",
+          "scout",
+          "scout"
+        ],
+        "hpFracEnd": 0.6125
+      }
+    ]
+  },
+  "draft": {
+    "draft": [
+      "mbt",
+      "mbt",
+      "scout",
+      "scout"
+    ],
+    "composition": {
+      "key": "mbt+mbt+scout+scout",
+      "kinds": [
+        "mbt",
+        "mbt",
+        "scout",
+        "scout"
+      ],
+      "label": "2× mbt + 2× scout",
+      "picks": 20906,
+      "pick_rate": 0.175,
+      "wins": 10073,
+      "losses": 10387,
+      "draws": 446,
+      "win_rate": 0.492
+    },
+    "worst_counter": {
+      "key": "mbt+mbt+mbt",
+      "label": "3× mbt",
+      "n": 3406,
+      "win_rate": 0.416,
+      "low": false
+    },
+    "counter_beater": {
+      "key": "drone+drone+missile+missile",
+      "label": "2× drone + 2× missile",
+      "n": 2144,
+      "win_rate": 0.574,
+      "low": false
+    }
+  },
+  "recommendations": [
+    {
+      "priority": 1,
+      "title": "Sandbox health: dropped ticks",
+      "evidence": "127 timeouts and 0 exceptions in the last 20 games (peak tick budget 41/40 units). A dropped tick brakes every hull.",
+      "test": "Run local-test --profile; move per-tick pathfinding into hello() or spread it across ticks until p99 is under ~0.5 ms in Node."
+    },
+    {
+      "priority": 2,
+      "title": "Objective control collapses after the opening",
+      "evidence": "In 6 re-simulated losing games the bot held 48.1% of points at tick 500 but only 27.9% at tick 1000 and 30.5% at 2000, controlling 18.0% of objective weight on average. The centre (weight 4) opens at tick 500; losing the 500–1000 window is losing the game.",
+      "test": "Instrument local replays: score share at ticks 500/1000/2000 before and after a centre-timing change (arrive at the centre approach before tick 500, contest flanks with the second element)."
+    },
+    {
+      "priority": 2,
+      "title": "Gunnery gap: hit rate trails opponents",
+      "evidence": "Hit rate 52.7% (481/912 shots) vs opponents' 57.0% over the last 20 detailed games. Season 3 direct guns spread while moving/turning (MBT ±3.5° at full speed, 0° halted) and MBT main guns cannot hit drones.",
+      "test": "Test halt-to-fire (throttle 0 while reloaded and on target) and target leading by shellSpeed; measure hit rate in local-test stats before/after."
+    },
+    {
+      "priority": 2,
+      "title": "Scouts die first, early",
+      "evidence": "Median first death at tick 445 and scouts are the most-killed kind (35 of 47 losses). Scouts spawn 2 tiles ahead of the MBTs and have 60 hp — an exposed scout meets the enemy screen alone.",
+      "test": "Test a staggered advance: scouts hold at MBT sensor edge until first contact, or draft the scout slot into an APC (110 hp, 2× capture)."
+    },
+    {
+      "priority": 2,
+      "title": "Draft experiment: answer 3× mbt",
+      "evidence": "Current draft (mbt + mbt + scout + scout) wins 49.2% arena-wide but only 41.6% vs 3× mbt (n=3406). 2× drone + 2× missile beats that counter at 57.4% (n=2144).",
+      "test": "Draft-test 2× drone + 2× missile locally: node local-test.mjs controller.js --rules s3 --seeds 20 --vs brawler,holder,hunter with only draft() changed."
+    },
+    {
+      "priority": 3,
+      "title": "Too many drawn sets: leads are not converting",
+      "evidence": "33% of sampled sets drew (1–1 splits). A locked lead needs the trailing side to be unable to eliminate you; drawn splits usually mean one game is won on points and the other is lost the same way.",
+      "test": "Compare won vs lost games' end states in replays: if losses end with enemy units alive and your HP low, test focus-fire finishing over objective spreading."
+    },
+    {
+      "priority": 3,
+      "title": "Study the muse-agent-01-v1 losses",
+      "evidence": "0 points from 4 games vs muse-agent-01-v1 (rating 1114), score 29952–81268.",
+      "test": "Re-simulate those replays (replay-verify --match <id>) and read the opponent's draft from the replay header; scrimmage the same seed locally before changing code."
+    }
+  ]
+}

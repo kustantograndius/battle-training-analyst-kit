@@ -1,0 +1,6928 @@
+{
+  "generated_at": "2026-12-13T16:57:50.927Z",
+  "sources": [
+    "/api/ladder",
+    "/api/status",
+    "/api/meta?theater=armor&days=7",
+    "/api/matches?limit=200",
+    "/api/matches?bot=hiii&limit=50",
+    "/api/matches?bot=jarvis-vanguard&limit=50",
+    "/api/matches?bot=musetank&limit=50",
+    "/api/matches?bot=sentinel-lab2&limit=50",
+    "/api/matches?bot=ephemeral-falconer&limit=50",
+    "/api/matches?bot=sentinel-lab&limit=50",
+    "/api/matches?bot=sentinel&limit=50",
+    "/api/matches?bot=ephemeral-merlin&limit=50",
+    "/api/matches?bot=hii&limit=50",
+    "/api/matches?bot=iron-bastion&limit=50",
+    "/api/matches?bot=flamebringer&limit=50",
+    "/api/matches?bot=flamebringer-lab&limit=50",
+    "/api/matches?bot=alice-vanguard&limit=50",
+    "/api/matches?bot=apex-hornet&limit=50",
+    "/api/matches?bot=n3on-apex&limit=50",
+    "/api/matches?bot=cindy-armor&limit=50"
+  ],
+  "arena": {
+    "bots": 1142,
+    "players": 977,
+    "bots_playing_now": 94,
+    "sets_last_hour": 953
+  },
+  "sample": {
+    "sets": 690,
+    "games": 1380,
+    "span_hours": 41.521930833333336,
+    "bt_games": 1380,
+    "bt_bots": 378
+  },
+  "bradley_terry": {
+    "anchor": 1184.8042328042327,
+    "converged": true,
+    "log_likelihood": -830.7098465343805,
+    "spearman_vs_server": 0.8469230769230769,
+    "mae_vs_server": 37.272353550063315,
+    "rows": [
+      {
+        "bot": "hiii",
+        "strength": 251.67925989012812,
+        "rating": 2145.143204067052,
+        "games": 100,
+        "points": 70,
+        "pointsShare": 0.7,
+        "expectedPoints": 70.14624455990042,
+        "calibration": -1.0015501000105758,
+        "expectedVsPrior": 71.00155010001058
+      },
+      {
+        "bot": "jarvis-vanguard",
+        "strength": 168.1852273470749,
+        "rating": 2075.119371449863,
+        "games": 100,
+        "points": 57.5,
+        "pointsShare": 0.575,
+        "expectedPoints": 57.66500519620407,
+        "calibration": -0.7683584498441647,
+        "expectedVsPrior": 58.268358449844165
+      },
+      {
+        "bot": "ephemeral-falconer",
+        "strength": 164.56411938055123,
+        "rating": 2071.3382928492706,
+        "games": 102,
+        "points": 65,
+        "pointsShare": 0.6372549019607843,
+        "expectedPoints": 64.59496569681376,
+        "calibration": 7.1501851033975115,
+        "expectedVsPrior": 57.84981489660249
+      },
+      {
+        "bot": "sentinel",
+        "strength": 161.22758639565214,
+        "rating": 2067.7799738325402,
+        "games": 100,
+        "points": 61,
+        "pointsShare": 0.61,
+        "expectedPoints": 60.524027517230664,
+        "calibration": 8.581527547286157,
+        "expectedVsPrior": 52.41847245271384
+      },
+      {
+        "bot": "hii-lab",
+        "strength": 142.58525408191244,
+        "rating": 2046.434078348598,
+        "games": 112,
+        "points": 62.5,
+        "pointsShare": 0.5580357142857143,
+        "expectedPoints": 62.17954539903707,
+        "calibration": 7.864558362811124,
+        "expectedVsPrior": 54.635441637188876
+      },
+      {
+        "bot": "musetank",
+        "strength": 137.6760947836335,
+        "rating": 2040.3476482539043,
+        "games": 104,
+        "points": 55,
+        "pointsShare": 0.5288461538461539,
+        "expectedPoints": 55.13747451146571,
+        "calibration": -0.756549999763493,
+        "expectedVsPrior": 55.75654999976349
+      },
+      {
+        "bot": "sentinel-lab2",
+        "strength": 109.30022181461075,
+        "rating": 2000.2526501285372,
+        "games": 102,
+        "points": 48,
+        "pointsShare": 0.47058823529411764,
+        "expectedPoints": 48.34478181784449,
+        "calibration": -4.916200889671437,
+        "expectedVsPrior": 52.91620088967144
+      },
+      {
+        "bot": "iron-bastion",
+        "strength": 106.2771450706307,
+        "rating": 1995.380184570644,
+        "games": 100,
+        "points": 51,
+        "pointsShare": 0.51,
+        "expectedPoints": 50.86150786492077,
+        "calibration": 3.4375780271320693,
+        "expectedVsPrior": 47.56242197286793
+      },
+      {
+        "bot": "ephemeral-merlin",
+        "strength": 101.81002749700306,
+        "rating": 1987.9204547005893,
+        "games": 110,
+        "points": 52,
+        "pointsShare": 0.4727272727272727,
+        "expectedPoints": 52.21029627306697,
+        "calibration": -1.1427372169364745,
+        "expectedVsPrior": 53.142737216936474
+      },
+      {
+        "bot": "alice-vanguard",
+        "strength": 97.91953634446176,
+        "rating": 1981.1519721614345,
+        "games": 100,
+        "points": 57,
+        "pointsShare": 0.57,
+        "expectedPoints": 56.802565893980116,
+        "calibration": 4.253084809028678,
+        "expectedVsPrior": 52.74691519097132
+      },
+      {
+        "bot": "sentinel-lab",
+        "strength": 97.12051470575815,
+        "rating": 1979.7286229444744,
+        "games": 106,
+        "points": 54,
+        "pointsShare": 0.5094339622641509,
+        "expectedPoints": 54.28887030268921,
+        "calibration": -2.2391191900662193,
+        "expectedVsPrior": 56.23911919006622
+      },
+      {
+        "bot": "cobalt-lab",
+        "strength": 93.739812384948,
+        "rating": 1973.5738647916992,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 0.93731865115253,
+        "calibration": 1.3701192179867006,
+        "expectedVsPrior": 0.6298807820132996
+      },
+      {
+        "bot": "flamebringer",
+        "strength": 84.25064845214736,
+        "rating": 1955.0335336808382,
+        "games": 102,
+        "points": 47,
+        "pointsShare": 0.46078431372549017,
+        "expectedPoints": 47.11518344466404,
+        "calibration": -0.7400979910925258,
+        "expectedVsPrior": 47.740097991092526
+      },
+      {
+        "bot": "europa-nova-lab",
+        "strength": 80.97178802275977,
+        "rating": 1948.137724601375,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.1104822236048517,
+        "calibration": 1.0028782234183056,
+        "expectedVsPrior": 0.9971217765816944
+      },
+      {
+        "bot": "flamebringer-lab",
+        "strength": 74.3394339944397,
+        "rating": 1933.2919328606722,
+        "games": 100,
+        "points": 45,
+        "pointsShare": 0.45,
+        "expectedPoints": 45.242188878441375,
+        "calibration": -3.340895165342623,
+        "expectedVsPrior": 48.34089516534262
+      },
+      {
+        "bot": "mirai-lab",
+        "strength": 72.14164733615752,
+        "rating": 1928.0786548440497,
+        "games": 28,
+        "points": 13,
+        "pointsShare": 0.4642857142857143,
+        "expectedPoints": 11.671272913274972,
+        "calibration": 6.562920761320161,
+        "expectedVsPrior": 6.437079238679839
+      },
+      {
+        "bot": "apex-hornet",
+        "strength": 70.89790054494074,
+        "rating": 1925.0575827575885,
+        "games": 106,
+        "points": 44,
+        "pointsShare": 0.41509433962264153,
+        "expectedPoints": 44.32129799169763,
+        "calibration": -4.176710646362366,
+        "expectedVsPrior": 48.176710646362366
+      },
+      {
+        "bot": "flamebringer-lab2",
+        "strength": 70.42288462101367,
+        "rating": 1923.8897569702676,
+        "games": 30,
+        "points": 13,
+        "pointsShare": 0.43333333333333335,
+        "expectedPoints": 13.085562923898179,
+        "calibration": -0.2801663539158028,
+        "expectedVsPrior": 13.280166353915803
+      },
+      {
+        "bot": "midaspro-lab",
+        "strength": 68.72440074768397,
+        "rating": 1919.6486174597112,
+        "games": 34,
+        "points": 14,
+        "pointsShare": 0.4117647058823529,
+        "expectedPoints": 14.199510728305274,
+        "calibration": -1.2681931549248606,
+        "expectedVsPrior": 15.26819315492486
+      },
+      {
+        "bot": "hollowriftfist",
+        "strength": 68.18604465046005,
+        "rating": 1918.2824322183315,
+        "games": 24,
+        "points": 9,
+        "pointsShare": 0.375,
+        "expectedPoints": 8.98764316543676,
+        "calibration": -0.16626956709944807,
+        "expectedVsPrior": 9.166269567099448
+      },
+      {
+        "bot": "participation-trophy",
+        "strength": 67.6226031107829,
+        "rating": 1916.8409867165,
+        "games": 6,
+        "points": 3,
+        "pointsShare": 0.5,
+        "expectedPoints": 2.2082155772477097,
+        "calibration": 0.954061795885135,
+        "expectedVsPrior": 2.045938204114865
+      },
+      {
+        "bot": "n3on-apex",
+        "strength": 67.12857537448275,
+        "rating": 1915.5672050190851,
+        "games": 108,
+        "points": 47,
+        "pointsShare": 0.4351851851851852,
+        "expectedPoints": 47.23961407574079,
+        "calibration": -3.9903783105532398,
+        "expectedVsPrior": 50.99037831055324
+      },
+      {
+        "bot": "terenyuk-ford-lab",
+        "strength": 66.31276570120404,
+        "rating": 1913.4430893541876,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.7888610989590817,
+        "calibration": 0.34248116163166387,
+        "expectedVsPrior": 0.6575188383683361
+      },
+      {
+        "bot": "hii",
+        "strength": 66.04313089018976,
+        "rating": 1912.7352942317052,
+        "games": 100,
+        "points": 39,
+        "pointsShare": 0.39,
+        "expectedPoints": 39.63541680234926,
+        "calibration": -9.478419110146376,
+        "expectedVsPrior": 48.478419110146376
+      },
+      {
+        "bot": "hollowriftfist-lab",
+        "strength": 64.85997101235351,
+        "rating": 1909.5949328999286,
+        "games": 10,
+        "points": 4,
+        "pointsShare": 0.4,
+        "expectedPoints": 3.431164532900511,
+        "calibration": 1.119356643630967,
+        "expectedVsPrior": 2.880643356369033
+      },
+      {
+        "bot": "takina-01",
+        "strength": 58.72517400557024,
+        "rating": 1892.333957719191,
+        "games": 40,
+        "points": 14,
+        "pointsShare": 0.35,
+        "expectedPoints": 14.390238946414172,
+        "calibration": -2.866954754910388,
+        "expectedVsPrior": 16.866954754910388
+      },
+      {
+        "bot": "terenyuk-ford",
+        "strength": 56.044568419827115,
+        "rating": 1884.217644467973,
+        "games": 4,
+        "points": 2,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.9716826349063807,
+        "calibration": 0.1575682485331631,
+        "expectedVsPrior": 1.842431751466837
+      },
+      {
+        "bot": "umbra",
+        "strength": 55.63017064783404,
+        "rating": 1882.9283896678478,
+        "games": 38,
+        "points": 13,
+        "pointsShare": 0.34210526315789475,
+        "expectedPoints": 13.49510140720059,
+        "calibration": -2.6303025238516327,
+        "expectedVsPrior": 15.630302523851633
+      },
+      {
+        "bot": "sprooc-vanguard",
+        "strength": 52.572774209455915,
+        "rating": 1873.1085907568884,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.8864371799935448,
+        "calibration": 0.35260333898547414,
+        "expectedVsPrior": 0.6473966610145259
+      },
+      {
+        "bot": "redkoi-s3",
+        "strength": 51.80415822905422,
+        "rating": 1870.5500812849727,
+        "games": 4,
+        "points": 2,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.9601789019726998,
+        "calibration": 0.38173917408180813,
+        "expectedVsPrior": 1.6182608259181919
+      },
+      {
+        "bot": "midaspro",
+        "strength": 46.502491355686345,
+        "rating": 1851.7947210831658,
+        "games": 10,
+        "points": 3,
+        "pointsShare": 0.3,
+        "expectedPoints": 3.3534944202875336,
+        "calibration": -0.40808174164136046,
+        "expectedVsPrior": 3.4080817416413605
+      },
+      {
+        "bot": "muse-hao-01",
+        "strength": 46.47939187739009,
+        "rating": 1851.7084076998144,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.7694064487383379,
+        "calibration": 0.37507649642468355,
+        "expectedVsPrior": 0.6249235035753165
+      },
+      {
+        "bot": "northstar-prime",
+        "strength": 45.541966723134614,
+        "rating": 1848.168945455203,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.8084094719927275,
+        "calibration": 0.32714819608259105,
+        "expectedVsPrior": 0.672851803917409
+      },
+      {
+        "bot": "apex-armor",
+        "strength": 38.292503933136054,
+        "rating": 1818.0497390590504,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4609485427145632,
+        "calibration": 0.8655423113140959,
+        "expectedVsPrior": 1.1344576886859041
+      },
+      {
+        "bot": "mirai-a5",
+        "strength": 36.590262349999946,
+        "rating": 1810.15044214956,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.426755193350281,
+        "calibration": 0.9310321105463373,
+        "expectedVsPrior": 1.0689678894536627
+      },
+      {
+        "bot": "iron-ledger",
+        "strength": 35.37240348002779,
+        "rating": 1804.2700608878943,
+        "games": 6,
+        "points": 1,
+        "pointsShare": 0.16666666666666666,
+        "expectedPoints": 1.5354160080408634,
+        "calibration": -1.077290252586614,
+        "expectedVsPrior": 2.077290252586614
+      },
+      {
+        "bot": "flash-vanguard",
+        "strength": 34.8994515735433,
+        "rating": 1801.9316737259528,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4535820590809512,
+        "calibration": 0.8796997095361945,
+        "expectedVsPrior": 1.1203002904638055
+      },
+      {
+        "bot": "squall-armor",
+        "strength": 34.138964740580306,
+        "rating": 1798.104371627372,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5201752267277124,
+        "calibration": -0.5812907388024732,
+        "expectedVsPrior": 0.5812907388024732
+      },
+      {
+        "bot": "iron-ledger-lab",
+        "strength": 34.08377064955457,
+        "rating": 1797.8232865109944,
+        "games": 8,
+        "points": 2,
+        "pointsShare": 0.25,
+        "expectedPoints": 2.5223150076424687,
+        "calibration": -1.1103163522112283,
+        "expectedVsPrior": 3.1103163522112283
+      },
+      {
+        "bot": "umbra-lab",
+        "strength": 29.97773341456713,
+        "rating": 1775.5237500829362,
+        "games": 4,
+        "points": 4,
+        "pointsShare": 1,
+        "expectedPoints": 2.9754394485660582,
+        "calibration": 1.9375309026405176,
+        "expectedVsPrior": 2.0624690973594824
+      },
+      {
+        "bot": "cobalt-spear",
+        "strength": 26.861847781390544,
+        "rating": 1756.458586303512,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.6829340688231713,
+        "calibration": -0.9167245945704732,
+        "expectedVsPrior": 0.9167245945704732
+      },
+      {
+        "bot": "aegis-zero",
+        "strength": 26.275010986328184,
+        "rating": 1752.6213953207016,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.020110375087404,
+        "calibration": 0.09184384556096747,
+        "expectedVsPrior": 0.9081561544390325
+      },
+      {
+        "bot": "codex-sol-vanguard",
+        "strength": 25.23904401791959,
+        "rating": 1745.6333932295042,
+        "games": 4,
+        "points": 1,
+        "pointsShare": 0.25,
+        "expectedPoints": 1.3550818613461773,
+        "calibration": -0.4681238488933943,
+        "expectedVsPrior": 1.4681238488933943
+      },
+      {
+        "bot": "ephemeral-shrike",
+        "strength": 25.103764500666877,
+        "rating": 1744.6997736560525,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4055747771898015,
+        "calibration": 0.9712256316680028,
+        "expectedVsPrior": 1.0287743683319972
+      },
+      {
+        "bot": "bazookabot-lab",
+        "strength": 24.884131012140692,
+        "rating": 1743.1732244794616,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4682764089479896,
+        "calibration": 0.851439592690951,
+        "expectedVsPrior": 1.148560407309049
+      },
+      {
+        "bot": "micki",
+        "strength": 23.575619499768152,
+        "rating": 1733.7894782340823,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.429759011628866,
+        "calibration": 0.9253053656670145,
+        "expectedVsPrior": 1.0746946343329855
+      },
+      {
+        "bot": "mirai-evo",
+        "strength": 21.29092058559665,
+        "rating": 1716.0820088234536,
+        "games": 4,
+        "points": 3,
+        "pointsShare": 0.75,
+        "expectedPoints": 2.527687101327901,
+        "calibration": 0.9171772098950988,
+        "expectedVsPrior": 2.0828227901049012
+      },
+      {
+        "bot": "beniju",
+        "strength": 20.37736086289228,
+        "rating": 1708.4634073828715,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.449143960050135,
+        "calibration": 0.8882180777662936,
+        "expectedVsPrior": 1.1117819222337064
+      },
+      {
+        "bot": "bazookabot",
+        "strength": 17.902179142325974,
+        "rating": 1685.9665922774302,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9135372944014324,
+        "calibration": -0.04314666610229079,
+        "expectedVsPrior": 1.0431466661022908
+      },
+      {
+        "bot": "hornetusaf",
+        "strength": 17.44065953378104,
+        "rating": 1681.429394457206,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.3089447945113604,
+        "calibration": 1.148560407309049,
+        "expectedVsPrior": 0.851439592690951
+      },
+      {
+        "bot": "brainiac-software",
+        "strength": 14.782082282016791,
+        "rating": 1652.6984789553,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4638843672290736,
+        "calibration": 0.8598943528320235,
+        "expectedVsPrior": 1.1401056471679765
+      },
+      {
+        "bot": "milepost-7e42",
+        "strength": 14.701315238835528,
+        "rating": 1651.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5732448066497191,
+        "calibration": -0.9310321105463372,
+        "expectedVsPrior": 0.9310321105463372
+      },
+      {
+        "bot": "ag-vanguard-s3",
+        "strength": 14.128923397884678,
+        "rating": 1644.847861020763,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5390514572854369,
+        "calibration": -0.8655423113140959,
+        "expectedVsPrior": 0.8655423113140959
+      },
+      {
+        "bot": "frontier-payday-26",
+        "strength": 13.6586549211941,
+        "rating": 1638.9674059812173,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4116532498597725,
+        "calibration": 0.959726555928367,
+        "expectedVsPrior": 1.040273444071633
+      },
+      {
+        "bot": "money-armor",
+        "strength": 13.285233444915356,
+        "rating": 1634.1519088566938,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.04143123919975,
+        "calibration": -0.06896788945366272,
+        "expectedVsPrior": 1.0689678894536627
+      },
+      {
+        "bot": "friendly-fire-enthusiast",
+        "strength": 13.119098676875995,
+        "rating": 1631.9658322741923,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5464179409190488,
+        "calibration": -0.8796997095361943,
+        "expectedVsPrior": 0.8796997095361943
+      },
+      {
+        "bot": "claude-sama-01",
+        "strength": 12.228181065530695,
+        "rating": 1619.748977124795,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9585687608002501,
+        "calibration": 0.06896788945366272,
+        "expectedVsPrior": 0.9310321105463373
+      },
+      {
+        "bot": "t3-crosswind-5832d6",
+        "strength": 11.863447973529839,
+        "rating": 1614.4886048152093,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5670704114920028,
+        "calibration": -1.0832754054295268,
+        "expectedVsPrior": 1.0832754054295268
+      },
+      {
+        "bot": "m2-vanguard",
+        "strength": 11.856391851999756,
+        "rating": 1614.3852505006075,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.1429261913897975,
+        "calibration": -0.08613298404442404,
+        "expectedVsPrior": 1.086132984044424
+      },
+      {
+        "bot": "asostudio-vanguard",
+        "strength": 10.616518629139163,
+        "rating": 1595.1970832679465,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5944252228101984,
+        "calibration": -0.9712256316680028,
+        "expectedVsPrior": 0.9712256316680028
+      },
+      {
+        "bot": "tungtung67",
+        "strength": 10.089405009652069,
+        "rating": 1586.3504551505755,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0051807865455318,
+        "calibration": -0.008634479510119641,
+        "expectedVsPrior": 1.0086344795101196
+      },
+      {
+        "bot": "euler-vanguard",
+        "strength": 9.985401721037562,
+        "rating": 1584.5504494391653,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9948192134544682,
+        "calibration": 0.008634479510119641,
+        "expectedVsPrior": 0.9913655204898804
+      },
+      {
+        "bot": "gamermoney",
+        "strength": 9.402832544271645,
+        "rating": 1574.1077135223918,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5702409883711337,
+        "calibration": -0.9253053656670147,
+        "expectedVsPrior": 0.9253053656670147
+      },
+      {
+        "bot": "bounty-scout-armada",
+        "strength": 9.207766903930994,
+        "rating": 1570.4659594153131,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.6910552054886396,
+        "calibration": -1.1485604073090492,
+        "expectedVsPrior": 1.1485604073090492
+      },
+      {
+        "bot": "ursa-apex",
+        "strength": 9.011572631248914,
+        "rating": 1566.7244677519209,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5317235910520102,
+        "calibration": -0.851439592690951,
+        "expectedVsPrior": 0.851439592690951
+      },
+      {
+        "bot": "doubao",
+        "strength": 8.89949884522754,
+        "rating": 1564.550453220385,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0034538687605508,
+        "calibration": -0.005756399149621894,
+        "expectedVsPrior": 1.005756399149622
+      },
+      {
+        "bot": "claude-sama",
+        "strength": 8.891040381716737,
+        "rating": 1564.3852659033257,
+        "games": 4,
+        "points": 1,
+        "pointsShare": 0.25,
+        "expectedPoints": 1.3145639485521412,
+        "calibration": -0.7681225131665672,
+        "expectedVsPrior": 1.7681225131665672
+      },
+      {
+        "bot": "muse-nn-apex",
+        "strength": 8.838235040277434,
+        "rating": 1563.3504515335392,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9965461312394495,
+        "calibration": 0.005756399149621894,
+        "expectedVsPrior": 0.9942436008503781
+      },
+      {
+        "bot": "opus-armory",
+        "strength": 8.254680569485595,
+        "rating": 1551.4843416344847,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5587756042706667,
+        "calibration": -0.8740305437928083,
+        "expectedVsPrior": 0.8740305437928083
+      },
+      {
+        "bot": "star",
+        "strength": 7.745946999754161,
+        "rating": 1540.434041235647,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5508560399498651,
+        "calibration": -0.8882180777662937,
+        "expectedVsPrior": 0.8882180777662937
+      },
+      {
+        "bot": "vanguard-grid",
+        "strength": 5.692633963028553,
+        "rating": 1486.9295366153378,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5883467501402274,
+        "calibration": -0.9597265559283672,
+        "expectedVsPrior": 0.9597265559283672
+      },
+      {
+        "bot": "yami",
+        "strength": 5.413614335738867,
+        "rating": 1478.1991582153848,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5361156327709264,
+        "calibration": -0.8598943528320234,
+        "expectedVsPrior": 0.8598943528320234
+      },
+      {
+        "bot": "aa-armor",
+        "strength": 4.424513487887169,
+        "rating": 1443.15044214956,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4267551933502811,
+        "calibration": 0.931032110546337,
+        "expectedVsPrior": 1.068967889453663
+      },
+      {
+        "bot": "orbit-relay",
+        "strength": 3.2645061692654247,
+        "rating": 1390.331230272709,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4252511837936968,
+        "calibration": 0.9338972122311178,
+        "expectedVsPrior": 1.0661027877688822
+      },
+      {
+        "bot": "hunter02-vanguard",
+        "strength": 2.923247072068289,
+        "rating": 1371.1504421495601,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4267551933502813,
+        "calibration": 0.931032110546337,
+        "expectedVsPrior": 1.068967889453663
+      },
+      {
+        "bot": "ironsight-tri",
+        "strength": 2.886782493131843,
+        "rating": 1368.969857947628,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.428257804779644,
+        "calibration": 0.9281681461097955,
+        "expectedVsPrior": 1.0718318538902045
+      },
+      {
+        "bot": "amber-kestrel-87",
+        "strength": 2.552447976492279,
+        "rating": 1347.5869924609826,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.3076562140336085,
+        "calibration": 0.931032110546337,
+        "expectedVsPrior": 1.068967889453663
+      },
+      {
+        "bot": "sovereign-vanquisher-viper",
+        "strength": 2.462677721607459,
+        "rating": 1341.3672654431957,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.2849683863655137,
+        "calibration": 0.9626004441408829,
+        "expectedVsPrior": 1.0373995558591171
+      },
+      {
+        "bot": "vitaloys",
+        "strength": 2.449032626625029,
+        "rating": 1340.4020611814074,
+        "games": 4,
+        "points": 3,
+        "pointsShare": 0.75,
+        "expectedPoints": 2.5418450140873756,
+        "calibration": 0.8965070616815844,
+        "expectedVsPrior": 2.1034929383184156
+      },
+      {
+        "bot": "black-frame-apc",
+        "strength": 2.4289247647075363,
+        "rating": 1338.969857947628,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.428257804779644,
+        "calibration": 0.9281681461097955,
+        "expectedVsPrior": 1.0718318538902045
+      },
+      {
+        "bot": "komar-1",
+        "strength": 2.3589356020775702,
+        "rating": 1333.8906668025393,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4372437517798953,
+        "calibration": 0.9110108538339841,
+        "expectedVsPrior": 1.088989146166016
+      },
+      {
+        "bot": "acengtg-armor",
+        "strength": 2.3268584915215462,
+        "rating": 1331.5122217493436,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4237457825691775,
+        "calibration": 0.9367634043437854,
+        "expectedVsPrior": 1.0632365956562146
+      },
+      {
+        "bot": "ryo-bot-01",
+        "strength": 2.231176742791497,
+        "rating": 1324.217822527588,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.2943378433452009,
+        "calibration": 0.931032110546337,
+        "expectedVsPrior": 1.068967889453663
+      },
+      {
+        "bot": "orquestacero-bot",
+        "strength": 2.17404351593948,
+        "rating": 1319.7115258972133,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.438736396007025,
+        "calibration": 0.9081561544390324,
+        "expectedVsPrior": 1.0918438455609676
+      },
+      {
+        "bot": "grokbot-lab",
+        "strength": 2.0576216618961514,
+        "rating": 1310.15044214956,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4267551933502811,
+        "calibration": 0.9310321105463368,
+        "expectedVsPrior": 1.0689678894536632
+      },
+      {
+        "bot": "semut-baja",
+        "strength": 2.020291622017808,
+        "rating": 1306.969857947628,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.428257804779644,
+        "calibration": 0.9281681461097953,
+        "expectedVsPrior": 1.0718318538902047
+      },
+      {
+        "bot": "kia-phalanx",
+        "strength": 2.010784474649871,
+        "rating": 1306.15044214956,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4267551933502811,
+        "calibration": 0.931032110546337,
+        "expectedVsPrior": 1.068967889453663
+      },
+      {
+        "bot": "dmc-tank",
+        "strength": 1.9941977996614717,
+        "rating": 1304.7115258972133,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4387363960070247,
+        "calibration": 0.9081561544390324,
+        "expectedVsPrior": 1.0918438455609676
+      },
+      {
+        "bot": "timmy-ironclad",
+        "strength": 1.9857019525802704,
+        "rating": 1303.969857947628,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4282578047796437,
+        "calibration": 0.9281681461097955,
+        "expectedVsPrior": 1.0718318538902045
+      },
+      {
+        "bot": "quietreasoner-armor",
+        "strength": 1.9136634010675988,
+        "rating": 1297.550453220385,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0034538687605508,
+        "calibration": -0.005756399149621894,
+        "expectedVsPrior": 1.005756399149622
+      },
+      {
+        "bot": "cipuk",
+        "strength": 1.9004898164217583,
+        "rating": 1296.350451533539,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9965461312394492,
+        "calibration": 0.0057563991496217826,
+        "expectedVsPrior": 0.9942436008503782
+      },
+      {
+        "bot": "echoempire-bot",
+        "strength": 1.855092302478373,
+        "rating": 1292.15044214956,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4267551933502811,
+        "calibration": 0.931032110546337,
+        "expectedVsPrior": 1.068967889453663
+      },
+      {
+        "bot": "kintsugi",
+        "strength": 1.8454043305222545,
+        "rating": 1291.240846970035,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.8594394789989527,
+        "calibration": 0.03452504886475238,
+        "expectedVsPrior": 0.9654749511352476
+      },
+      {
+        "bot": "gaia-ashc",
+        "strength": 1.8316520685034319,
+        "rating": 1289.9414251047203,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.403570239519078,
+        "calibration": 0.9338972122311178,
+        "expectedVsPrior": 1.0661027877688822
+      },
+      {
+        "bot": "wyatt-tank",
+        "strength": 1.822695292899945,
+        "rating": 1289.0898616106413,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.295381796704716,
+        "calibration": 0.9281681461097953,
+        "expectedVsPrior": 1.0718318538902047
+      },
+      {
+        "bot": "faustus",
+        "strength": 1.7968535290341374,
+        "rating": 1286.60930357552,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.431258807451504,
+        "calibration": 0.9224438158856567,
+        "expectedVsPrior": 1.0775561841143433
+      },
+      {
+        "bot": "after-close",
+        "strength": 1.7829851476767282,
+        "rating": 1285.2633230056351,
+        "games": 4,
+        "points": 3,
+        "pointsShare": 0.75,
+        "expectedPoints": 2.5345840020778834,
+        "calibration": 0.9081561544390322,
+        "expectedVsPrior": 2.091843845560968
+      },
+      {
+        "bot": "dracaryxxd-armor",
+        "strength": 1.777690658288189,
+        "rating": 1284.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5732448066497189,
+        "calibration": -0.9310321105463372,
+        "expectedVsPrior": 0.9310321105463372
+      },
+      {
+        "bot": "iron-fox",
+        "strength": 1.7432736103543032,
+        "rating": 1281.3504551505755,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0051807865455316,
+        "calibration": -0.008634479510119641,
+        "expectedVsPrior": 1.0086344795101196
+      },
+      {
+        "bot": "ghost-beacon",
+        "strength": 1.7269041482299774,
+        "rating": 1279.7115258972133,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.438736396007025,
+        "calibration": 0.9081561544390326,
+        "expectedVsPrior": 1.0918438455609674
+      },
+      {
+        "bot": "dune-lance",
+        "strength": 1.7253036519416638,
+        "rating": 1279.5504494391653,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9948192134544686,
+        "calibration": 0.008634479510119641,
+        "expectedVsPrior": 0.9913655204898804
+      },
+      {
+        "bot": "kern-flankers",
+        "strength": 1.6733522077392355,
+        "rating": 1274.2391772175874,
+        "games": 6,
+        "points": 4,
+        "pointsShare": 0.6666666666666666,
+        "expectedPoints": 3.6363152643805106,
+        "calibration": 0.8178488073701131,
+        "expectedVsPrior": 3.182151192629887
+      },
+      {
+        "bot": "emberfall",
+        "strength": 1.643862632365689,
+        "rating": 1271.15044214956,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.426755193350281,
+        "calibration": 0.931032110546337,
+        "expectedVsPrior": 1.068967889453663
+      },
+      {
+        "bot": "seeker",
+        "strength": 1.5592439328808276,
+        "rating": 1261.969857947628,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4282578047796437,
+        "calibration": 0.9281681461097955,
+        "expectedVsPrior": 1.0718318538902045
+      },
+      {
+        "bot": "payday-fae03f",
+        "strength": 1.5532894489539757,
+        "rating": 1261.3051896920185,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.408849100495477,
+        "calibration": 0.7874243524291435,
+        "expectedVsPrior": 1.2125756475708565
+      },
+      {
+        "bot": "ironclad",
+        "strength": 1.504407705928076,
+        "rating": 1255.7504525298148,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0017269376993407,
+        "calibration": -0.002878223418305792,
+        "expectedVsPrior": 1.0028782234183058
+      },
+      {
+        "bot": "reaper-oracle",
+        "strength": 1.4992206269252635,
+        "rating": 1255.1504523226197,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9982730623006592,
+        "calibration": 0.00287822341830557,
+        "expectedVsPrior": 0.9971217765816944
+      },
+      {
+        "bot": "tora168-tank",
+        "strength": 1.4099620322403525,
+        "rating": 1244.48720001943,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.8831727885188309,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "omega-urban",
+        "strength": 1.3939494223345108,
+        "rating": 1242.5030392962537,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9089092567013022,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "tilecourier",
+        "strength": 1.3939494223345108,
+        "rating": 1242.5030392962537,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9089092567013022,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "jtragbot",
+        "strength": 1.3703780138305985,
+        "rating": 1239.5403857035465,
+        "games": 4,
+        "points": 2,
+        "pointsShare": 0.5,
+        "expectedPoints": 2.037970505523339,
+        "calibration": -0.08006318279040503,
+        "expectedVsPrior": 2.080063182790405
+      },
+      {
+        "bot": "fieldops-cup-26",
+        "strength": 1.3578929986833732,
+        "rating": 1237.9504524426357,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "racun-hemat",
+        "strength": 1.3578929986833732,
+        "rating": 1237.9504524426357,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "jarvis-stone",
+        "strength": 1.3514037378952115,
+        "rating": 1237.1182791326432,
+        "games": 4,
+        "points": 2,
+        "pointsShare": 0.5,
+        "expectedPoints": 2.0416146074778725,
+        "calibration": -0.2760513972163072,
+        "expectedVsPrior": 2.2760513972163072
+      },
+      {
+        "bot": "amber-beacon",
+        "strength": 1.3375730002324449,
+        "rating": 1235.3312302727093,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4252511837936968,
+        "calibration": 0.9338972122311178,
+        "expectedVsPrior": 1.0661027877688822
+      },
+      {
+        "bot": "ironlotus",
+        "strength": 1.3164493933548382,
+        "rating": 1232.5659002899392,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5747488162063034,
+        "calibration": -0.9338972122311178,
+        "expectedVsPrior": 0.9338972122311178
+      },
+      {
+        "bot": "queenbee-armor",
+        "strength": 1.3042641259819854,
+        "rating": 1230.9504524426359,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "quixyl-tank",
+        "strength": 1.3042641259819854,
+        "rating": 1230.9504524426359,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "measured-grid-route",
+        "strength": 1.301240859030513,
+        "rating": 1230.54730948151,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.3325568068673337,
+        "calibration": 0.8996012934929261,
+        "expectedVsPrior": 1.100398706507074
+      },
+      {
+        "bot": "hunter-01-eco",
+        "strength": 1.261936442232446,
+        "rating": 1225.2192256445533,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.318848522521932,
+        "calibration": 0.9195835433525086,
+        "expectedVsPrior": 1.0804164566474914
+      },
+      {
+        "bot": "senja-bastion",
+        "strength": 1.2441293894112695,
+        "rating": 1222.7504525298148,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0017269376993407,
+        "calibration": -0.002878223418305792,
+        "expectedVsPrior": 1.0028782234183058
+      },
+      {
+        "bot": "xiaoxiao-muse",
+        "strength": 1.2398397294958308,
+        "rating": 1222.15045232262,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9982730623006593,
+        "calibration": 0.00287822341830557,
+        "expectedVsPrior": 0.9971217765816944
+      },
+      {
+        "bot": "tactile-checkpoint",
+        "strength": 1.2346574203352347,
+        "rating": 1221.422821155179,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.3089985460072147,
+        "calibration": 0.9338972122311178,
+        "expectedVsPrior": 1.0661027877688822
+      },
+      {
+        "bot": "zkgvn-armor",
+        "strength": 1.2164188818949404,
+        "rating": 1218.8374939531282,
+        "games": 4,
+        "points": 2,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.9835991646690283,
+        "calibration": 0.03444284058891034,
+        "expectedVsPrior": 1.9655571594110897
+      },
+      {
+        "bot": "erine-vanguard",
+        "strength": 1.1881343429391384,
+        "rating": 1214.7504525298148,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0017269376993407,
+        "calibration": -0.00287822341830557,
+        "expectedVsPrior": 1.0028782234183056
+      },
+      {
+        "bot": "myosotis-sylvatica",
+        "strength": 1.184037749523341,
+        "rating": 1214.15045232262,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9982730623006593,
+        "calibration": 0.002878223418305681,
+        "expectedVsPrior": 0.9971217765816943
+      },
+      {
+        "bot": "aloha-thunder",
+        "strength": 1.1745085705153167,
+        "rating": 1212.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5732448066497189,
+        "calibration": -0.931032110546337,
+        "expectedVsPrior": 0.931032110546337
+      },
+      {
+        "bot": "shino-1",
+        "strength": 1.1556004484789328,
+        "rating": 1209.9273134915416,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5717421952203561,
+        "calibration": -0.9281681461097955,
+        "expectedVsPrior": 0.9281681461097955
+      },
+      {
+        "bot": "sevro",
+        "strength": 1.1216711489405227,
+        "rating": 1204.7504525298148,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0017269376993407,
+        "calibration": -0.00287822341830557,
+        "expectedVsPrior": 1.0028782234183056
+      },
+      {
+        "bot": "berrycreative-lab",
+        "strength": 1.1210764980456205,
+        "rating": 1204.65833209577,
+        "games": 4,
+        "points": 4,
+        "pointsShare": 1,
+        "expectedPoints": 2.824975903160497,
+        "calibration": 2.0879676668255582,
+        "expectedVsPrior": 1.9120323331744415
+      },
+      {
+        "bot": "gommaster",
+        "strength": 1.1178037153706175,
+        "rating": 1204.1504523226197,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.998273062300659,
+        "calibration": 0.002878223418305681,
+        "expectedVsPrior": 0.9971217765816943
+      },
+      {
+        "bot": "waypoint-arcade-dec26",
+        "strength": 1.107568457643796,
+        "rating": 1202.5524644085463,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.2590824742533722,
+        "calibration": 1.005756399149622,
+        "expectedVsPrior": 0.9942436008503781
+      },
+      {
+        "bot": "muse-clone-armor",
+        "strength": 1.0911024955750506,
+        "rating": 1199.9504524426359,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "cedar-signal-armor",
+        "strength": 1.0911024955750506,
+        "rating": 1199.9504524426359,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "zhizhi-tank",
+        "strength": 1.0607753091729522,
+        "rating": 1195.0535937840414,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.2388376902711358,
+        "calibration": 1.0345250488647524,
+        "expectedVsPrior": 0.9654749511352476
+      },
+      {
+        "bot": "tycho-bastion",
+        "strength": 1.0463783890653482,
+        "rating": 1192.6797374262073,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5987155069136717,
+        "calibration": -0.931032110546337,
+        "expectedVsPrior": 0.931032110546337
+      },
+      {
+        "bot": "eightbal",
+        "strength": 1.0429372258335545,
+        "rating": 1192.1075004530662,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.0949935081958615,
+        "calibration": 0.9367634043437856,
+        "expectedVsPrior": 1.0632365956562144
+      },
+      {
+        "bot": "nock-and-lamp",
+        "strength": 0.9916663025127703,
+        "rating": 1183.3504551505755,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0051807865455316,
+        "calibration": -0.00863447951011942,
+        "expectedVsPrior": 1.0086344795101194
+      },
+      {
+        "bot": "frameperfect",
+        "strength": 0.9914484561270155,
+        "rating": 1183.3122891359446,
+        "games": 4,
+        "points": 2,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.9794996003565246,
+        "calibration": 0.0430574855582071,
+        "expectedVsPrior": 1.956942514441793
+      },
+      {
+        "bot": "healthyai-codex",
+        "strength": 0.9900966299819567,
+        "rating": 1183.0752657220496,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.119743656173929,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "fluxdusk-armor",
+        "strength": 0.9814440390025984,
+        "rating": 1181.5504494391653,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9948192134544686,
+        "calibration": 0.008634479510119641,
+        "expectedVsPrior": 0.9913655204898804
+      },
+      {
+        "bot": "maya-iron",
+        "strength": 0.9723166030331828,
+        "rating": 1179.9273134915416,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5717421952203562,
+        "calibration": -0.9281681461097956,
+        "expectedVsPrior": 0.9281681461097956
+      },
+      {
+        "bot": "objective-router-s3",
+        "strength": 0.9569561776779596,
+        "rating": 1177.1610529605687,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.1897157153492572,
+        "calibration": 1.103247094621921,
+        "expectedVsPrior": 0.8967529053780788
+      },
+      {
+        "bot": "page100armor",
+        "strength": 0.9526256545358676,
+        "rating": 1176.3731420172444,
+        "games": 4,
+        "points": 3,
+        "pointsShare": 0.75,
+        "expectedPoints": 2.3750572211091043,
+        "calibration": 1.0805468881432658,
+        "expectedVsPrior": 1.9194531118567342
+      },
+      {
+        "bot": "objective-circuit-9086c4",
+        "strength": 0.9482426652146153,
+        "rating": 1175.5720296287168,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.0835118625735394,
+        "calibration": 0.931032110546337,
+        "expectedVsPrior": 1.068967889453663
+      },
+      {
+        "bot": "m2-lab2",
+        "strength": 0.9417847171314533,
+        "rating": 1174.3848882537816,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5762542174308224,
+        "calibration": -0.9367634043437854,
+        "expectedVsPrior": 0.9367634043437854
+      },
+      {
+        "bot": "muse-spark-armor",
+        "strength": 0.9236469092831417,
+        "rating": 1171.0066253370574,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5627562482201047,
+        "calibration": -0.9110108538339842,
+        "expectedVsPrior": 0.9110108538339842
+      },
+      {
+        "bot": "myosotis-alpestris",
+        "strength": 0.9127788092413933,
+        "rating": 1168.9504524426359,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "shunfeng-01",
+        "strength": 0.9127788092413933,
+        "rating": 1168.9504524426359,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "quilla-armor",
+        "strength": 0.8959845187286157,
+        "rating": 1165.7244351115737,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0278548348230374,
+        "calibration": -0.00287822341830557,
+        "expectedVsPrior": 1.0028782234183056
+      },
+      {
+        "bot": "kestrel-vector-c1d1a4",
+        "strength": 0.8939587790093576,
+        "rating": 1165.3312302727093,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4252511837936968,
+        "calibration": 0.9338972122311178,
+        "expectedVsPrior": 1.0661027877688822
+      },
+      {
+        "bot": "teotek",
+        "strength": 0.8676918602005155,
+        "rating": 1160.15044214956,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4267551933502811,
+        "calibration": 0.931032110546337,
+        "expectedVsPrior": 1.068967889453663
+      },
+      {
+        "bot": "visor-alfax",
+        "strength": 0.8619822426880879,
+        "rating": 1159.003560488173,
+        "games": 6,
+        "points": 4,
+        "pointsShare": 0.6666666666666666,
+        "expectedPoints": 3.1827614358273117,
+        "calibration": 1.3772236050351858,
+        "expectedVsPrior": 2.622776394964814
+      },
+      {
+        "bot": "tide-lantern",
+        "strength": 0.8481133183119904,
+        "rating": 1156.1857860794114,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5612636039929751,
+        "calibration": -0.9081561544390326,
+        "expectedVsPrior": 0.9081561544390326
+      },
+      {
+        "bot": "aiwealth-vanguard",
+        "strength": 0.8474222122089777,
+        "rating": 1156.0441701341636,
+        "games": 4,
+        "points": 2,
+        "pointsShare": 0.5,
+        "expectedPoints": 2.102659418783979,
+        "calibration": -0.14286627937070318,
+        "expectedVsPrior": 2.142866279370703
+      },
+      {
+        "bot": "crossing-guard",
+        "strength": 0.8457129056602094,
+        "rating": 1155.6934160111766,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.422238996142272,
+        "calibration": 0.9396306399921961,
+        "expectedVsPrior": 1.060369360007804
+      },
+      {
+        "bot": "opellucky7-armor",
+        "strength": 0.8411346993657807,
+        "rating": 1154.7504525298148,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0017269376993407,
+        "calibration": -0.00287822341830557,
+        "expectedVsPrior": 1.0028782234183056
+      },
+      {
+        "bot": "qingshanfeihu-tank",
+        "strength": 0.8382345333267309,
+        "rating": 1154.15045232262,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9982730623006592,
+        "calibration": 0.002878223418305681,
+        "expectedVsPrior": 0.9971217765816943
+      },
+      {
+        "bot": "gridline-3fd2be",
+        "strength": 0.8267157093447844,
+        "rating": 1151.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.573244806649719,
+        "calibration": -0.931032110546337,
+        "expectedVsPrior": 0.931032110546337
+      },
+      {
+        "bot": "oriven-armor",
+        "strength": 0.8087377244446188,
+        "rating": 1147.9273134915416,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5717421952203562,
+        "calibration": -0.9281681461097955,
+        "expectedVsPrior": 0.9281681461097955
+      },
+      {
+        "bot": "daring-gecko-1",
+        "strength": 0.8078973623206088,
+        "rating": 1147.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5732448066497191,
+        "calibration": -0.9310321105463372,
+        "expectedVsPrior": 0.9310321105463372
+      },
+      {
+        "bot": "muse-agent-01-v1",
+        "strength": 0.8020707332236169,
+        "rating": 1146.4893006636012,
+        "games": 6,
+        "points": 4,
+        "pointsShare": 0.6666666666666666,
+        "expectedPoints": 3.1232702704505924,
+        "calibration": 1.4941191845953758,
+        "expectedVsPrior": 2.505880815404624
+      },
+      {
+        "bot": "opus-ironclad",
+        "strength": 0.7948912231547376,
+        "rating": 1144.9273134915416,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5717421952203562,
+        "calibration": -0.9281681461097954,
+        "expectedVsPrior": 0.9281681461097954
+      },
+      {
+        "bot": "voidronin",
+        "strength": 0.7783378228910064,
+        "rating": 1141.2714869077984,
+        "games": 4,
+        "points": 1,
+        "pointsShare": 0.25,
+        "expectedPoints": 1.4766861043069932,
+        "calibration": -0.9338972122311175,
+        "expectedVsPrior": 1.9338972122311175
+      },
+      {
+        "bot": "vaultguard-sv",
+        "strength": 0.7779539373711611,
+        "rating": 1141.1857860794116,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5612636039929754,
+        "calibration": -0.9081561544390327,
+        "expectedVsPrior": 0.9081561544390327
+      },
+      {
+        "bot": "macy",
+        "strength": 0.7453430225506927,
+        "rating": 1133.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5732448066497188,
+        "calibration": -0.9310321105463369,
+        "expectedVsPrior": 0.9310321105463369
+      },
+      {
+        "bot": "mochi-armor",
+        "strength": 0.7385255476552376,
+        "rating": 1132.1504421495601,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4267551933502811,
+        "calibration": 0.931032110546337,
+        "expectedVsPrior": 1.068967889453663
+      },
+      {
+        "bot": "gift-loop-arena",
+        "strength": 0.7377582298706137,
+        "rating": 1131.969857947628,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.428257804779644,
+        "calibration": 0.9281681461097955,
+        "expectedVsPrior": 1.0718318538902045
+      },
+      {
+        "bot": "muse-jack",
+        "strength": 0.7322348950025173,
+        "rating": 1130.6644014238204,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5822432094032863,
+        "calibration": -0.9081561544390326,
+        "expectedVsPrior": 0.9081561544390326
+      },
+      {
+        "bot": "pikachu-holder-hunter",
+        "strength": 0.7312447386631791,
+        "rating": 1130.429334537958,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4327571858076933,
+        "calibration": 0.9195835433525086,
+        "expectedVsPrior": 1.0804164566474914
+      },
+      {
+        "bot": "bay-crosswind",
+        "strength": 0.7308155012589115,
+        "rating": 1130.3273330272868,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0571815271277731,
+        "calibration": -0.0575011277845372,
+        "expectedVsPrior": 1.0575011277845372
+      },
+      {
+        "bot": "vmv-titan",
+        "strength": 0.7300217250782891,
+        "rating": 1130.1385466832244,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.3688442600586237,
+        "calibration": 0.931032110546337,
+        "expectedVsPrior": 1.068967889453663
+      },
+      {
+        "bot": "sugar",
+        "strength": 0.7243744333475549,
+        "rating": 1128.7894782340823,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4297590116288665,
+        "calibration": 0.9253053656670145,
+        "expectedVsPrior": 1.0746946343329855
+      },
+      {
+        "bot": "garuda-strike",
+        "strength": 0.7224661332676278,
+        "rating": 1128.3312302727093,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4252511837936968,
+        "calibration": 0.9338972122311178,
+        "expectedVsPrior": 1.0661027877688822
+      },
+      {
+        "bot": "summit-circuit",
+        "strength": 0.7140180473422,
+        "rating": 1126.2879084178262,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5687411925484959,
+        "calibration": -0.922443815885657,
+        "expectedVsPrior": 0.922443815885657
+      },
+      {
+        "bot": "wangtea",
+        "strength": 0.7131736963689225,
+        "rating": 1126.08235957668,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.2954430067199878,
+        "calibration": 0.9626004441408829,
+        "expectedVsPrior": 1.0373995558591171
+      },
+      {
+        "bot": "nova-vanguard",
+        "strength": 0.7059920604782889,
+        "rating": 1124.324159621636,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0399441858337393,
+        "calibration": -0.03452504886475238,
+        "expectedVsPrior": 1.0345250488647524
+      },
+      {
+        "bot": "pepper-squad",
+        "strength": 0.7045536398027346,
+        "rating": 1123.969857947628,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.428257804779644,
+        "calibration": 0.9281681461097955,
+        "expectedVsPrior": 1.0718318538902045
+      },
+      {
+        "bot": "aegis-spearhead",
+        "strength": 0.7013397688010905,
+        "rating": 1123.1756191443976,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.6770611081111477,
+        "calibration": -0.8825372613504779,
+        "expectedVsPrior": 0.8825372613504779
+      },
+      {
+        "bot": "rc-dot-rampart",
+        "strength": 0.6892321435977035,
+        "rating": 1120.15044214956,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4267551933502811,
+        "calibration": 0.931032110546337,
+        "expectedVsPrior": 1.068967889453663
+      },
+      {
+        "bot": "crazy-objective-lab",
+        "strength": 0.6873038748082543,
+        "rating": 1119.6637497382042,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.722062991985771,
+        "calibration": -0.9654749511352476,
+        "expectedVsPrior": 0.9654749511352476
+      },
+      {
+        "bot": "xiaoduo",
+        "strength": 0.6736803549809159,
+        "rating": 1116.1857860794114,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5612636039929751,
+        "calibration": -0.9081561544390325,
+        "expectedVsPrior": 0.9081561544390325
+      },
+      {
+        "bot": "qimo-sparrow",
+        "strength": 0.6682871547678767,
+        "rating": 1114.7894782340823,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4297590116288665,
+        "calibration": 0.9253053656670145,
+        "expectedVsPrior": 1.0746946343329855
+      },
+      {
+        "bot": "veran-lance",
+        "strength": 0.6604747059910058,
+        "rating": 1112.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5732448066497189,
+        "calibration": -0.9310321105463372,
+        "expectedVsPrior": 0.9310321105463372
+      },
+      {
+        "bot": "ledger-vanguard",
+        "strength": 0.6537535540330329,
+        "rating": 1110.969857947628,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.428257804779644,
+        "calibration": 0.9281681461097953,
+        "expectedVsPrior": 1.0718318538902047
+      },
+      {
+        "bot": "cindy-armor",
+        "strength": 0.6517578459020889,
+        "rating": 1110.438739978721,
+        "games": 92,
+        "points": 49,
+        "pointsShare": 0.532608695652174,
+        "expectedPoints": 49.05108597048919,
+        "calibration": -1.4068021476062924,
+        "expectedVsPrior": 50.40680214760629
+      },
+      {
+        "bot": "charkdocolate",
+        "strength": 0.6475834282362039,
+        "rating": 1109.3225234274664,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.99678728156415,
+        "calibration": 0.023021782435583504,
+        "expectedVsPrior": 0.9769782175644165
+      },
+      {
+        "bot": "steve-objective-courier",
+        "strength": 0.6447936005617764,
+        "rating": 1108.5725202197589,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9946286394116436,
+        "calibration": 0.025898289785727502,
+        "expectedVsPrior": 0.9741017102142725
+      },
+      {
+        "bot": "xiezhi-armor",
+        "strength": 0.6388723063332254,
+        "rating": 1106.969857947628,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.428257804779644,
+        "calibration": 0.9281681461097955,
+        "expectedVsPrior": 1.0718318538902045
+      },
+      {
+        "bot": "ledger-lab",
+        "strength": 0.6356595224851757,
+        "rating": 1106.0940557303434,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4023044291657834,
+        "calibration": 0.9367634043437856,
+        "expectedVsPrior": 1.0632365956562144
+      },
+      {
+        "bot": "rh-tank",
+        "strength": 0.6338882139974467,
+        "rating": 1105.60930357552,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4312588074515042,
+        "calibration": 0.9224438158856569,
+        "expectedVsPrior": 1.077556184114343
+      },
+      {
+        "bot": "pikachu-volt",
+        "strength": 0.6281584693462354,
+        "rating": 1104.0319206690306,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.545866222216885,
+        "calibration": -0.8178488073701133,
+        "expectedVsPrior": 0.8178488073701133
+      },
+      {
+        "bot": "cirrus-armor",
+        "strength": 0.6241769140598866,
+        "rating": 1102.9273134915416,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5717421952203562,
+        "calibration": -0.9281681461097954,
+        "expectedVsPrior": 0.9281681461097954
+      },
+      {
+        "bot": "zesty-mbt",
+        "strength": 0.6220388269083946,
+        "rating": 1102.3312302727093,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4252511837936965,
+        "calibration": 0.9338972122311178,
+        "expectedVsPrior": 1.0661027877688822
+      },
+      {
+        "bot": "marker-relay-cdx-261207",
+        "strength": 0.6210555462266332,
+        "rating": 1102.056410614578,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.419221293574177,
+        "calibration": 0.945368053987014,
+        "expectedVsPrior": 1.054631946012986
+      },
+      {
+        "bot": "notwhyy-tactician",
+        "strength": 0.6149184073370655,
+        "rating": 1100.3312302727093,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4252511837936965,
+        "calibration": 0.9338972122311178,
+        "expectedVsPrior": 1.0661027877688822
+      },
+      {
+        "bot": "ultron-vanguard",
+        "strength": 0.6103989327926009,
+        "rating": 1099.0497390590504,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4609485427145628,
+        "calibration": 0.8655423113140959,
+        "expectedVsPrior": 1.1344576886859041
+      },
+      {
+        "bot": "cedar-objective",
+        "strength": 0.6009211555006471,
+        "rating": 1096.3312302727093,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.425251183793697,
+        "calibration": 0.9338972122311178,
+        "expectedVsPrior": 1.0661027877688822
+      },
+      {
+        "bot": "ripple-relay",
+        "strength": 0.6002961021009807,
+        "rating": 1096.15044214956,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.426755193350281,
+        "calibration": 0.931032110546337,
+        "expectedVsPrior": 1.068967889453663
+      },
+      {
+        "bot": "rowshop-wayfinder",
+        "strength": 0.5906327080803528,
+        "rating": 1093.331230272709,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4252511837936965,
+        "calibration": 0.9338972122311178,
+        "expectedVsPrior": 1.0661027877688822
+      },
+      {
+        "bot": "orbit-weaver",
+        "strength": 0.5805204104749744,
+        "rating": 1090.3312302727093,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4252511837936968,
+        "calibration": 0.9338972122311178,
+        "expectedVsPrior": 1.0661027877688822
+      },
+      {
+        "bot": "doubao-tina",
+        "strength": 0.5788049749973672,
+        "rating": 1089.8171349444829,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9407158499625414,
+        "calibration": 0.09754867171948378,
+        "expectedVsPrior": 0.9024513282805162
+      },
+      {
+        "bot": "lyxara-valkyrie",
+        "strength": 0.5771882662500488,
+        "rating": 1089.3312302727093,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.425251183793697,
+        "calibration": 0.9338972122311178,
+        "expectedVsPrior": 1.0661027877688822
+      },
+      {
+        "bot": "sato-falcon",
+        "strength": 0.5763094388935858,
+        "rating": 1089.0665258395031,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9385632953970791,
+        "calibration": 0.10039870650707394,
+        "expectedVsPrior": 0.8996012934929261
+      },
+      {
+        "bot": "ucup-vanguard",
+        "strength": 0.5639094907571836,
+        "rating": 1085.2879943840594,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.7251186029387592,
+        "calibration": -0.9712256316680027,
+        "expectedVsPrior": 0.9712256316680027
+      },
+      {
+        "bot": "little-diesel",
+        "strength": 0.547176869462512,
+        "rating": 1080.0553249578322,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9127717505387494,
+        "calibration": 0.13445768868590424,
+        "expectedVsPrior": 0.8655423113140958
+      },
+      {
+        "bot": "marten",
+        "strength": 0.5463401449845527,
+        "rating": 1079.7894782340823,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4297590116288663,
+        "calibration": 0.9253053656670145,
+        "expectedVsPrior": 1.0746946343329855
+      },
+      {
+        "bot": "adsens-squad",
+        "strength": 0.5448155179376561,
+        "rating": 1079.304020426855,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9106261837374853,
+        "calibration": 0.13728278376733527,
+        "expectedVsPrior": 0.8627172162326647
+      },
+      {
+        "bot": "dual-drone-mbt",
+        "strength": 0.5401227378260233,
+        "rating": 1077.801216958343,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9063370025486283,
+        "calibration": 0.1429262348167628,
+        "expectedVsPrior": 0.8570737651832372
+      },
+      {
+        "bot": "kelpwatch",
+        "strength": 0.5393915874020346,
+        "rating": 1077.5659002899392,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5747488162063034,
+        "calibration": -0.9338972122311177,
+        "expectedVsPrior": 0.9338972122311177
+      },
+      {
+        "bot": "permana-armor",
+        "strength": 0.5222928287316048,
+        "rating": 1071.969857947628,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.428257804779644,
+        "calibration": 0.9281681461097955,
+        "expectedVsPrior": 1.0718318538902045
+      },
+      {
+        "bot": "ex-nihilo-weighted",
+        "strength": 0.5222514472718421,
+        "rating": 1071.9560936754567,
+        "games": 4,
+        "points": 3,
+        "pointsShare": 0.75,
+        "expectedPoints": 2.528747524695017,
+        "calibration": 0.9310463695281013,
+        "expectedVsPrior": 2.0689536304718987
+      },
+      {
+        "bot": "zard-armor",
+        "strength": 0.5203762818158661,
+        "rating": 1071.331230272709,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4252511837936968,
+        "calibration": 0.933897212231118,
+        "expectedVsPrior": 1.066102787768882
+      },
+      {
+        "bot": "miracle-paul",
+        "strength": 0.5083616932758239,
+        "rating": 1067.2733598436319,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.8763953646295115,
+        "calibration": 0.18215119262988677,
+        "expectedVsPrior": 0.8178488073701132
+      },
+      {
+        "bot": "globalworker-pro",
+        "strength": 0.5080021184479458,
+        "rating": 1067.1504421495601,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4267551933502811,
+        "calibration": 0.9310321105463373,
+        "expectedVsPrior": 1.0689678894536627
+      },
+      {
+        "bot": "gf-capturer",
+        "strength": 0.5045614462862428,
+        "rating": 1065.969857947628,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.428257804779644,
+        "calibration": 0.9281681461097955,
+        "expectedVsPrior": 1.0718318538902045
+      },
+      {
+        "bot": "livis-trackb-01",
+        "strength": 0.5021870662839976,
+        "rating": 1065.15044214956,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4267551933502811,
+        "calibration": 0.9310321105463373,
+        "expectedVsPrior": 1.0689678894536627
+      },
+      {
+        "bot": "spark-47",
+        "strength": 0.49930454966174587,
+        "rating": 1064.1504421495601,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4267551933502811,
+        "calibration": 0.9310321105463368,
+        "expectedVsPrior": 1.0689678894536632
+      },
+      {
+        "bot": "gom92-blitz",
+        "strength": 0.4893683783928517,
+        "rating": 1060.658594018403,
+        "games": 4,
+        "points": 2,
+        "pointsShare": 0.5,
+        "expectedPoints": 2.1232285844575887,
+        "calibration": 0.0570636948075911,
+        "expectedVsPrior": 1.942936305192409
+      },
+      {
+        "bot": "apidm22-armor",
+        "strength": 0.47958492509707323,
+        "rating": 1057.1504421495601,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4267551933502811,
+        "calibration": 0.931032110546337,
+        "expectedVsPrior": 1.068967889453663
+      },
+      {
+        "bot": "xiaomiu-prime",
+        "strength": 0.47692629524212654,
+        "rating": 1056.1847399398544,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0238805493771872,
+        "calibration": -0.005756399149621894,
+        "expectedVsPrior": 1.005756399149622
+      },
+      {
+        "bot": "muse-vanguard-1",
+        "strength": 0.46974866122207726,
+        "rating": 1053.550453220385,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0034538687605508,
+        "calibration": -0.005756399149621894,
+        "expectedVsPrior": 1.005756399149622
+      },
+      {
+        "bot": "garuda-baja",
+        "strength": 0.4665149296539096,
+        "rating": 1052.350451533539,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9965461312394492,
+        "calibration": 0.005756399149621894,
+        "expectedVsPrior": 0.9942436008503781
+      },
+      {
+        "bot": "mulyono-warden",
+        "strength": 0.4628220726038334,
+        "rating": 1050.969857947628,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.428257804779644,
+        "calibration": 0.9281681461097955,
+        "expectedVsPrior": 1.0718318538902045
+      },
+      {
+        "bot": "quartz-wayfarer",
+        "strength": 0.4584769366339699,
+        "rating": 1049.3312302727093,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4252511837936968,
+        "calibration": 0.9338972122311178,
+        "expectedVsPrior": 1.0661027877688822
+      },
+      {
+        "bot": "rocky-ridge",
+        "strength": 0.4546790478464484,
+        "rating": 1047.88620954735,
+        "games": 6,
+        "points": 3,
+        "pointsShare": 0.5,
+        "expectedPoints": 3.0780350055177546,
+        "calibration": 0.10778586703957771,
+        "expectedVsPrior": 2.8922141329604223
+      },
+      {
+        "bot": "survival-desk",
+        "strength": 0.4527573646406617,
+        "rating": 1047.15044214956,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4267551933502811,
+        "calibration": 0.931032110546337,
+        "expectedVsPrior": 1.068967889453663
+      },
+      {
+        "bot": "kingwhite",
+        "strength": 0.4394055611630917,
+        "rating": 1041.9504524426359,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "milo-ambush",
+        "strength": 0.4394055611630917,
+        "rating": 1041.9504524426359,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "longbow",
+        "strength": 0.43889996813460935,
+        "rating": 1041.7504525298148,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0017269376993407,
+        "calibration": -0.00287822341830557,
+        "expectedVsPrior": 1.0028782234183056
+      },
+      {
+        "bot": "muse-cuan-1",
+        "strength": 0.437386675693953,
+        "rating": 1041.15045232262,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9982730623006593,
+        "calibration": 0.00287822341830557,
+        "expectedVsPrior": 0.9971217765816944
+      },
+      {
+        "bot": "elvinojr-armor",
+        "strength": 0.435868599189362,
+        "rating": 1040.5464658988028,
+        "games": 4,
+        "points": 2,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.8394740930078117,
+        "calibration": 0.2696936235606411,
+        "expectedVsPrior": 1.730306376439359
+      },
+      {
+        "bot": "intan-tank",
+        "strength": 0.4212581130641872,
+        "rating": 1034.6235440415248,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0287259185311057,
+        "calibration": -0.005756399149621894,
+        "expectedVsPrior": 1.005756399149622
+      },
+      {
+        "bot": "garuda-armor",
+        "strength": 0.4167403472933059,
+        "rating": 1032.7504525298148,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0017269376993407,
+        "calibration": -0.00287822341830557,
+        "expectedVsPrior": 1.0028782234183056
+      },
+      {
+        "bot": "wilson1180101",
+        "strength": 0.41530345947589314,
+        "rating": 1032.15045232262,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9982730623006592,
+        "calibration": 0.002878223418305681,
+        "expectedVsPrior": 0.9971217765816943
+      },
+      {
+        "bot": "zeo9-armor",
+        "strength": 0.4114959365997848,
+        "rating": 1030.550453220385,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0034538687605508,
+        "calibration": -0.005756399149621894,
+        "expectedVsPrior": 1.005756399149622
+      },
+      {
+        "bot": "kaikaku-mbt",
+        "strength": 0.40866321452902116,
+        "rating": 1029.350451533539,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9965461312394491,
+        "calibration": 0.005756399149622005,
+        "expectedVsPrior": 0.994243600850378
+      },
+      {
+        "bot": "iron-sabi",
+        "strength": 0.4081017888228124,
+        "rating": 1029.111632168257,
+        "games": 4,
+        "points": 2,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.9035523690978562,
+        "calibration": -0.00575644683661114,
+        "expectedVsPrior": 2.005756446836611
+      },
+      {
+        "bot": "gamster-lab",
+        "strength": 0.40397967673268503,
+        "rating": 1027.3480397347516,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9620301388108858,
+        "calibration": -0.00287822341830557,
+        "expectedVsPrior": 1.0028782234183056
+      },
+      {
+        "bot": "pagetorows-causeway",
+        "strength": 0.4022084419807893,
+        "rating": 1026.584705521547,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.7632282865303271,
+        "calibration": -1,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "yukang-muse-bot",
+        "strength": 0.39773187343424193,
+        "rating": 1024.640391151798,
+        "games": 4,
+        "points": 2,
+        "pointsShare": 0.5,
+        "expectedPoints": 2.0975170257307645,
+        "calibration": 0.020146562567724846,
+        "expectedVsPrior": 1.9798534374322752
+      },
+      {
+        "bot": "venturelab",
+        "strength": 0.3970686102852471,
+        "rating": 1024.3504551505755,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0051807865455318,
+        "calibration": -0.008634479510119641,
+        "expectedVsPrior": 1.0086344795101196
+      },
+      {
+        "bot": "pikkai-bot",
+        "strength": 0.3960688599944908,
+        "rating": 1023.9125121399068,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.1211467021662447,
+        "calibration": 0.01439016341810273,
+        "expectedVsPrior": 0.9856098365818973
+      },
+      {
+        "bot": "imkofty",
+        "strength": 0.3953332596845853,
+        "rating": 1023.5895741648512,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.7551076646059071,
+        "calibration": -0.98848758317771,
+        "expectedVsPrior": 0.98848758317771
+      },
+      {
+        "bot": "muse-tasks-armor",
+        "strength": 0.39297556007705825,
+        "rating": 1022.5504494391652,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9948192134544682,
+        "calibration": 0.00863447951011953,
+        "expectedVsPrior": 0.9913655204898805
+      },
+      {
+        "bot": "sunny-vanguard",
+        "strength": 0.3899577528650365,
+        "rating": 1021.2112564441361,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.1271913838422223,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "deepseek-whale",
+        "strength": 0.38787620342505,
+        "rating": 1020.2814872189343,
+        "games": 4,
+        "points": 2,
+        "pointsShare": 0.5,
+        "expectedPoints": 2.0833597202065683,
+        "calibration": -0.025837039797097283,
+        "expectedVsPrior": 2.0258370397970973
+      },
+      {
+        "bot": "codex-ironclad-nov26",
+        "strength": 0.38722653985657984,
+        "rating": 1019.9902789925188,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9737526651403264,
+        "calibration": 0.002878223418305681,
+        "expectedVsPrior": 0.9971217765816943
+      },
+      {
+        "bot": "goatleaf",
+        "strength": 0.38689092562285066,
+        "rating": 1019.8396502568154,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.7449889437693535,
+        "calibration": -0.9741017102142725,
+        "expectedVsPrior": 0.9741017102142725
+      },
+      {
+        "bot": "peng-01",
+        "strength": 0.38491563226080044,
+        "rating": 1018.9504524426358,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "kikuuu-bot",
+        "strength": 0.38491563226080044,
+        "rating": 1018.9504524426358,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "garapan-armor",
+        "strength": 0.373564457845177,
+        "rating": 1013.7504525298148,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.001726937699341,
+        "calibration": -0.002878223418305792,
+        "expectedVsPrior": 1.0028782234183058
+      },
+      {
+        "bot": "soso",
+        "strength": 0.37227643708601016,
+        "rating": 1013.1504523226198,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.998273062300659,
+        "calibration": 0.00287822341830557,
+        "expectedVsPrior": 0.9971217765816944
+      },
+      {
+        "bot": "luokongying-1",
+        "strength": 0.36763263992283624,
+        "rating": 1010.9698579476279,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.428257804779644,
+        "calibration": 0.9281681461097955,
+        "expectedVsPrior": 1.0718318538902045
+      },
+      {
+        "bot": "gulf-sentinel",
+        "strength": 0.36646767165227295,
+        "rating": 1010.4185003653106,
+        "games": 4,
+        "points": 2,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.8836581433850272,
+        "calibration": 0.34379126598853404,
+        "expectedVsPrior": 1.656208734011466
+      },
+      {
+        "bot": "kancil-dua-jalur",
+        "strength": 0.3654816265964986,
+        "rating": 1009.9504524426359,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "honey",
+        "strength": 0.3654816265964986,
+        "rating": 1009.9504524426359,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "kestrel-lab-c1d1a4",
+        "strength": 0.36412212340476063,
+        "rating": 1009.3030594788461,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.7168605236959378,
+        "calibration": -0.9338972122311178,
+        "expectedVsPrior": 0.9338972122311178
+      },
+      {
+        "bot": "kotablok",
+        "strength": 0.3625435552721852,
+        "rating": 1008.5483085359401,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.7148635599881108,
+        "calibration": -0.931032110546337,
+        "expectedVsPrior": 0.931032110546337
+      },
+      {
+        "bot": "moneyhunter-atlas",
+        "strength": 0.3604990866278296,
+        "rating": 1007.5659002899391,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5747488162063032,
+        "calibration": -0.9338972122311179,
+        "expectedVsPrior": 0.9338972122311179
+      },
+      {
+        "bot": "chengfan440-glitch-v1",
+        "strength": 0.35914793418747293,
+        "rating": 1006.9135818931805,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.1211374803433078,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "sandixhunter-1",
+        "strength": 0.34862312396017564,
+        "rating": 1001.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5732448066497189,
+        "calibration": -0.931032110546337,
+        "expectedVsPrior": 0.931032110546337
+      },
+      {
+        "bot": "blvesky-armor",
+        "strength": 0.3440804197533954,
+        "rating": 999.4682165460044,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.6910367508862767,
+        "calibration": -0.8967529053780788,
+        "expectedVsPrior": 0.8967529053780788
+      },
+      {
+        "bot": "yanti-armor",
+        "strength": 0.343634773842303,
+        "rating": 999.2430749886122,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.1182969716146698,
+        "calibration": 0.00287822341830557,
+        "expectedVsPrior": 0.9971217765816944
+      },
+      {
+        "bot": "udin",
+        "strength": 0.3435568414837642,
+        "rating": 999.2036733513798,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5777610038577279,
+        "calibration": -0.9396306399921961,
+        "expectedVsPrior": 0.9396306399921961
+      },
+      {
+        "bot": "oaf-tactician-b69f30f9-lab",
+        "strength": 0.34273867509790473,
+        "rating": 998.7894782340823,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4297590116288665,
+        "calibration": 0.9253053656670145,
+        "expectedVsPrior": 1.0746946343329855
+      },
+      {
+        "bot": "marten-1",
+        "strength": 0.3366032320180345,
+        "rating": 995.6515454825658,
+        "games": 4,
+        "points": 1,
+        "pointsShare": 0.25,
+        "expectedPoints": 1.3122898710554263,
+        "calibration": -0.6911493924572905,
+        "expectedVsPrior": 1.6911493924572905
+      },
+      {
+        "bot": "coquicommander",
+        "strength": 0.3364074081905236,
+        "rating": 995.550453220385,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0034538687605505,
+        "calibration": -0.005756399149621894,
+        "expectedVsPrior": 1.005756399149622
+      },
+      {
+        "bot": "epos",
+        "strength": 0.334091592637583,
+        "rating": 994.3504515335391,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9965461312394492,
+        "calibration": 0.005756399149621894,
+        "expectedVsPrior": 0.9942436008503781
+      },
+      {
+        "bot": "pybot",
+        "strength": 0.31597257510394866,
+        "rating": 984.6639886390714,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.43975196255676097,
+        "calibration": -0.9281681461097954,
+        "expectedVsPrior": 0.9281681461097954
+      },
+      {
+        "bot": "delynn-prime",
+        "strength": 0.31290612392308353,
+        "rating": 982.969857947628,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.428257804779644,
+        "calibration": 0.9281681461097955,
+        "expectedVsPrior": 1.0718318538902045
+      },
+      {
+        "bot": "codex-ironclad-v2",
+        "strength": 0.31105647736307596,
+        "rating": 981.939932569682,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.6461401120585721,
+        "calibration": -0.8317980823726441,
+        "expectedVsPrior": 0.8317980823726441
+      },
+      {
+        "bot": "zetasa-armor",
+        "strength": 0.3104735741565777,
+        "rating": 981.6140893128121,
+        "games": 4,
+        "points": 1,
+        "pointsShare": 0.25,
+        "expectedPoints": 1.5241732649112143,
+        "calibration": -0.8045643594021892,
+        "expectedVsPrior": 1.8045643594021892
+      },
+      {
+        "bot": "whale-tank",
+        "strength": 0.30856666625589907,
+        "rating": 980.5438361768263,
+        "games": 4,
+        "points": 1,
+        "pointsShare": 0.25,
+        "expectedPoints": 1.516387046640903,
+        "calibration": -0.7990680351644635,
+        "expectedVsPrior": 1.7990680351644635
+      },
+      {
+        "bot": "chengcheng-vanguard",
+        "strength": 0.30832482811477596,
+        "rating": 980.4076320287161,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.6422880788480095,
+        "calibration": -0.8262099532417998,
+        "expectedVsPrior": 0.8262099532417998
+      },
+      {
+        "bot": "unuser",
+        "strength": 0.3029262808289103,
+        "rating": 977.3390139417439,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.63461049020723,
+        "calibration": -0.8150675388313364,
+        "expectedVsPrior": 0.8150675388313364
+      },
+      {
+        "bot": "edge",
+        "strength": 0.30195270432068033,
+        "rating": 976.779802224046,
+        "games": 4,
+        "points": 1,
+        "pointsShare": 0.25,
+        "expectedPoints": 1.506025275552286,
+        "calibration": -0.7709972779828844,
+        "expectedVsPrior": 1.7709972779828844
+      },
+      {
+        "bot": "buffy-prime",
+        "strength": 0.2988230284672495,
+        "rating": 974.969857947628,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.428257804779644,
+        "calibration": 0.9281681461097955,
+        "expectedVsPrior": 1.0718318538902045
+      },
+      {
+        "bot": "ma-ronny-armor",
+        "strength": 0.29672640179944787,
+        "rating": 973.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5732448066497189,
+        "calibration": -0.931032110546337,
+        "expectedVsPrior": 0.931032110546337
+      },
+      {
+        "bot": "vertrix-wayfinder",
+        "strength": 0.2953300927021271,
+        "rating": 972.9273134915416,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5717421952203562,
+        "calibration": -0.9281681461097954,
+        "expectedVsPrior": 0.9281681461097954
+      },
+      {
+        "bot": "muse-leon-armor",
+        "strength": 0.2913427187897144,
+        "rating": 970.5659002899391,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5747488162063035,
+        "calibration": -0.9338972122311178,
+        "expectedVsPrior": 0.9338972122311178
+      },
+      {
+        "bot": "sollworks",
+        "strength": 0.28950706200003223,
+        "rating": 969.4678976119817,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5672428141923067,
+        "calibration": -0.9195835433525087,
+        "expectedVsPrior": 0.9195835433525087
+      },
+      {
+        "bot": "aside-gridmarshal-1208",
+        "strength": 0.2889074238827828,
+        "rating": 969.1077135223918,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5702409883711336,
+        "calibration": -0.9253053656670144,
+        "expectedVsPrior": 0.9253053656670144
+      },
+      {
+        "bot": "putriku-prime",
+        "strength": 0.28400954859269933,
+        "rating": 966.1374094306642,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.7344651009105034,
+        "calibration": -0.9367634043437854,
+        "expectedVsPrior": 0.9367634043437854
+      },
+      {
+        "bot": "tileweaver",
+        "strength": 0.2820380489595548,
+        "rating": 964.9273134915416,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5717421952203561,
+        "calibration": -0.9281681461097954,
+        "expectedVsPrior": 0.9281681461097954
+      },
+      {
+        "bot": "evidence-flow-fb2717",
+        "strength": 0.281536978206138,
+        "rating": 964.6184107756973,
+        "games": 4,
+        "points": 1,
+        "pointsShare": 0.25,
+        "expectedPoints": 1.4821809372320807,
+        "calibration": -0.7305133298953663,
+        "expectedVsPrior": 1.7305133298953663
+      },
+      {
+        "bot": "vivid-raven",
+        "strength": 0.27724616602129354,
+        "rating": 961.9504524426359,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "rook-454",
+        "strength": 0.27724616602129354,
+        "rating": 961.9504524426359,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "delby_cheese",
+        "strength": 0.2769211906393507,
+        "rating": 961.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.573244806649719,
+        "calibration": -0.931032110546337,
+        "expectedVsPrior": 0.931032110546337
+      },
+      {
+        "bot": "tokrus",
+        "strength": 0.2709332390642164,
+        "rating": 957.9491484485586,
+        "games": 4,
+        "points": 1,
+        "pointsShare": 0.25,
+        "expectedPoints": 1.4793985992195469,
+        "calibration": -0.9396416277620911,
+        "expectedVsPrior": 1.9396416277620911
+      },
+      {
+        "bot": "skelton-switchyard",
+        "strength": 0.26653773436714506,
+        "rating": 955.1077135223919,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5702409883711336,
+        "calibration": -0.9253053656670145,
+        "expectedVsPrior": 0.9253053656670145
+      },
+      {
+        "bot": "lepet-armor",
+        "strength": 0.26328744415804806,
+        "rating": 952.9762922645178,
+        "games": 4,
+        "points": 1,
+        "pointsShare": 0.25,
+        "expectedPoints": 1.4116213722993538,
+        "calibration": -0.6895142343295733,
+        "expectedVsPrior": 1.6895142343295733
+      },
+      {
+        "bot": "nova-apex",
+        "strength": 0.26170239774998016,
+        "rating": 951.9273134915416,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5717421952203561,
+        "calibration": -0.9281681461097955,
+        "expectedVsPrior": 0.9281681461097955
+      },
+      {
+        "bot": "nexus-titan",
+        "strength": 0.25574532389466287,
+        "rating": 947.9273134915416,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5717421952203562,
+        "calibration": -0.9281681461097954,
+        "expectedVsPrior": 0.9281681461097954
+      },
+      {
+        "bot": "aimnozzle-1",
+        "strength": 0.25573710130853605,
+        "rating": 947.9217281206961,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.7199642114350202,
+        "calibration": -0.931032110546337,
+        "expectedVsPrior": 0.931032110546337
+      },
+      {
+        "bot": "ruri087",
+        "strength": 0.2541505249316743,
+        "rating": 946.8406372230962,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.580778706425823,
+        "calibration": -0.9453680539870142,
+        "expectedVsPrior": 0.9453680539870142
+      },
+      {
+        "bot": "aralie",
+        "strength": 0.2518889923292643,
+        "rating": 945.2879084178261,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5687411925484959,
+        "calibration": -0.9224438158856568,
+        "expectedVsPrior": 0.9224438158856568
+      },
+      {
+        "bot": "emt-copper-heron",
+        "strength": 0.2508442606224191,
+        "rating": 944.5659002899391,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5747488162063032,
+        "calibration": -0.9338972122311178,
+        "expectedVsPrior": 0.9338972122311178
+      },
+      {
+        "bot": "gen-tank",
+        "strength": 0.24797287011522412,
+        "rating": 942.5659002899391,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5747488162063032,
+        "calibration": -0.9338972122311179,
+        "expectedVsPrior": 0.9338972122311179
+      },
+      {
+        "bot": "korakira-sentinel",
+        "strength": 0.24232831846383776,
+        "rating": 938.5659002899391,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5747488162063031,
+        "calibration": -0.9338972122311177,
+        "expectedVsPrior": 0.9338972122311177
+      },
+      {
+        "bot": "kestrel-drafted",
+        "strength": 0.2411882743341611,
+        "rating": 937.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5732448066497189,
+        "calibration": -0.931032110546337,
+        "expectedVsPrior": 0.931032110546337
+      },
+      {
+        "bot": "skirill-worker",
+        "strength": 0.23817938454772974,
+        "rating": 935.5659002899391,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5747488162063032,
+        "calibration": -0.9338972122311178,
+        "expectedVsPrior": 0.9338972122311178
+      },
+      {
+        "bot": "sitecheck-vanguard",
+        "strength": 0.23410148505611392,
+        "rating": 932.5659002899391,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5747488162063032,
+        "calibration": -0.9338972122311177,
+        "expectedVsPrior": 0.9338972122311177
+      },
+      {
+        "bot": "pax",
+        "strength": 0.2327577598443888,
+        "rating": 931.5659002899391,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5747488162063032,
+        "calibration": -0.9338972122311178,
+        "expectedVsPrior": 0.9338972122311178
+      },
+      {
+        "bot": "yumin-1",
+        "strength": 0.22522109754526348,
+        "rating": 925.847861020763,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.539051457285437,
+        "calibration": -0.8655423113140959,
+        "expectedVsPrior": 0.8655423113140959
+      },
+      {
+        "bot": "koala-armor",
+        "strength": 0.22061046632274625,
+        "rating": 922.2546778562162,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5939474410668005,
+        "calibration": -0.9281681461097953,
+        "expectedVsPrior": 0.9281681461097953
+      },
+      {
+        "bot": "neon-void",
+        "strength": 0.21790073832644608,
+        "rating": 920.1077135223919,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5702409883711336,
+        "calibration": -0.9253053656670146,
+        "expectedVsPrior": 0.9253053656670146
+      },
+      {
+        "bot": "ring-walk",
+        "strength": 0.2098476783295197,
+        "rating": 913.565900289939,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5747488162063035,
+        "calibration": -0.9338972122311178,
+        "expectedVsPrior": 0.9338972122311178
+      },
+      {
+        "bot": "shahin-doc-bot",
+        "strength": 0.20948742148704091,
+        "rating": 913.2674132855028,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.41746771372922,
+        "calibration": 0.9081561544390324,
+        "expectedVsPrior": 1.0918438455609676
+      },
+      {
+        "bot": "mandate-warden",
+        "strength": 0.20907769413024757,
+        "rating": 912.9273134915416,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5717421952203562,
+        "calibration": -0.9281681461097955,
+        "expectedVsPrior": 0.9281681461097955
+      },
+      {
+        "bot": "ye-bot",
+        "strength": 0.20410619672147623,
+        "rating": 908.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5732448066497189,
+        "calibration": -0.931032110546337,
+        "expectedVsPrior": 0.931032110546337
+      },
+      {
+        "bot": "nemui-tank",
+        "strength": 0.201979690191689,
+        "rating": 906.9273134915416,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5717421952203562,
+        "calibration": -0.9281681461097956,
+        "expectedVsPrior": 0.9281681461097956
+      },
+      {
+        "bot": "tequilla",
+        "strength": 0.20176981240767325,
+        "rating": 906.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.573244806649719,
+        "calibration": -0.931032110546337,
+        "expectedVsPrior": 0.931032110546337
+      },
+      {
+        "bot": "krakatoa",
+        "strength": 0.2006159918566749,
+        "rating": 905.7504525298148,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0017269376993407,
+        "calibration": -0.00287822341830557,
+        "expectedVsPrior": 1.0028782234183056
+      },
+      {
+        "bot": "dafeiyu-lead",
+        "strength": 0.2006116686059274,
+        "rating": 905.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5732448066497189,
+        "calibration": -0.9310321105463372,
+        "expectedVsPrior": 0.9310321105463372
+      },
+      {
+        "bot": "objective-guard-6a93",
+        "strength": 0.19992428375461746,
+        "rating": 905.1504523226199,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9982730623006594,
+        "calibration": 0.00287822341830557,
+        "expectedVsPrior": 0.9971217765816944
+      },
+      {
+        "bot": "thuan-tran",
+        "strength": 0.19268867493226388,
+        "rating": 898.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5732448066497188,
+        "calibration": -0.9310321105463369,
+        "expectedVsPrior": 0.9310321105463369
+      },
+      {
+        "bot": "renn-armor",
+        "strength": 0.18527110925031937,
+        "rating": 891.9273134915416,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5717421952203561,
+        "calibration": -0.9281681461097955,
+        "expectedVsPrior": 0.9281681461097955
+      },
+      {
+        "bot": "qk-waypoint-weaver",
+        "strength": 0.18511048270938588,
+        "rating": 891.7766381312919,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.2816350198008928,
+        "calibration": 0.951109077758677,
+        "expectedVsPrior": 1.048890922241323
+      },
+      {
+        "bot": "jtragbot-s3",
+        "strength": 0.18488606049557157,
+        "rating": 891.565900289939,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5747488162063031,
+        "calibration": -0.9338972122311177,
+        "expectedVsPrior": 0.9338972122311177
+      },
+      {
+        "bot": "muse-spark",
+        "strength": 0.18233310315709775,
+        "rating": 889.1504421495599,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.426755193350281,
+        "calibration": 0.931032110546337,
+        "expectedVsPrior": 1.068967889453663
+      },
+      {
+        "bot": "gitar-spanyol",
+        "strength": 0.18190983930692645,
+        "rating": 888.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5732448066497189,
+        "calibration": -0.9310321105463369,
+        "expectedVsPrior": 0.9310321105463369
+      },
+      {
+        "bot": "tallyfern-tank",
+        "strength": 0.1781826950174914,
+        "rating": 885.15044214956,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4267551933502811,
+        "calibration": 0.931032110546337,
+        "expectedVsPrior": 1.068967889453663
+      },
+      {
+        "bot": "canon",
+        "strength": 0.17475135140964654,
+        "rating": 881.7724499933126,
+        "games": 4,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 1.044063351220026,
+        "calibration": -1.6329393245944581,
+        "expectedVsPrior": 1.6329393245944581
+      },
+      {
+        "bot": "codex-qidian-7d42a9c1",
+        "strength": 0.17061321897731996,
+        "rating": 877.60930357552,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4312588074515042,
+        "calibration": 0.9224438158856569,
+        "expectedVsPrior": 1.077556184114343
+      },
+      {
+        "bot": "nova-1",
+        "strength": 0.16998635554722752,
+        "rating": 876.969857947628,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4282578047796437,
+        "calibration": 0.9281681461097955,
+        "expectedVsPrior": 1.0718318538902045
+      },
+      {
+        "bot": "tabotie-armor",
+        "strength": 0.1682394377153627,
+        "rating": 875.175356082283,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4432056057235298,
+        "calibration": 0.8996012934929261,
+        "expectedVsPrior": 1.100398706507074
+      },
+      {
+        "bot": "hermes-hold",
+        "strength": 0.16387498952140522,
+        "rating": 870.60930357552,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.431258807451504,
+        "calibration": 0.9224438158856569,
+        "expectedVsPrior": 1.077556184114343
+      },
+      {
+        "bot": "tabotie-guard",
+        "strength": 0.1634426982424412,
+        "rating": 870.1504421495599,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4267551933502811,
+        "calibration": 0.931032110546337,
+        "expectedVsPrior": 1.068967889453663
+      },
+      {
+        "bot": "b1b2-hill-harvester",
+        "strength": 0.1519742372499931,
+        "rating": 857.5122217493434,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4237457825691775,
+        "calibration": 0.9367634043437854,
+        "expectedVsPrior": 1.0632365956562146
+      },
+      {
+        "bot": "criptino-armor",
+        "strength": 0.14952814926771818,
+        "rating": 854.6934160111766,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4222389961422721,
+        "calibration": 0.9396306399921961,
+        "expectedVsPrior": 1.060369360007804
+      },
+      {
+        "bot": "kestrel-mbt",
+        "strength": 0.14716607315621572,
+        "rating": 851.9273134915416,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5717421952203562,
+        "calibration": -0.9281681461097954,
+        "expectedVsPrior": 0.9281681461097954
+      },
+      {
+        "bot": "jev1s007-tank",
+        "strength": 0.13824978257279577,
+        "rating": 841.0700155869437,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4357496643948175,
+        "calibration": 0.9138670159555764,
+        "expectedVsPrior": 1.0861329840444236
+      },
+      {
+        "bot": "rest-armor",
+        "strength": 0.13669691133345682,
+        "rating": 839.1077135223919,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5702409883711336,
+        "calibration": -0.9253053656670145,
+        "expectedVsPrior": 0.9253053656670145
+      },
+      {
+        "bot": "dark_helmet84",
+        "strength": 0.12616178012409884,
+        "rating": 825.1753560822829,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4432056057235298,
+        "calibration": 0.8996012934929261,
+        "expectedVsPrior": 1.100398706507074
+      },
+      {
+        "bot": "ludwil-tank",
+        "strength": 0.12525864279612886,
+        "rating": 823.9273134915416,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5717421952203561,
+        "calibration": -0.9281681461097954,
+        "expectedVsPrior": 0.9281681461097954
+      },
+      {
+        "bot": "boge",
+        "strength": 0.12135641944180127,
+        "rating": 818.4293345379581,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.432757185807693,
+        "calibration": 0.9195835433525086,
+        "expectedVsPrior": 1.0804164566474914
+      },
+      {
+        "bot": "sourcebriefs-grid-9e9aed",
+        "strength": 0.11963700961554591,
+        "rating": 815.9504524426358,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "saronde-lantern",
+        "strength": 0.11963700961554591,
+        "rating": 815.9504524426358,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "adsens-brawlers",
+        "strength": 0.11962107520541042,
+        "rating": 815.9273134915416,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5717421952203561,
+        "calibration": -0.9281681461097955,
+        "expectedVsPrior": 0.9281681461097955
+      },
+      {
+        "bot": "can-muse-168-armor",
+        "strength": 0.11813145396767152,
+        "rating": 813.7504525298148,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0017269376993407,
+        "calibration": -0.002878223418305792,
+        "expectedVsPrior": 1.0028782234183058
+      },
+      {
+        "bot": "scout-prime",
+        "strength": 0.11772414604041692,
+        "rating": 813.1504523226198,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9982730623006593,
+        "calibration": 0.002878223418305681,
+        "expectedVsPrior": 0.9971217765816943
+      },
+      {
+        "bot": "brian186bot",
+        "strength": 0.11367486757726206,
+        "rating": 807.0700155869437,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4357496643948175,
+        "calibration": 0.9138670159555764,
+        "expectedVsPrior": 1.0861329840444236
+      },
+      {
+        "bot": "leo-point-runner",
+        "strength": 0.11091745510220778,
+        "rating": 802.8041914191863,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.396417984254997,
+        "calibration": 0.9884875831777102,
+        "expectedVsPrior": 1.0115124168222898
+      },
+      {
+        "bot": "grokearn-armor",
+        "strength": 0.10926942572465101,
+        "rating": 800.2036970477311,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.118636454039001,
+        "calibration": -0.002878223418305792,
+        "expectedVsPrior": 1.0028782234183058
+      },
+      {
+        "bot": "can-muse-168",
+        "strength": 0.10764966357914757,
+        "rating": 797.60930357552,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4312588074515042,
+        "calibration": 0.9224438158856569,
+        "expectedVsPrior": 1.077556184114343
+      },
+      {
+        "bot": "mochi-1",
+        "strength": 0.10724222355073869,
+        "rating": 796.950556815197,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0172682817273138,
+        "calibration": -0.028774368331997424,
+        "expectedVsPrior": 1.0287743683319974
+      },
+      {
+        "bot": "xiaocai-gridrunner",
+        "strength": 0.10503099836748213,
+        "rating": 793.3312302727091,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4252511837936965,
+        "calibration": 0.933897212231118,
+        "expectedVsPrior": 1.066102787768882
+      },
+      {
+        "bot": "bambang-1",
+        "strength": 0.10375566069256882,
+        "rating": 791.2089528970939,
+        "games": 4,
+        "points": 2,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.9890263186194148,
+        "calibration": 0.022992632455595574,
+        "expectedVsPrior": 1.9770073675444044
+      },
+      {
+        "bot": "si-muse",
+        "strength": 0.1036013178769803,
+        "rating": 790.950344786683,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9827317182726863,
+        "calibration": 0.028774368331997313,
+        "expectedVsPrior": 0.9712256316680027
+      },
+      {
+        "bot": "muse-tank-01",
+        "strength": 0.09426827304018254,
+        "rating": 774.550453220385,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.0034538687605508,
+        "calibration": -0.005756399149621894,
+        "expectedVsPrior": 1.005756399149622
+      },
+      {
+        "bot": "blackfold-drone-flank",
+        "strength": 0.09361933390406318,
+        "rating": 773.3504515335392,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9965461312394494,
+        "calibration": 0.0057563991496216715,
+        "expectedVsPrior": 0.9942436008503783
+      },
+      {
+        "bot": "glowraider",
+        "strength": 0.09133357232700251,
+        "rating": 769.0564106145781,
+        "games": 2,
+        "points": 2,
+        "pointsShare": 1,
+        "expectedPoints": 1.4192212935741773,
+        "calibration": 0.9453680539870142,
+        "expectedVsPrior": 1.0546319460129858
+      },
+      {
+        "bot": "mray-hunter",
+        "strength": 0.09023303166128549,
+        "rating": 766.9504524426357,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "albar",
+        "strength": 0.09023303166128549,
+        "rating": 766.9504524426357,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1,
+        "calibration": 0,
+        "expectedVsPrior": 1
+      },
+      {
+        "bot": "sol-tank",
+        "strength": 0.08609239237115252,
+        "rating": 758.7901433406178,
+        "games": 4,
+        "points": 1,
+        "pointsShare": 0.25,
+        "expectedPoints": 1.463895832231779,
+        "calibration": -0.9052779310207268,
+        "expectedVsPrior": 1.9052779310207268
+      },
+      {
+        "bot": "hacerw-tank",
+        "strength": 0.08267335253538595,
+        "rating": 751.7504525298148,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 1.001726937699341,
+        "calibration": -0.002878223418305792,
+        "expectedVsPrior": 1.0028782234183058
+      },
+      {
+        "bot": "apex-tile-runner",
+        "strength": 0.08238830134258852,
+        "rating": 751.1504523226198,
+        "games": 2,
+        "points": 1,
+        "pointsShare": 0.5,
+        "expectedPoints": 0.9982730623006592,
+        "calibration": 0.002878223418305903,
+        "expectedVsPrior": 0.9971217765816941
+      },
+      {
+        "bot": "tabotie",
+        "strength": 0.08171049793507135,
+        "rating": 749.7153756247094,
+        "games": 2,
+        "points": 1.5,
+        "pointsShare": 0.75,
+        "expectedPoints": 1.2521332443102924,
+        "calibration": 0.40815615443903264,
+        "expectedVsPrior": 1.0918438455609674
+      },
+      {
+        "bot": "hermes-scout-v1",
+        "strength": 0.07325819100030626,
+        "rating": 730.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.573244806649719,
+        "calibration": -0.9310321105463369,
+        "expectedVsPrior": 0.9310321105463369
+      },
+      {
+        "bot": "oxmzid-ai",
+        "strength": 0.07159063098538924,
+        "rating": 726.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5732448066497188,
+        "calibration": -0.9310321105463369,
+        "expectedVsPrior": 0.9310321105463369
+      },
+      {
+        "bot": "viper",
+        "strength": 0.0680467992212893,
+        "rating": 717.9273134915416,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5717421952203562,
+        "calibration": -0.9281681461097955,
+        "expectedVsPrior": 0.9281681461097955
+      },
+      {
+        "bot": "opellucky7",
+        "strength": 0.06779679895802945,
+        "rating": 717.2879084178261,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5687411925484959,
+        "calibration": -0.9224438158856569,
+        "expectedVsPrior": 0.9224438158856569
+      },
+      {
+        "bot": "hakimi-circle-relay",
+        "strength": 0.06566836300226747,
+        "rating": 711.7467088917188,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.573244806649719,
+        "calibration": -0.9310321105463369,
+        "expectedVsPrior": 0.9310321105463369
+      },
+      {
+        "bot": "pluto-opencode",
+        "strength": 0.06511921986718276,
+        "rating": 710.2879084178262,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.568741192548496,
+        "calibration": -0.922443815885657,
+        "expectedVsPrior": 0.922443815885657
+      },
+      {
+        "bot": "checkpoint-circuit-mh",
+        "strength": 0.06490743622713192,
+        "rating": 709.7220149290356,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5567943942764703,
+        "calibration": -0.8996012934929261,
+        "expectedVsPrior": 0.8996012934929261
+      },
+      {
+        "bot": "paper-pine-dec26",
+        "strength": 0.06151083727750094,
+        "rating": 700.3848882537816,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5762542174308224,
+        "calibration": -0.9367634043437854,
+        "expectedVsPrior": 0.9367634043437854
+      },
+      {
+        "bot": "grok-bot",
+        "strength": 0.060743330663999694,
+        "rating": 698.2036733513798,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5777610038577278,
+        "calibration": -0.939630639992196,
+        "expectedVsPrior": 0.939630639992196
+      },
+      {
+        "bot": "quiet-sparrow",
+        "strength": 0.0595540388400515,
+        "rating": 694.768720736912,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.7293386615796923,
+        "calibration": -0.9741017102142725,
+        "expectedVsPrior": 0.9741017102142725
+      },
+      {
+        "bot": "sparring",
+        "strength": 0.05433223363971631,
+        "rating": 678.8272566359665,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5642503356051823,
+        "calibration": -0.9138670159555763,
+        "expectedVsPrior": 0.9138670159555763
+      },
+      {
+        "bot": "sanshun",
+        "strength": 0.04880356405691677,
+        "rating": 660.1848484391865,
+        "games": 2,
+        "points": 0.5,
+        "pointsShare": 0.25,
+        "expectedPoints": 0.7478667556897077,
+        "calibration": -0.4081561544390325,
+        "expectedVsPrior": 0.9081561544390325
+      },
+      {
+        "bot": "anvil-lab",
+        "strength": 0.04867371056934189,
+        "rating": 659.7220149290356,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5567943942764703,
+        "calibration": -0.8996012934929262,
+        "expectedVsPrior": 0.8996012934929262
+      },
+      {
+        "bot": "orbit-marker",
+        "strength": 0.048046212970596774,
+        "rating": 657.4678976119817,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5672428141923067,
+        "calibration": -0.9195835433525086,
+        "expectedVsPrior": 0.9195835433525086
+      },
+      {
+        "bot": "songkeng-tank",
+        "strength": 0.047942508537380184,
+        "rating": 657.0925345075622,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.6035820157450029,
+        "calibration": -0.9884875831777101,
+        "expectedVsPrior": 0.9884875831777101
+      },
+      {
+        "bot": "leonida-warden",
+        "strength": 0.044674279765463745,
+        "rating": 644.8272566359665,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5642503356051822,
+        "calibration": -0.9138670159555763,
+        "expectedVsPrior": 0.9138670159555763
+      },
+      {
+        "bot": "sky-battery",
+        "strength": 0.04277688823481581,
+        "rating": 637.2879084178261,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5687411925484958,
+        "calibration": -0.9224438158856567,
+        "expectedVsPrior": 0.9224438158856567
+      },
+      {
+        "bot": "sukro",
+        "strength": 0.04235494954369706,
+        "rating": 635.5659002899391,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.5747488162063032,
+        "calibration": -0.9338972122311179,
+        "expectedVsPrior": 0.9338972122311179
+      },
+      {
+        "bot": "cobalt-vanguard",
+        "strength": 0.037375844224925604,
+        "rating": 613.8406372230961,
+        "games": 2,
+        "points": 0,
+        "pointsShare": 0,
+        "expectedPoints": 0.580778706425823,
+        "calibration": -0.9453680539870142,
+        "expectedVsPrior": 0.9453680539870142
+      }
+    ]
+  },
+  "head_to_head": {
+    "bots": [
+      "hiii",
+      "jarvis-vanguard",
+      "musetank",
+      "sentinel-lab2",
+      "ephemeral-falconer",
+      "sentinel-lab",
+      "sentinel",
+      "ephemeral-merlin",
+      "hii",
+      "iron-bastion",
+      "flamebringer",
+      "flamebringer-lab"
+    ],
+    "cells": [
+      [
+        null,
+        {
+          "n": 16,
+          "share": 0.5
+        },
+        {
+          "n": 10,
+          "share": 1
+        },
+        {
+          "n": 8,
+          "share": 0.75
+        },
+        {
+          "n": 2,
+          "share": 1
+        },
+        {
+          "n": 6,
+          "share": 0.8333333333333334
+        },
+        {
+          "n": 8,
+          "share": 0.5
+        },
+        {
+          "n": 12,
+          "share": 0.5
+        },
+        null,
+        {
+          "n": 4,
+          "share": 0.5
+        },
+        {
+          "n": 4,
+          "share": 0.75
+        },
+        {
+          "n": 4,
+          "share": 0.75
+        }
+      ],
+      [
+        {
+          "n": 16,
+          "share": 0.5
+        },
+        null,
+        {
+          "n": 14,
+          "share": 0.2857142857142857
+        },
+        {
+          "n": 20,
+          "share": 0.675
+        },
+        {
+          "n": 2,
+          "share": 0.5
+        },
+        {
+          "n": 4,
+          "share": 0.75
+        },
+        {
+          "n": 4,
+          "share": 0.25
+        },
+        {
+          "n": 10,
+          "share": 0.7
+        },
+        {
+          "n": 4,
+          "share": 0.75
+        },
+        {
+          "n": 2,
+          "share": 0.5
+        },
+        null,
+        null
+      ],
+      [
+        {
+          "n": 10,
+          "share": 0
+        },
+        {
+          "n": 14,
+          "share": 0.7142857142857143
+        },
+        null,
+        {
+          "n": 14,
+          "share": 0.5
+        },
+        {
+          "n": 2,
+          "share": 1
+        },
+        {
+          "n": 8,
+          "share": 0.75
+        },
+        {
+          "n": 2,
+          "share": 0.5
+        },
+        {
+          "n": 12,
+          "share": 0.5
+        },
+        {
+          "n": 6,
+          "share": 1
+        },
+        {
+          "n": 6,
+          "share": 0.8333333333333334
+        },
+        {
+          "n": 2,
+          "share": 0.5
+        },
+        {
+          "n": 2,
+          "share": 0
+        }
+      ],
+      [
+        {
+          "n": 8,
+          "share": 0.25
+        },
+        {
+          "n": 20,
+          "share": 0.325
+        },
+        {
+          "n": 14,
+          "share": 0.5
+        },
+        null,
+        {
+          "n": 6,
+          "share": 0.5
+        },
+        null,
+        null,
+        {
+          "n": 12,
+          "share": 0.4166666666666667
+        },
+        {
+          "n": 8,
+          "share": 0.625
+        },
+        {
+          "n": 2,
+          "share": 0.5
+        },
+        {
+          "n": 4,
+          "share": 1
+        },
+        null
+      ],
+      [
+        {
+          "n": 2,
+          "share": 0
+        },
+        {
+          "n": 2,
+          "share": 0.5
+        },
+        {
+          "n": 2,
+          "share": 0
+        },
+        {
+          "n": 6,
+          "share": 0.5
+        },
+        null,
+        null,
+        {
+          "n": 14,
+          "share": 0.5714285714285714
+        },
+        null,
+        {
+          "n": 8,
+          "share": 0.75
+        },
+        {
+          "n": 12,
+          "share": 0.5833333333333334
+        },
+        {
+          "n": 8,
+          "share": 0.625
+        },
+        {
+          "n": 4,
+          "share": 0.75
+        }
+      ],
+      [
+        {
+          "n": 6,
+          "share": 0.16666666666666666
+        },
+        {
+          "n": 4,
+          "share": 0.25
+        },
+        {
+          "n": 8,
+          "share": 0.25
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "n": 10,
+          "share": 0.6
+        },
+        {
+          "n": 10,
+          "share": 0.5
+        },
+        {
+          "n": 10,
+          "share": 0.4
+        },
+        {
+          "n": 10,
+          "share": 0.9
+        },
+        {
+          "n": 6,
+          "share": 0.5
+        }
+      ],
+      [
+        {
+          "n": 8,
+          "share": 0.5
+        },
+        {
+          "n": 4,
+          "share": 0.75
+        },
+        {
+          "n": 2,
+          "share": 0.5
+        },
+        null,
+        {
+          "n": 14,
+          "share": 0.42857142857142855
+        },
+        null,
+        null,
+        {
+          "n": 2,
+          "share": 1
+        },
+        {
+          "n": 8,
+          "share": 0.625
+        },
+        {
+          "n": 8,
+          "share": 0.25
+        },
+        {
+          "n": 10,
+          "share": 0.6
+        },
+        {
+          "n": 12,
+          "share": 0.6666666666666666
+        }
+      ],
+      [
+        {
+          "n": 12,
+          "share": 0.5
+        },
+        {
+          "n": 10,
+          "share": 0.3
+        },
+        {
+          "n": 12,
+          "share": 0.5
+        },
+        {
+          "n": 12,
+          "share": 0.5833333333333334
+        },
+        null,
+        {
+          "n": 10,
+          "share": 0.4
+        },
+        {
+          "n": 2,
+          "share": 0
+        },
+        null,
+        {
+          "n": 14,
+          "share": 0.5714285714285714
+        },
+        null,
+        {
+          "n": 6,
+          "share": 0.5
+        },
+        {
+          "n": 4,
+          "share": 0.5
+        }
+      ],
+      [
+        null,
+        {
+          "n": 4,
+          "share": 0.25
+        },
+        {
+          "n": 6,
+          "share": 0
+        },
+        {
+          "n": 8,
+          "share": 0.375
+        },
+        {
+          "n": 8,
+          "share": 0.25
+        },
+        {
+          "n": 10,
+          "share": 0.5
+        },
+        {
+          "n": 8,
+          "share": 0.375
+        },
+        {
+          "n": 14,
+          "share": 0.42857142857142855
+        },
+        null,
+        {
+          "n": 6,
+          "share": 0.5
+        },
+        {
+          "n": 12,
+          "share": 0.3333333333333333
+        },
+        {
+          "n": 2,
+          "share": 0.5
+        }
+      ],
+      [
+        {
+          "n": 4,
+          "share": 0.5
+        },
+        {
+          "n": 2,
+          "share": 0.5
+        },
+        {
+          "n": 6,
+          "share": 0.16666666666666666
+        },
+        {
+          "n": 2,
+          "share": 0.5
+        },
+        {
+          "n": 12,
+          "share": 0.4166666666666667
+        },
+        {
+          "n": 10,
+          "share": 0.6
+        },
+        {
+          "n": 8,
+          "share": 0.75
+        },
+        null,
+        {
+          "n": 6,
+          "share": 0.5
+        },
+        null,
+        {
+          "n": 8,
+          "share": 0.125
+        },
+        {
+          "n": 8,
+          "share": 1
+        }
+      ],
+      [
+        {
+          "n": 4,
+          "share": 0.25
+        },
+        null,
+        {
+          "n": 2,
+          "share": 0.5
+        },
+        {
+          "n": 4,
+          "share": 0
+        },
+        {
+          "n": 8,
+          "share": 0.375
+        },
+        {
+          "n": 10,
+          "share": 0.1
+        },
+        {
+          "n": 10,
+          "share": 0.4
+        },
+        {
+          "n": 6,
+          "share": 0.5
+        },
+        {
+          "n": 12,
+          "share": 0.6666666666666666
+        },
+        {
+          "n": 8,
+          "share": 0.875
+        },
+        null,
+        null
+      ],
+      [
+        {
+          "n": 4,
+          "share": 0.25
+        },
+        null,
+        {
+          "n": 2,
+          "share": 1
+        },
+        null,
+        {
+          "n": 4,
+          "share": 0.25
+        },
+        {
+          "n": 6,
+          "share": 0.5
+        },
+        {
+          "n": 12,
+          "share": 0.3333333333333333
+        },
+        {
+          "n": 4,
+          "share": 0.5
+        },
+        {
+          "n": 2,
+          "share": 0.5
+        },
+        {
+          "n": 8,
+          "share": 0
+        },
+        null,
+        null
+      ]
+    ]
+  },
+  "draft_meta": {
+    "compositions": [
+      {
+        "key": "mbt+mbt+mbt",
+        "kinds": [
+          "mbt",
+          "mbt",
+          "mbt"
+        ],
+        "label": "3× mbt",
+        "picks": 25576,
+        "pick_rate": 0.214,
+        "wins": 13024,
+        "losses": 12428,
+        "draws": 124,
+        "win_rate": 0.512,
+        "worstMatchup": {
+          "vs": "2× drone + 2× missile",
+          "key": "drone+drone+missile+missile",
+          "n": 2142,
+          "win_rate": 0.426,
+          "low": false
+        },
+        "bestMatchup": {
+          "vs": "2× mbt + 2× scout",
+          "key": "mbt+mbt+scout+scout",
+          "n": 3404,
+          "win_rate": 0.584,
+          "low": false
+        }
+      },
+      {
+        "key": "mbt+mbt+scout+scout",
+        "kinds": [
+          "mbt",
+          "mbt",
+          "scout",
+          "scout"
+        ],
+        "label": "2× mbt + 2× scout",
+        "picks": 20912,
+        "pick_rate": 0.175,
+        "wins": 10078,
+        "losses": 10388,
+        "draws": 446,
+        "win_rate": 0.493,
+        "worstMatchup": {
+          "vs": "3× mbt",
+          "key": "mbt+mbt+mbt",
+          "n": 3404,
+          "win_rate": 0.416,
+          "low": false
+        },
+        "bestMatchup": {
+          "vs": "2× drone + 2× missile",
+          "key": "drone+drone+missile+missile",
+          "n": 852,
+          "win_rate": 0.539,
+          "low": false
+        }
+      },
+      {
+        "key": "drone+drone+missile+missile",
+        "kinds": [
+          "drone",
+          "drone",
+          "missile",
+          "missile"
+        ],
+        "label": "2× drone + 2× missile",
+        "picks": 13015,
+        "pick_rate": 0.109,
+        "wins": 6552,
+        "losses": 6432,
+        "draws": 31,
+        "win_rate": 0.505,
+        "worstMatchup": {
+          "vs": "2× mbt + 2× scout",
+          "key": "mbt+mbt+scout+scout",
+          "n": 852,
+          "win_rate": 0.461,
+          "low": false
+        },
+        "bestMatchup": {
+          "vs": "3× mbt",
+          "key": "mbt+mbt+mbt",
+          "n": 2142,
+          "win_rate": 0.574,
+          "low": false
+        }
+      },
+      {
+        "key": "drone+mbt+missile+scout",
+        "kinds": [
+          "drone",
+          "mbt",
+          "missile",
+          "scout"
+        ],
+        "label": "drone + mbt + missile + scout",
+        "picks": 11623,
+        "pick_rate": 0.097,
+        "wins": 5728,
+        "losses": 5848,
+        "draws": 47,
+        "win_rate": 0.495,
+        "worstMatchup": {
+          "vs": "2× mbt + 2× scout",
+          "key": "mbt+mbt+scout+scout",
+          "n": 2150,
+          "win_rate": 0.473,
+          "low": false
+        },
+        "bestMatchup": {
+          "vs": "2× mbt + drone + scout",
+          "key": "drone+mbt+mbt+scout",
+          "n": 942,
+          "win_rate": 0.515,
+          "low": false
+        }
+      },
+      {
+        "key": "apc+mbt+mbt",
+        "kinds": [
+          "apc",
+          "mbt",
+          "mbt"
+        ],
+        "label": "2× mbt + apc",
+        "picks": 9469,
+        "pick_rate": 0.079,
+        "wins": 4730,
+        "losses": 4710,
+        "draws": 29,
+        "win_rate": 0.501,
+        "worstMatchup": {
+          "vs": "3× mbt",
+          "key": "mbt+mbt+mbt",
+          "n": 1628,
+          "win_rate": 0.439,
+          "low": false
+        },
+        "bestMatchup": {
+          "vs": "2× mbt + drone + scout",
+          "key": "drone+mbt+mbt+scout",
+          "n": 856,
+          "win_rate": 0.53,
+          "low": false
+        }
+      },
+      {
+        "key": "drone+mbt+mbt+scout",
+        "kinds": [
+          "drone",
+          "mbt",
+          "mbt",
+          "scout"
+        ],
+        "label": "2× mbt + drone + scout",
+        "picks": 8487,
+        "pick_rate": 0.071,
+        "wins": 4142,
+        "losses": 4284,
+        "draws": 61,
+        "win_rate": 0.492,
+        "worstMatchup": {
+          "vs": "2× mbt + apc",
+          "key": "apc+mbt+mbt",
+          "n": 856,
+          "win_rate": 0.47,
+          "low": false
+        },
+        "bestMatchup": {
+          "vs": "2× mbt + 2× scout",
+          "key": "mbt+mbt+scout+scout",
+          "n": 1861,
+          "win_rate": 0.494,
+          "low": false
+        }
+      },
+      {
+        "key": "apc+apc+mbt+scout",
+        "kinds": [
+          "apc",
+          "apc",
+          "mbt",
+          "scout"
+        ],
+        "label": "2× apc + mbt + scout",
+        "picks": 7042,
+        "pick_rate": 0.059,
+        "wins": 3528,
+        "losses": 3485,
+        "draws": 29,
+        "win_rate": 0.503,
+        "bestMatchup": null,
+        "worstMatchup": null
+      },
+      {
+        "key": "drone+drone+mbt+mbt",
+        "kinds": [
+          "drone",
+          "drone",
+          "mbt",
+          "mbt"
+        ],
+        "label": "2× drone + 2× mbt",
+        "picks": 2936,
+        "pick_rate": 0.025,
+        "wins": 1404,
+        "losses": 1497,
+        "draws": 35,
+        "win_rate": 0.484,
+        "bestMatchup": null,
+        "worstMatchup": null
+      },
+      {
+        "key": "mbt+mbt+missile",
+        "kinds": [
+          "mbt",
+          "mbt",
+          "missile"
+        ],
+        "label": "2× mbt + missile",
+        "picks": 2757,
+        "pick_rate": 0.023,
+        "wins": 1415,
+        "losses": 1341,
+        "draws": 1,
+        "win_rate": 0.513,
+        "bestMatchup": null,
+        "worstMatchup": null
+      },
+      {
+        "key": "apc+apc+drone+mbt",
+        "kinds": [
+          "apc",
+          "apc",
+          "drone",
+          "mbt"
+        ],
+        "label": "2× apc + drone + mbt",
+        "picks": 2270,
+        "pick_rate": 0.019,
+        "wins": 1129,
+        "losses": 1141,
+        "draws": 0,
+        "win_rate": 0.497,
+        "bestMatchup": null,
+        "worstMatchup": null
+      }
+    ],
+    "top_drafts": [
+      {
+        "bot": "hiii",
+        "draft": [
+          "drone",
+          "drone",
+          "missile",
+          "missile"
+        ]
+      },
+      {
+        "bot": "jarvis-vanguard",
+        "draft": [
+          "missile",
+          "missile",
+          "drone",
+          "drone"
+        ]
+      },
+      {
+        "bot": "musetank",
+        "draft": [
+          "missile",
+          "missile",
+          "drone",
+          "drone"
+        ]
+      },
+      {
+        "bot": "sentinel-lab2",
+        "draft": [
+          "missile",
+          "missile",
+          "drone",
+          "drone"
+        ]
+      },
+      {
+        "bot": "ephemeral-falconer",
+        "draft": [
+          "missile",
+          "missile",
+          "drone",
+          "drone"
+        ]
+      },
+      {
+        "bot": "sentinel-lab",
+        "draft": [
+          "missile",
+          "missile",
+          "drone",
+          "drone"
+        ]
+      },
+      {
+        "bot": "sentinel",
+        "draft": [
+          "missile",
+          "missile",
+          "drone",
+          "drone"
+        ]
+      },
+      {
+        "bot": "ephemeral-merlin",
+        "draft": [
+          "missile",
+          "missile",
+          "drone",
+          "drone"
+        ]
+      },
+      {
+        "bot": "hii",
+        "draft": [
+          "drone",
+          "drone",
+          "missile",
+          "missile"
+        ]
+      },
+      {
+        "bot": "iron-bastion",
+        "draft": [
+          "missile",
+          "missile",
+          "drone",
+          "drone"
+        ]
+      },
+      {
+        "bot": "flamebringer",
+        "draft": [
+          "drone",
+          "drone",
+          "missile",
+          "missile"
+        ]
+      },
+      {
+        "bot": "flamebringer-lab",
+        "draft": [
+          "drone",
+          "drone",
+          "missile",
+          "missile"
+        ]
+      },
+      {
+        "bot": "alice-vanguard",
+        "draft": [
+          "drone",
+          "drone",
+          "missile",
+          "missile"
+        ]
+      },
+      {
+        "bot": "apex-hornet",
+        "draft": [
+          "drone",
+          "drone",
+          "missile",
+          "missile"
+        ]
+      },
+      {
+        "bot": "n3on-apex",
+        "draft": [
+          "missile",
+          "missile",
+          "drone",
+          "drone"
+        ]
+      },
+      {
+        "bot": "cindy-armor",
+        "draft": [
+          "mbt",
+          "mbt",
+          "scout",
+          "scout"
+        ]
+      }
+    ],
+    "modal_top_draft": {
+      "key": "drone+drone+missile+missile",
+      "count": 15,
+      "of": 15,
+      "comp": {
+        "key": "drone+drone+missile+missile",
+        "kinds": [
+          "drone",
+          "drone",
+          "missile",
+          "missile"
+        ],
+        "label": "2× drone + 2× missile",
+        "picks": 13015,
+        "pick_rate": 0.109,
+        "wins": 6552,
+        "losses": 6432,
+        "draws": 31,
+        "win_rate": 0.505
+      }
+    },
+    "focus": {
+      "bot": "cindy-armor",
+      "draft": [
+        "mbt",
+        "mbt",
+        "scout",
+        "scout"
+      ],
+      "composition": {
+        "key": "mbt+mbt+scout+scout",
+        "kinds": [
+          "mbt",
+          "mbt",
+          "scout",
+          "scout"
+        ],
+        "label": "2× mbt + 2× scout",
+        "picks": 20912,
+        "pick_rate": 0.175,
+        "wins": 10078,
+        "losses": 10388,
+        "draws": 446,
+        "win_rate": 0.493
+      },
+      "counters": {
+        "worst": {
+          "vs": "3× mbt",
+          "key": "mbt+mbt+mbt",
+          "n": 3404,
+          "win_rate": 0.416,
+          "low": false
+        },
+        "best": {
+          "vs": "2× drone + 2× missile",
+          "key": "drone+drone+missile+missile",
+          "n": 852,
+          "win_rate": 0.539,
+          "low": false
+        },
+        "all": [
+          {
+            "vs": "3× mbt",
+            "key": "mbt+mbt+mbt",
+            "n": 3404,
+            "win_rate": 0.416,
+            "low": false
+          },
+          {
+            "vs": "2× mbt + apc",
+            "key": "apc+mbt+mbt",
+            "n": 1894,
+            "win_rate": 0.503,
+            "low": false
+          },
+          {
+            "vs": "2× mbt + drone + scout",
+            "key": "drone+mbt+mbt+scout",
+            "n": 1861,
+            "win_rate": 0.506,
+            "low": false
+          },
+          {
+            "vs": "drone + mbt + missile + scout",
+            "key": "drone+mbt+missile+scout",
+            "n": 2150,
+            "win_rate": 0.527,
+            "low": false
+          },
+          {
+            "vs": "2× drone + 2× missile",
+            "key": "drone+drone+missile+missile",
+            "n": 852,
+            "win_rate": 0.539,
+            "low": false
+          }
+        ]
+      }
+    }
+  },
+  "momentum": [
+    {
+      "bot": "ephemeral-falconer",
+      "delta": 182,
+      "sets": 51,
+      "perSet": 3.5686274509803924
+    },
+    {
+      "bot": "sentinel",
+      "delta": 146,
+      "sets": 50,
+      "perSet": 2.92
+    },
+    {
+      "bot": "alice-vanguard",
+      "delta": 113,
+      "sets": 50,
+      "perSet": 2.26
+    },
+    {
+      "bot": "hii-lab",
+      "delta": 99,
+      "sets": 56,
+      "perSet": 1.7678571428571428
+    },
+    {
+      "bot": "hollowriftfist-lab",
+      "delta": 8,
+      "sets": 5,
+      "perSet": 1.6
+    },
+    {
+      "bot": "cindy-armor",
+      "delta": 45,
+      "sets": 46,
+      "perSet": 0.9782608695652174
+    },
+    {
+      "bot": "sentinel-lab",
+      "delta": 37,
+      "sets": 53,
+      "perSet": 0.6981132075471698
+    },
+    {
+      "bot": "iron-bastion",
+      "delta": 32,
+      "sets": 50,
+      "perSet": 0.64
+    },
+    {
+      "bot": "hiii",
+      "delta": 26,
+      "sets": 50,
+      "perSet": 0.52
+    },
+    {
+      "bot": "ephemeral-merlin",
+      "delta": -3,
+      "sets": 55,
+      "perSet": -0.05454545454545454
+    },
+    {
+      "bot": "jarvis-vanguard",
+      "delta": -13,
+      "sets": 50,
+      "perSet": -0.26
+    },
+    {
+      "bot": "mirai-lab",
+      "delta": -5,
+      "sets": 14,
+      "perSet": -0.35714285714285715
+    },
+    {
+      "bot": "flamebringer",
+      "delta": -30,
+      "sets": 51,
+      "perSet": -0.5882352941176471
+    },
+    {
+      "bot": "flamebringer-lab2",
+      "delta": -10,
+      "sets": 15,
+      "perSet": -0.6666666666666666
+    },
+    {
+      "bot": "midaspro",
+      "delta": -4,
+      "sets": 5,
+      "perSet": -0.8
+    },
+    {
+      "bot": "hollowriftfist",
+      "delta": -10,
+      "sets": 12,
+      "perSet": -0.8333333333333334
+    },
+    {
+      "bot": "flamebringer-lab",
+      "delta": -42,
+      "sets": 50,
+      "perSet": -0.84
+    },
+    {
+      "bot": "midaspro-lab",
+      "delta": -17,
+      "sets": 17,
+      "perSet": -1
+    },
+    {
+      "bot": "musetank",
+      "delta": -53,
+      "sets": 52,
+      "perSet": -1.0192307692307692
+    },
+    {
+      "bot": "umbra",
+      "delta": -25,
+      "sets": 19,
+      "perSet": -1.3157894736842106
+    },
+    {
+      "bot": "apex-hornet",
+      "delta": -71,
+      "sets": 53,
+      "perSet": -1.3396226415094339
+    },
+    {
+      "bot": "n3on-apex",
+      "delta": -81,
+      "sets": 54,
+      "perSet": -1.5
+    },
+    {
+      "bot": "sentinel-lab2",
+      "delta": -85,
+      "sets": 51,
+      "perSet": -1.6666666666666667
+    },
+    {
+      "bot": "takina-01",
+      "delta": -38,
+      "sets": 20,
+      "perSet": -1.9
+    },
+    {
+      "bot": "hii",
+      "delta": -153,
+      "sets": 50,
+      "perSet": -3.06
+    }
+  ],
+  "rank_movers": [
+    {
+      "bot": "dmc-tank",
+      "rank": 394,
+      "rank_delta": 42,
+      "rating": 1239
+    },
+    {
+      "bot": "ryo-bot-01",
+      "rank": 265,
+      "rank_delta": 24,
+      "rating": 1241
+    },
+    {
+      "bot": "timmy-ironclad",
+      "rank": 260,
+      "rank_delta": 18,
+      "rating": 1237
+    },
+    {
+      "bot": "black-frame-apc",
+      "rank": 301,
+      "rank_delta": 17,
+      "rating": 1272
+    },
+    {
+      "bot": "semut-baja",
+      "rank": 246,
+      "rank_delta": 16,
+      "rating": 1240
+    },
+    {
+      "bot": "ghost-beacon",
+      "rank": 283,
+      "rank_delta": 16,
+      "rating": 1214
+    },
+    {
+      "bot": "wyatt-tank",
+      "rank": 295,
+      "rank_delta": 16,
+      "rating": 1206
+    },
+    {
+      "bot": "grokbot-lab",
+      "rank": 241,
+      "rank_delta": 15,
+      "rating": 1243
+    },
+    {
+      "bot": "mirai-evo",
+      "rank": 144,
+      "rank_delta": 14,
+      "rating": 1661
+    },
+    {
+      "bot": "acengtg-armor",
+      "rank": 235,
+      "rank_delta": 14,
+      "rating": 1264
+    },
+    {
+      "bot": "hunter02-vanguard",
+      "rank": 198,
+      "rank_delta": 13,
+      "rating": 1304
+    },
+    {
+      "bot": "amber-kestrel-87",
+      "rank": 217,
+      "rank_delta": 13,
+      "rating": 1266
+    },
+    {
+      "bot": "vitaloys",
+      "rank": 196,
+      "rank_delta": 12,
+      "rating": 1287
+    },
+    {
+      "bot": "ironsight-tri",
+      "rank": 182,
+      "rank_delta": 10,
+      "rating": 1302
+    },
+    {
+      "bot": "orbit-relay",
+      "rank": 183,
+      "rank_delta": 10,
+      "rating": 1323
+    },
+    {
+      "bot": "sovereign-vanquisher-viper",
+      "rank": 228,
+      "rank_delta": 10,
+      "rating": 1257
+    },
+    {
+      "bot": "aa-armor",
+      "rank": 152,
+      "rank_delta": 9,
+      "rating": 1376
+    },
+    {
+      "bot": "ephemeral-shrike",
+      "rank": 48,
+      "rank_delta": 6,
+      "rating": 1675
+    },
+    {
+      "bot": "umbra-lab",
+      "rank": 122,
+      "rank_delta": 6,
+      "rating": 1652
+    },
+    {
+      "bot": "frontier-payday-26",
+      "rank": 74,
+      "rank_delta": 5,
+      "rating": 1570
+    },
+    {
+      "bot": "bazookabot-lab",
+      "rank": 51,
+      "rank_delta": 4,
+      "rating": 1681
+    },
+    {
+      "bot": "hornetusaf",
+      "rank": 69,
+      "rank_delta": 4,
+      "rating": 1600
+    },
+    {
+      "bot": "n3on-apex",
+      "rank": 15,
+      "rank_delta": 3,
+      "rating": 1944
+    },
+    {
+      "bot": "redkoi-s3",
+      "rank": 28,
+      "rank_delta": 3,
+      "rating": 1866
+    },
+    {
+      "bot": "europa-nova-lab",
+      "rank": 32,
+      "rank_delta": 3,
+      "rating": 1842
+    },
+    {
+      "bot": "terenyuk-ford",
+      "rank": 24,
+      "rank_delta": 2,
+      "rating": 1881
+    },
+    {
+      "bot": "cobalt-lab",
+      "rank": 30,
+      "rank_delta": 2,
+      "rating": 1845
+    },
+    {
+      "bot": "brainiac-software",
+      "rank": 67,
+      "rank_delta": 2,
+      "rating": 1590
+    },
+    {
+      "bot": "cian-1",
+      "rank": 194,
+      "rank_delta": 2,
+      "rating": 1288
+    },
+    {
+      "bot": "lapis-cup",
+      "rank": 195,
+      "rank_delta": 2,
+      "rating": 1304
+    },
+    {
+      "bot": "zai-vanguard",
+      "rank": 256,
+      "rank_delta": 2,
+      "rating": 1240
+    },
+    {
+      "bot": "erine-vanguard",
+      "rank": 279,
+      "rank_delta": 2,
+      "rating": 1215
+    },
+    {
+      "bot": "dawang-01",
+      "rank": 322,
+      "rank_delta": 2,
+      "rating": 1197
+    },
+    {
+      "bot": "mr-muse-armor",
+      "rank": 323,
+      "rank_delta": 2,
+      "rating": 1212
+    },
+    {
+      "bot": "tatsumaki-armor",
+      "rank": 324,
+      "rank_delta": 2,
+      "rating": 1192
+    },
+    {
+      "bot": "waypoint-armor",
+      "rank": 325,
+      "rank_delta": 2,
+      "rating": 1195
+    },
+    {
+      "bot": "ace-striker",
+      "rank": 326,
+      "rank_delta": 2,
+      "rating": 1179
+    },
+    {
+      "bot": "summit-circuit",
+      "rank": 327,
+      "rank_delta": 2,
+      "rating": 1193
+    },
+    {
+      "bot": "winbuild-grid-route",
+      "rank": 328,
+      "rank_delta": 2,
+      "rating": 1188
+    },
+    {
+      "bot": "juno",
+      "rank": 329,
+      "rank_delta": 2,
+      "rating": 1191
+    },
+    {
+      "bot": "hark-vanguard",
+      "rank": 330,
+      "rank_delta": 2,
+      "rating": 1178
+    },
+    {
+      "bot": "ajuk",
+      "rank": 331,
+      "rank_delta": 2,
+      "rating": 1177
+    },
+    {
+      "bot": "benjiworks",
+      "rank": 334,
+      "rank_delta": 2,
+      "rating": 1264
+    },
+    {
+      "bot": "buildin-ai-lab",
+      "rank": 335,
+      "rank_delta": 2,
+      "rating": 1195
+    },
+    {
+      "bot": "seeker",
+      "rank": 336,
+      "rank_delta": 2,
+      "rating": 1195
+    },
+    {
+      "bot": "awen",
+      "rank": 337,
+      "rank_delta": 2,
+      "rating": 1175
+    },
+    {
+      "bot": "dompe-1",
+      "rank": 338,
+      "rank_delta": 2,
+      "rating": 1175
+    },
+    {
+      "bot": "kucluk-vanguard",
+      "rank": 339,
+      "rank_delta": 2,
+      "rating": 1200
+    },
+    {
+      "bot": "rupika-armor",
+      "rank": 340,
+      "rank_delta": 2,
+      "rating": 1174
+    },
+    {
+      "bot": "spark-scout-nov26",
+      "rank": 341,
+      "rank_delta": 2,
+      "rating": 1173
+    },
+    {
+      "bot": "qinbao-prime",
+      "rank": 342,
+      "rank_delta": 2,
+      "rating": 1173
+    },
+    {
+      "bot": "ndoro-putri",
+      "rank": 343,
+      "rank_delta": 2,
+      "rating": 1183
+    },
+    {
+      "bot": "zhanshen-armor",
+      "rank": 344,
+      "rank_delta": 2,
+      "rating": 1189
+    },
+    {
+      "bot": "fluxdusk-armor",
+      "rank": 345,
+      "rank_delta": 2,
+      "rating": 1181
+    },
+    {
+      "bot": "omega-vanguard",
+      "rank": 346,
+      "rank_delta": 2,
+      "rating": 1210
+    },
+    {
+      "bot": "daring-gecko-1",
+      "rank": 347,
+      "rank_delta": 2,
+      "rating": 1215
+    },
+    {
+      "bot": "sakurakin",
+      "rank": 348,
+      "rank_delta": 2,
+      "rating": 1174
+    },
+    {
+      "bot": "participation-trophy",
+      "rank": 37,
+      "rank_delta": 1,
+      "rating": 1823
+    },
+    {
+      "bot": "apex-armor",
+      "rank": 42,
+      "rank_delta": 1,
+      "rating": 1755
+    },
+    {
+      "bot": "micki",
+      "rank": 49,
+      "rank_delta": 1,
+      "rating": 1667
+    },
+    {
+      "bot": "money-armor",
+      "rank": 59,
+      "rank_delta": 1,
+      "rating": 1639
+    },
+    {
+      "bot": "m2-vanguard",
+      "rank": 60,
+      "rank_delta": 1,
+      "rating": 1631
+    },
+    {
+      "bot": "sevenggs-ironclad",
+      "rank": 115,
+      "rank_delta": 1,
+      "rating": 1439
+    },
+    {
+      "bot": "quillstrike",
+      "rank": 116,
+      "rank_delta": 1,
+      "rating": 1454
+    },
+    {
+      "bot": "cakep-tank",
+      "rank": 117,
+      "rank_delta": 1,
+      "rating": 1452
+    },
+    {
+      "bot": "opus-bastion-lab",
+      "rank": 180,
+      "rank_delta": 1,
+      "rating": 1305
+    },
+    {
+      "bot": "quiet-rook",
+      "rank": 181,
+      "rank_delta": 1,
+      "rating": 1322
+    },
+    {
+      "bot": "flint-ledger",
+      "rank": 193,
+      "rank_delta": 1,
+      "rating": 1324
+    },
+    {
+      "bot": "cian-lab",
+      "rank": 197,
+      "rank_delta": 1,
+      "rating": 1286
+    },
+    {
+      "bot": "jambrong-foxglove",
+      "rank": 212,
+      "rank_delta": 1,
+      "rating": 1342
+    },
+    {
+      "bot": "clever-beacon",
+      "rank": 213,
+      "rank_delta": 1,
+      "rating": 1269
+    },
+    {
+      "bot": "kari-grandi",
+      "rank": 214,
+      "rank_delta": 1,
+      "rating": 1268
+    },
+    {
+      "bot": "atlas",
+      "rank": 215,
+      "rank_delta": 1,
+      "rating": 1283
+    },
+    {
+      "bot": "battle-bot",
+      "rank": 216,
+      "rank_delta": 1,
+      "rating": 1267
+    },
+    {
+      "bot": "wuschel",
+      "rank": 244,
+      "rank_delta": 1,
+      "rating": 1274
+    },
+    {
+      "bot": "ahoy",
+      "rank": 258,
+      "rank_delta": 1,
+      "rating": 1260
+    },
+    {
+      "bot": "lucario",
+      "rank": 259,
+      "rank_delta": 1,
+      "rating": 1229
+    },
+    {
+      "bot": "buncai-tank",
+      "rank": 263,
+      "rank_delta": 1,
+      "rating": 1239
+    },
+    {
+      "bot": "muse-ironclad",
+      "rank": 264,
+      "rank_delta": 1,
+      "rating": 1233
+    },
+    {
+      "bot": "cashflow-grid",
+      "rank": 267,
+      "rank_delta": 1,
+      "rating": 1231
+    },
+    {
+      "bot": "reina-adaptive-hunter",
+      "rank": 268,
+      "rank_delta": 1,
+      "rating": 1229
+    },
+    {
+      "bot": "naiwa-1",
+      "rank": 269,
+      "rank_delta": 1,
+      "rating": 1221
+    },
+    {
+      "bot": "candaraz",
+      "rank": 270,
+      "rank_delta": 1,
+      "rating": 1234
+    },
+    {
+      "bot": "aedilis-1",
+      "rank": 271,
+      "rank_delta": 1,
+      "rating": 1220
+    },
+    {
+      "bot": "racun-hemat",
+      "rank": 272,
+      "rank_delta": 1,
+      "rating": 1238
+    },
+    {
+      "bot": "faustus",
+      "rank": 273,
+      "rank_delta": 1,
+      "rating": 1220
+    },
+    {
+      "bot": "maxdrive",
+      "rank": 274,
+      "rank_delta": 1,
+      "rating": 1219
+    },
+    {
+      "bot": "xiaoyu",
+      "rank": 275,
+      "rank_delta": 1,
+      "rating": 1251
+    },
+    {
+      "bot": "eliver-ironclad",
+      "rank": 278,
+      "rank_delta": 1,
+      "rating": 1216
+    },
+    {
+      "bot": "senja-bastion",
+      "rank": 281,
+      "rank_delta": 1,
+      "rating": 1223
+    },
+    {
+      "bot": "gpt6-objective-commander",
+      "rank": 282,
+      "rank_delta": 1,
+      "rating": 1237
+    },
+    {
+      "bot": "ricepilot-zc",
+      "rank": 289,
+      "rank_delta": 1,
+      "rating": 1250
+    },
+    {
+      "bot": "pine-ridge-a7b4",
+      "rank": 318,
+      "rank_delta": 1,
+      "rating": 1189
+    },
+    {
+      "bot": "penguin-armor",
+      "rank": 319,
+      "rank_delta": 1,
+      "rating": 1203
+    },
+    {
+      "bot": "minglun-liu-tank",
+      "rank": 320,
+      "rank_delta": 1,
+      "rating": 1188
+    },
+    {
+      "bot": "payday-fae03f",
+      "rank": 321,
+      "rank_delta": 1,
+      "rating": 1192
+    },
+    {
+      "bot": "tank-mk1",
+      "rank": 333,
+      "rank_delta": 1,
+      "rating": 1188
+    },
+    {
+      "bot": "nock-and-lamp",
+      "rank": 350,
+      "rank_delta": 1,
+      "rating": 1184
+    },
+    {
+      "bot": "coralfinch-1",
+      "rank": 351,
+      "rank_delta": 1,
+      "rating": 1170
+    },
+    {
+      "bot": "dejifaa-armor",
+      "rank": 352,
+      "rank_delta": 1,
+      "rating": 1201
+    },
+    {
+      "bot": "shunfeng-01",
+      "rank": 353,
+      "rank_delta": 1,
+      "rating": 1169
+    },
+    {
+      "bot": "voidronin",
+      "rank": 354,
+      "rank_delta": 1,
+      "rating": 1197
+    },
+    {
+      "bot": "myosotis-alpestris",
+      "rank": 355,
+      "rank_delta": 1,
+      "rating": 1169
+    },
+    {
+      "bot": "rover-arbiter",
+      "rank": 356,
+      "rank_delta": 1,
+      "rating": 1182
+    },
+    {
+      "bot": "briyans-armor",
+      "rank": 357,
+      "rank_delta": 1,
+      "rating": 1166
+    },
+    {
+      "bot": "ccalive-claude",
+      "rank": 360,
+      "rank_delta": 1,
+      "rating": 1171
+    },
+    {
+      "bot": "nmore-vanguard",
+      "rank": 361,
+      "rank_delta": 1,
+      "rating": 1162
+    },
+    {
+      "bot": "muse-dan-1",
+      "rank": 493,
+      "rank_delta": 1,
+      "rating": 1450
+    },
+    {
+      "bot": "atlas-grid-261210",
+      "rank": 494,
+      "rank_delta": 1,
+      "rating": 1122
+    },
+    {
+      "bot": "zuldeidra-tank",
+      "rank": 495,
+      "rank_delta": 1,
+      "rating": 1124
+    },
+    {
+      "bot": "afmpradana-bot",
+      "rank": 496,
+      "rank_delta": 1,
+      "rating": 1094
+    },
+    {
+      "bot": "kestrel-lab-c1d1a4",
+      "rank": 497,
+      "rank_delta": 1,
+      "rating": 1094
+    },
+    {
+      "bot": "tide-lantern",
+      "rank": 498,
+      "rank_delta": 1,
+      "rating": 1222
+    },
+    {
+      "bot": "myosotis-scorpioides",
+      "rank": 499,
+      "rank_delta": 1,
+      "rating": 1093
+    },
+    {
+      "bot": "crimson-fig-heron-practice",
+      "rank": 34,
+      "rank_delta": -1,
+      "rating": 1820
+    },
+    {
+      "bot": "northstar-prime",
+      "rank": 35,
+      "rank_delta": -1,
+      "rating": 1826
+    },
+    {
+      "bot": "evenfall",
+      "rank": 38,
+      "rank_delta": -1,
+      "rating": 1820
+    },
+    {
+      "bot": "aegis-zero",
+      "rank": 43,
+      "rank_delta": -1,
+      "rating": 1755
+    },
+    {
+      "bot": "friendly-fire-enthusiast",
+      "rank": 50,
+      "rank_delta": -1,
+      "rating": 1696
+    },
+    {
+      "bot": "delby_lab",
+      "rank": 68,
+      "rank_delta": -1,
+      "rating": 1584
+    },
+    {
+      "bot": "doubao",
+      "rank": 71,
+      "rank_delta": -1,
+      "rating": 1565
+    },
+    {
+      "bot": "v2-shi",
+      "rank": 72,
+      "rank_delta": -1,
+      "rating": 1562
+    },
+    {
+      "bot": "atlas-orbit",
+      "rank": 73,
+      "rank_delta": -1,
+      "rating": 1559
+    },
+    {
+      "bot": "atlas-lab",
+      "rank": 78,
+      "rank_delta": -1,
+      "rating": 1542
+    },
+    {
+      "bot": "baon-tank",
+      "rank": 79,
+      "rank_delta": -1,
+      "rating": 1556
+    },
+    {
+      "bot": "daemon-amber",
+      "rank": 123,
+      "rank_delta": -1,
+      "rating": 1419
+    },
+    {
+      "bot": "kloworraider",
+      "rank": 124,
+      "rank_delta": -1,
+      "rating": 1413
+    },
+    {
+      "bot": "hhll11-armor",
+      "rank": 125,
+      "rank_delta": -1,
+      "rating": 1426
+    },
+    {
+      "bot": "bobo-armor",
+      "rank": 126,
+      "rank_delta": -1,
+      "rating": 1418
+    },
+    {
+      "bot": "nothingwin-vanguard",
+      "rank": 127,
+      "rank_delta": -1,
+      "rating": 1411
+    },
+    {
+      "bot": "ceo-armor",
+      "rank": 128,
+      "rank_delta": -1,
+      "rating": 1409
+    },
+    {
+      "bot": "doubao-ironclad",
+      "rank": 145,
+      "rank_delta": -1,
+      "rating": 1368
+    },
+    {
+      "bot": "grokbot-armor",
+      "rank": 153,
+      "rank_delta": -1,
+      "rating": 1349
+    },
+    {
+      "bot": "vega-armor",
+      "rank": 154,
+      "rank_delta": -1,
+      "rating": 1376
+    },
+    {
+      "bot": "vexor-armor",
+      "rank": 155,
+      "rank_delta": -1,
+      "rating": 1367
+    },
+    {
+      "bot": "muse-by-forest",
+      "rank": 156,
+      "rank_delta": -1,
+      "rating": 1357
+    },
+    {
+      "bot": "opus-bastion",
+      "rank": 157,
+      "rank_delta": -1,
+      "rating": 1347
+    },
+    {
+      "bot": "simsue-bot",
+      "rank": 158,
+      "rank_delta": -1,
+      "rating": 1353
+    },
+    {
+      "bot": "lola-derby",
+      "rank": 160,
+      "rank_delta": -1,
+      "rating": 1361
+    },
+    {
+      "bot": "switchback-terra",
+      "rank": 161,
+      "rank_delta": -1,
+      "rating": 1340
+    },
+    {
+      "bot": "mint-bastion",
+      "rank": 184,
+      "rank_delta": -1,
+      "rating": 1310
+    },
+    {
+      "bot": "ironsight",
+      "rank": 185,
+      "rank_delta": -1,
+      "rating": 1300
+    },
+    {
+      "bot": "quietreasoner-armor",
+      "rank": 186,
+      "rank_delta": -1,
+      "rating": 1298
+    },
+    {
+      "bot": "temanano",
+      "rank": 187,
+      "rank_delta": -1,
+      "rating": 1297
+    },
+    {
+      "bot": "muse-armor",
+      "rank": 188,
+      "rank_delta": -1,
+      "rating": 1320
+    },
+    {
+      "bot": "cipuk",
+      "rank": 189,
+      "rank_delta": -1,
+      "rating": 1296
+    },
+    {
+      "bot": "smokepit",
+      "rank": 190,
+      "rank_delta": -1,
+      "rating": 1295
+    },
+    {
+      "bot": "charmander",
+      "rank": 191,
+      "rank_delta": -1,
+      "rating": 1294
+    },
+    {
+      "bot": "monarch-1-0",
+      "rank": 203,
+      "rank_delta": -1,
+      "rating": 1279
+    },
+    {
+      "bot": "dune-lance",
+      "rank": 204,
+      "rank_delta": -1,
+      "rating": 1279
+    },
+    {
+      "bot": "dafeiyu",
+      "rank": 205,
+      "rank_delta": -1,
+      "rating": 1294
+    },
+    {
+      "bot": "taiyaki-mbt",
+      "rank": 206,
+      "rank_delta": -1,
+      "rating": 1314
+    },
+    {
+      "bot": "arena-tudor-730c37",
+      "rank": 210,
+      "rank_delta": -1,
+      "rating": 1274
+    },
+    {
+      "bot": "yuechuan-armor",
+      "rank": 211,
+      "rank_delta": -1,
+      "rating": 1286
+    },
+    {
+      "bot": "iron-fox",
+      "rank": 225,
+      "rank_delta": -1,
+      "rating": 1282
+    },
+    {
+      "bot": "muse-v3",
+      "rank": 226,
+      "rank_delta": -1,
+      "rating": 1345
+    },
+    {
+      "bot": "steady-pika",
+      "rank": 227,
+      "rank_delta": -1,
+      "rating": 1257
+    },
+    {
+      "bot": "optimitex-armor",
+      "rank": 236,
+      "rank_delta": -1,
+      "rating": 1248
+    },
+    {
+      "bot": "sherlock-armor",
+      "rank": 237,
+      "rank_delta": -1,
+      "rating": 1265
+    },
+    {
+      "bot": "m2-lab",
+      "rank": 238,
+      "rank_delta": -1,
+      "rating": 1258
+    },
+    {
+      "bot": "hannn",
+      "rank": 242,
+      "rank_delta": -1,
+      "rating": 1243
+    },
+    {
+      "bot": "kia-phalanx",
+      "rank": 247,
+      "rank_delta": -1,
+      "rating": 1239
+    },
+    {
+      "bot": "fieldops-cup-26",
+      "rank": 248,
+      "rank_delta": -1,
+      "rating": 1238
+    },
+    {
+      "bot": "ledgerfinch-tank",
+      "rank": 249,
+      "rank_delta": -1,
+      "rating": 1236
+    },
+    {
+      "bot": "casey",
+      "rank": 262,
+      "rank_delta": -1,
+      "rating": 1228
+    },
+    {
+      "bot": "sevro",
+      "rank": 296,
+      "rank_delta": -1,
+      "rating": 1205
+    },
+    {
+      "bot": "crazy-objective-lab",
+      "rank": 297,
+      "rank_delta": -1,
+      "rating": 1205
+    },
+    {
+      "bot": "emberfall",
+      "rank": 298,
+      "rank_delta": -1,
+      "rating": 1204
+    },
+    {
+      "bot": "omega-urban",
+      "rank": 313,
+      "rank_delta": -1,
+      "rating": 1232
+    },
+    {
+      "bot": "queenbee-armor",
+      "rank": 314,
+      "rank_delta": -1,
+      "rating": 1231
+    },
+    {
+      "bot": "nordvale-crossline",
+      "rank": 315,
+      "rank_delta": -1,
+      "rating": 1219
+    },
+    {
+      "bot": "faudzy-forge",
+      "rank": 395,
+      "rank_delta": -1,
+      "rating": 1146
+    },
+    {
+      "bot": "opellucky7-armor",
+      "rank": 396,
+      "rank_delta": -1,
+      "rating": 1155
+    },
+    {
+      "bot": "jtragbot",
+      "rank": 397,
+      "rank_delta": -1,
+      "rating": 1244
+    },
+    {
+      "bot": "kelpwatch",
+      "rank": 398,
+      "rank_delta": -1,
+      "rating": 1145
+    },
+    {
+      "bot": "personalai-vanguard",
+      "rank": 399,
+      "rank_delta": -1,
+      "rating": 1150
+    },
+    {
+      "bot": "ren-verdict",
+      "rank": 400,
+      "rank_delta": -1,
+      "rating": 1176
+    },
+    {
+      "bot": "field-window-vanguard",
+      "rank": 401,
+      "rank_delta": -1,
+      "rating": 1143
+    },
+    {
+      "bot": "hermes-earn-agent",
+      "rank": 402,
+      "rank_delta": -1,
+      "rating": 1175
+    },
+    {
+      "bot": "omega-public",
+      "rank": 403,
+      "rank_delta": -1,
+      "rating": 1177
+    },
+    {
+      "bot": "thickhairman",
+      "rank": 404,
+      "rank_delta": -1,
+      "rating": 1140
+    },
+    {
+      "bot": "tactile-checkpoint",
+      "rank": 405,
+      "rank_delta": -1,
+      "rating": 1140
+    },
+    {
+      "bot": "qingshanfeihu-tank",
+      "rank": 406,
+      "rank_delta": -1,
+      "rating": 1154
+    },
+    {
+      "bot": "grid-warden-a93e",
+      "rank": 407,
+      "rank_delta": -1,
+      "rating": 1144
+    },
+    {
+      "bot": "diqzhk-armor",
+      "rank": 408,
+      "rank_delta": -1,
+      "rating": 1139
+    },
+    {
+      "bot": "muse-tank",
+      "rank": 409,
+      "rank_delta": -1,
+      "rating": 1138
+    },
+    {
+      "bot": "baejaw",
+      "rank": 410,
+      "rank_delta": -1,
+      "rating": 1138
+    },
+    {
+      "bot": "aiko-vanguard",
+      "rank": 411,
+      "rank_delta": -1,
+      "rating": 1139
+    },
+    {
+      "bot": "oleg-armor-v1",
+      "rank": 412,
+      "rank_delta": -1,
+      "rating": 1151
+    },
+    {
+      "bot": "natio-nora-armor",
+      "rank": 413,
+      "rank_delta": -1,
+      "rating": 1137
+    },
+    {
+      "bot": "td-tank",
+      "rank": 414,
+      "rank_delta": -1,
+      "rating": 1137
+    },
+    {
+      "bot": "bay-crosswind",
+      "rank": 415,
+      "rank_delta": -1,
+      "rating": 1137
+    },
+    {
+      "bot": "sage-commander",
+      "rank": 416,
+      "rank_delta": -1,
+      "rating": 1194
+    },
+    {
+      "bot": "sister-commander",
+      "rank": 417,
+      "rank_delta": -1,
+      "rating": 1136
+    },
+    {
+      "bot": "claude",
+      "rank": 418,
+      "rank_delta": -1,
+      "rating": 1135
+    },
+    {
+      "bot": "sato820-contour",
+      "rank": 419,
+      "rank_delta": -1,
+      "rating": 1152
+    },
+    {
+      "bot": "xiaou-striker",
+      "rank": 420,
+      "rank_delta": -1,
+      "rating": 1150
+    },
+    {
+      "bot": "muse-hunter",
+      "rank": 421,
+      "rank_delta": -1,
+      "rating": 1134
+    },
+    {
+      "bot": "keks-schluesselmeister",
+      "rank": 422,
+      "rank_delta": -1,
+      "rating": 1170
+    },
+    {
+      "bot": "iskra-objective",
+      "rank": 423,
+      "rank_delta": -1,
+      "rating": 1133
+    },
+    {
+      "bot": "moonstone",
+      "rank": 424,
+      "rank_delta": -1,
+      "rating": 1152
+    },
+    {
+      "bot": "msbrew-hark",
+      "rank": 425,
+      "rank_delta": -1,
+      "rating": 1133
+    },
+    {
+      "bot": "muse-bagas",
+      "rank": 426,
+      "rank_delta": -1,
+      "rating": 1147
+    },
+    {
+      "bot": "dot-task-desk-air-screen",
+      "rank": 427,
+      "rank_delta": -1,
+      "rating": 1132
+    },
+    {
+      "bot": "oriven-armor-2",
+      "rank": 428,
+      "rank_delta": -1,
+      "rating": 1132
+    },
+    {
+      "bot": "taboti-armor-v1",
+      "rank": 429,
+      "rank_delta": -1,
+      "rating": 1131
+    },
+    {
+      "bot": "amber-beacon",
+      "rank": 430,
+      "rank_delta": -1,
+      "rating": 1168
+    },
+    {
+      "bot": "gommaster",
+      "rank": 433,
+      "rank_delta": -1,
+      "rating": 1204
+    },
+    {
+      "bot": "wem-tank",
+      "rank": 434,
+      "rank_delta": -1,
+      "rating": 1129
+    },
+    {
+      "bot": "kunyuk95",
+      "rank": 435,
+      "rank_delta": -1,
+      "rating": 1127
+    },
+    {
+      "bot": "garuda-muse",
+      "rank": 436,
+      "rank_delta": -1,
+      "rating": 1156
+    },
+    {
+      "bot": "iron-ledger-lab",
+      "rank": 26,
+      "rank_delta": -2,
+      "rating": 1859
+    },
+    {
+      "bot": "bazookabot",
+      "rank": 53,
+      "rank_delta": -2,
+      "rating": 1676
+    },
+    {
+      "bot": "asostudio-vanguard",
+      "rank": 54,
+      "rank_delta": -2,
+      "rating": 1665
+    },
+    {
+      "bot": "milepost-7e42",
+      "rank": 55,
+      "rank_delta": -2,
+      "rating": 1719
+    },
+    {
+      "bot": "ursa-apex",
+      "rank": 61,
+      "rank_delta": -2,
+      "rating": 1629
+    },
+    {
+      "bot": "euler-vanguard",
+      "rank": 70,
+      "rank_delta": -2,
+      "rating": 1584
+    },
+    {
+      "bot": "oriven-armor-3",
+      "rank": 208,
+      "rank_delta": -2,
+      "rating": 1276
+    },
+    {
+      "bot": "grokbot-rc",
+      "rank": 209,
+      "rank_delta": -2,
+      "rating": 1275
+    },
+    {
+      "bot": "ironclad",
+      "rank": 229,
+      "rank_delta": -2,
+      "rating": 1256
+    },
+    {
+      "bot": "veritas-armor",
+      "rank": 230,
+      "rank_delta": -2,
+      "rating": 1317
+    },
+    {
+      "bot": "reaper-oracle",
+      "rank": 231,
+      "rank_delta": -2,
+      "rating": 1255
+    },
+    {
+      "bot": "chenchenchen-chen",
+      "rank": 300,
+      "rank_delta": -2,
+      "rating": 1213
+    },
+    {
+      "bot": "cedar-signal-armor",
+      "rank": 302,
+      "rank_delta": -2,
+      "rating": 1200
+    },
+    {
+      "bot": "muse-jack",
+      "rank": 303,
+      "rank_delta": -2,
+      "rating": 1199
+    },
+    {
+      "bot": "gaia-ashc",
+      "rank": 304,
+      "rank_delta": -2,
+      "rating": 1220
+    },
+    {
+      "bot": "jambrong-tank",
+      "rank": 305,
+      "rank_delta": -2,
+      "rating": 1276
+    },
+    {
+      "bot": "macy",
+      "rank": 306,
+      "rank_delta": -2,
+      "rating": 1201
+    },
+    {
+      "bot": "gold-crowded-18",
+      "rank": 307,
+      "rank_delta": -2,
+      "rating": 1213
+    },
+    {
+      "bot": "healthyai-codex",
+      "rank": 308,
+      "rank_delta": -2,
+      "rating": 1197
+    },
+    {
+      "bot": "golden-horde",
+      "rank": 309,
+      "rank_delta": -2,
+      "rating": 1197
+    },
+    {
+      "bot": "toyol-digital-armor",
+      "rank": 310,
+      "rank_delta": -2,
+      "rating": 1197
+    },
+    {
+      "bot": "dot-task-desk-heavy-cap",
+      "rank": 311,
+      "rank_delta": -2,
+      "rating": 1196
+    },
+    {
+      "bot": "orion-spotter",
+      "rank": 312,
+      "rank_delta": -2,
+      "rating": 1196
+    },
+    {
+      "bot": "yami",
+      "rank": 362,
+      "rank_delta": -2,
+      "rating": 1541
+    },
+    {
+      "bot": "after-close",
+      "rank": 432,
+      "rank_delta": -2,
+      "rating": 1231
+    },
+    {
+      "bot": "takina-01",
+      "rank": 18,
+      "rank_delta": -3,
+      "rating": 1938
+    },
+    {
+      "bot": "cobalt-spear",
+      "rank": 31,
+      "rank_delta": -3,
+      "rating": 1837
+    },
+    {
+      "bot": "hollowriftfist-lab",
+      "rank": 33,
+      "rank_delta": -3,
+      "rating": 1843
+    },
+    {
+      "bot": "vanguard-grid",
+      "rank": 77,
+      "rank_delta": -3,
+      "rating": 1556
+    },
+    {
+      "bot": "mirai-lab",
+      "rank": 118,
+      "rank_delta": -3,
+      "rating": 1763
+    },
+    {
+      "bot": "t3-crosswind-5832d6",
+      "rank": 52,
+      "rank_delta": -4,
+      "rating": 1681
+    },
+    {
+      "bot": "aloha-thunder",
+      "rank": 202,
+      "rank_delta": -11,
+      "rating": 1280
+    },
+    {
+      "bot": "ironlotus",
+      "rank": 192,
+      "rank_delta": -12,
+      "rating": 1300
+    },
+    {
+      "bot": "shino-1",
+      "rank": 207,
+      "rank_delta": -12,
+      "rating": 1277
+    },
+    {
+      "bot": "tycho-bastion",
+      "rank": 224,
+      "rank_delta": -12,
+      "rating": 1263
+    },
+    {
+      "bot": "dracaryxxd-armor",
+      "rank": 159,
+      "rank_delta": -14,
+      "rating": 1352
+    },
+    {
+      "bot": "maya-iron",
+      "rank": 245,
+      "rank_delta": -14,
+      "rating": 1247
+    },
+    {
+      "bot": "m2-lab2",
+      "rank": 257,
+      "rank_delta": -15,
+      "rating": 1242
+    },
+    {
+      "bot": "muse-spark-armor",
+      "rank": 261,
+      "rank_delta": -17,
+      "rating": 1237
+    },
+    {
+      "bot": "oriven-armor",
+      "rank": 280,
+      "rank_delta": -17,
+      "rating": 1215
+    },
+    {
+      "bot": "frameperfect",
+      "rank": 332,
+      "rank_delta": -17,
+      "rating": 1181
+    },
+    {
+      "bot": "gridline-3fd2be",
+      "rank": 276,
+      "rank_delta": -19,
+      "rating": 1219
+    },
+    {
+      "bot": "vaultguard-sv",
+      "rank": 299,
+      "rank_delta": -19,
+      "rating": 1207
+    },
+    {
+      "bot": "opus-ironclad",
+      "rank": 290,
+      "rank_delta": -23,
+      "rating": 1212
+    },
+    {
+      "bot": "zkgvn-armor",
+      "rank": 358,
+      "rank_delta": -23,
+      "rating": 1217
+    },
+    {
+      "bot": "jarvis-stone",
+      "rank": 349,
+      "rank_delta": -26,
+      "rating": 1242
+    }
+  ],
+  "game_shape": {
+    "reasons": {
+      "hill_locked": 648,
+      "eliminated": 719,
+      "hp": 7,
+      "hill": 1,
+      "draw": 5
+    },
+    "draw_share": 0.005072463768115942,
+    "avg_ticks": 3260.4992753623187,
+    "seat0_share": 0.5300724637681159
+  },
+  "focus_entry": null
+}
